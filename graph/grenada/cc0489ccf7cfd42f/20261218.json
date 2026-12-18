@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:11:06Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "grenada.1m.hxb",
+      "sha256": "1ae1a6466f4419670dd3f8b2813fc36bdd7aba376b3acf4d1764c18bd8367e46",
+      "size": 761486
+     },
+     {
+      "name": "grenada.route",
+      "sha256": "52e8a4a959819b584d9eaadfd22856f7b261befccb7c9d44d88f367b7215224e",
+      "size": 133632
+     },
+     {
+      "name": "grenada.areas",
+      "sha256": "404e511364ab1e6d945eaa307ef1c65b32509e7f80e29ece8467182e383b6c79",
+      "size": 800
+     },
+     {
+      "name": "grenada.search",
+      "sha256": "61e7a1ef9691e8a8234aac9623ebe8cc9aeee726470c27e2d5cd9aaac38aad00",
+      "size": 152208
+     },
+     {
+      "name": "grenada.coverage.geojson",
+      "sha256": "458f0af6841df2ea6e3843390ba2c2a16df0c009483e95359e908cfaf70ab1cb",
+      "size": 970
+     }
+    ],
+    "name": "grenada.tar.zst",
+    "sha256": "45b53b0acef9eba96612a92889fb393c0a5cf14eab7432e263e5519362288398",
+    "size": 946582
+   },
+   "epoch": "cc0489ccf7cfd42f",
+   "epoch_started": "2026-12-18T18:11:06Z",
+   "files": {
+    "areas": {
+     "name": "grenada.areas",
+     "sha256": "404e511364ab1e6d945eaa307ef1c65b32509e7f80e29ece8467182e383b6c79",
+     "size": 800
+    },
+    "hxb": {
+     "name": "grenada.1m.hxb",
+     "sha256": "1ae1a6466f4419670dd3f8b2813fc36bdd7aba376b3acf4d1764c18bd8367e46",
+     "size": 761486
+    },
+    "route": {
+     "name": "grenada.route",
+     "sha256": "52e8a4a959819b584d9eaadfd22856f7b261befccb7c9d44d88f367b7215224e",
+     "size": 133632
+    },
+    "search": {
+     "name": "grenada.search",
+     "sha256": "61e7a1ef9691e8a8234aac9623ebe8cc9aeee726470c27e2d5cd9aaac38aad00",
+     "size": 152208
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "grenada",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "cc0489ccf7cfd42f",
+ "region": "grenada",
+ "schema": 1
+}
