@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:03:40Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "maryland.1m.hxb",
+      "sha256": "039f33e731f0192d824dee4e32e244ffa4ffb875c2a275ebaf3c8897fef3e834",
+      "size": 51896204
+     },
+     {
+      "name": "maryland.route",
+      "sha256": "1ff1b5a01fed047db9d5415f74e800fa723eecd1a96d22da6937dfd92226dae7",
+      "size": 28220520
+     },
+     {
+      "name": "maryland.areas",
+      "sha256": "c6870f86f80c844f93f65cd318d08284ae9c9466d97e54ac729642d00be12c5a",
+      "size": 41501
+     },
+     {
+      "name": "maryland.search",
+      "sha256": "a6267d27e2409ca8f4ece4c21e344f82370a3789da19cf9e76e0dff1d700dba4",
+      "size": 27584518
+     },
+     {
+      "name": "maryland.coverage.geojson",
+      "sha256": "987ffc53b10fb211a2b9a1367520b299f3ee3d78cdf40602657e44ef10447fd8",
+      "size": 49465
+     }
+    ],
+    "name": "maryland.tar.zst",
+    "sha256": "f10b0ef1d7ab9a3353804dce34ffff7204a3e745190264f5c8be72a310b394b2",
+    "size": 82982145
+   },
+   "epoch": "22e2380585d5088a",
+   "epoch_started": "2026-12-18T18:03:40Z",
+   "files": {
+    "areas": {
+     "name": "maryland.areas",
+     "sha256": "c6870f86f80c844f93f65cd318d08284ae9c9466d97e54ac729642d00be12c5a",
+     "size": 41501
+    },
+    "hxb": {
+     "name": "maryland.1m.hxb",
+     "sha256": "039f33e731f0192d824dee4e32e244ffa4ffb875c2a275ebaf3c8897fef3e834",
+     "size": 51896204
+    },
+    "route": {
+     "name": "maryland.route",
+     "sha256": "1ff1b5a01fed047db9d5415f74e800fa723eecd1a96d22da6937dfd92226dae7",
+     "size": 28220520
+    },
+    "search": {
+     "name": "maryland.search",
+     "sha256": "a6267d27e2409ca8f4ece4c21e344f82370a3789da19cf9e76e0dff1d700dba4",
+     "size": 27584518
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "maryland",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "22e2380585d5088a",
+ "region": "maryland",
+ "schema": 1
+}
