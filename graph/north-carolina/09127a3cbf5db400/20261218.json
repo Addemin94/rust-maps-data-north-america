@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T17:58:39Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "north-carolina.1m.hxb",
+      "sha256": "271bac23708ff5679b00b8f179872310a0352a1954874a011bca6d9e90e3fb01",
+      "size": 102477690
+     },
+     {
+      "name": "north-carolina.route",
+      "sha256": "99dc50841fd0526be937ca968782971c95e5ccf6476dda8ba4c50f5b6ff4ac82",
+      "size": 60606720
+     },
+     {
+      "name": "north-carolina.areas",
+      "sha256": "2ef0d8c116f4601dc1595300212fd97101a15cd5c89d731752c53f1d40dd67fc",
+      "size": 54602
+     },
+     {
+      "name": "north-carolina.search",
+      "sha256": "95b38e32a8b7eaf05193139aefc31cbbe6cdff53c71a84f461b774520b8fde07",
+      "size": 41209203
+     },
+     {
+      "name": "north-carolina.coverage.geojson",
+      "sha256": "6500300ba7f74fdef6e26e19f081b5dd690c976cae4350058c8af56739bf258f",
+      "size": 5977
+     }
+    ],
+    "name": "north-carolina.tar.zst",
+    "sha256": "610aa07b8a28731b51d1dbcd41af2886842f8d6396ebcf393903119990a3356f",
+    "size": 163171048
+   },
+   "epoch": "09127a3cbf5db400",
+   "epoch_started": "2026-12-18T17:58:39Z",
+   "files": {
+    "areas": {
+     "name": "north-carolina.areas",
+     "sha256": "2ef0d8c116f4601dc1595300212fd97101a15cd5c89d731752c53f1d40dd67fc",
+     "size": 54602
+    },
+    "hxb": {
+     "name": "north-carolina.1m.hxb",
+     "sha256": "271bac23708ff5679b00b8f179872310a0352a1954874a011bca6d9e90e3fb01",
+     "size": 102477690
+    },
+    "route": {
+     "name": "north-carolina.route",
+     "sha256": "99dc50841fd0526be937ca968782971c95e5ccf6476dda8ba4c50f5b6ff4ac82",
+     "size": 60606720
+    },
+    "search": {
+     "name": "north-carolina.search",
+     "sha256": "95b38e32a8b7eaf05193139aefc31cbbe6cdff53c71a84f461b774520b8fde07",
+     "size": 41209203
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "north-carolina",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "09127a3cbf5db400",
+ "region": "north-carolina",
+ "schema": 1
+}
