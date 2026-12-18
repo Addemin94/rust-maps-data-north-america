@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:09:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "jamaica.1m.hxb",
+      "sha256": "9e6e6254e0c25bc14cbefe94a7503e231b9e3b7afada0a3404931cfd2200afb4",
+      "size": 9214611
+     },
+     {
+      "name": "jamaica.route",
+      "sha256": "64f8490c8d72f2c2de2ce2a7952bc6a1189dc0449a532b7c3214310c9e89ba64",
+      "size": 1591224
+     },
+     {
+      "name": "jamaica.areas",
+      "sha256": "88fe242e0e42d281e591ebc1d1b50841a8574ef97abdd795af1ecfa0b6977d35",
+      "size": 3382
+     },
+     {
+      "name": "jamaica.search",
+      "sha256": "39852f7b713b7469d574f310c6c0182effa4795310e18f3a2ae4e30b85f38a69",
+      "size": 1672083
+     },
+     {
+      "name": "jamaica.coverage.geojson",
+      "sha256": "416123edc056279683137b9da0adaae434818e4964c17f0a54622fb4a1972cd0",
+      "size": 900
+     }
+    ],
+    "name": "jamaica.tar.zst",
+    "sha256": "79f9eef33a992de176995501e40c2ca1493f9fd260d27081e9dc4fc0058097a8",
+    "size": 11180611
+   },
+   "epoch": "8b97811d84d85fde",
+   "epoch_started": "2026-12-18T18:09:31Z",
+   "files": {
+    "areas": {
+     "name": "jamaica.areas",
+     "sha256": "88fe242e0e42d281e591ebc1d1b50841a8574ef97abdd795af1ecfa0b6977d35",
+     "size": 3382
+    },
+    "hxb": {
+     "name": "jamaica.1m.hxb",
+     "sha256": "9e6e6254e0c25bc14cbefe94a7503e231b9e3b7afada0a3404931cfd2200afb4",
+     "size": 9214611
+    },
+    "route": {
+     "name": "jamaica.route",
+     "sha256": "64f8490c8d72f2c2de2ce2a7952bc6a1189dc0449a532b7c3214310c9e89ba64",
+     "size": 1591224
+    },
+    "search": {
+     "name": "jamaica.search",
+     "sha256": "39852f7b713b7469d574f310c6c0182effa4795310e18f3a2ae4e30b85f38a69",
+     "size": 1672083
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "jamaica",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "8b97811d84d85fde",
+ "region": "jamaica",
+ "schema": 1
+}
