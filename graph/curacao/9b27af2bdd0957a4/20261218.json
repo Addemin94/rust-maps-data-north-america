@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:10:53Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "curacao.1m.hxb",
+      "sha256": "6971b573be35467ea9af7a53f57acc373d566126bc4f96d2aa7ef3edf2374ef7",
+      "size": 1627640
+     },
+     {
+      "name": "curacao.route",
+      "sha256": "ca16ede145b9a77ce5feea82367aa521cb6509af751a31666c16c1bba2e894cc",
+      "size": 423000
+     },
+     {
+      "name": "curacao.areas",
+      "sha256": "d675ed96e2a16533d3eb3de189396493285275284128ca28a28d2e2e4b8f3dd8",
+      "size": 198
+     },
+     {
+      "name": "curacao.search",
+      "sha256": "f41df4961997ae6434ce1a3d90043e5380c05c14eb732615fbccce12b77f412d",
+      "size": 644795
+     },
+     {
+      "name": "curacao.coverage.geojson",
+      "sha256": "d88351469dfed6c408bc257a23efc3b71740ace57c48a41826a9f1fb248dfe13",
+      "size": 1176
+     }
+    ],
+    "name": "curacao.tar.zst",
+    "sha256": "27f3ab5aafec1e887fb172cbed6378646cdc1eb37fc9ce4ef253631ba4fffb04",
+    "size": 2306114
+   },
+   "epoch": "9b27af2bdd0957a4",
+   "epoch_started": "2026-12-18T18:10:53Z",
+   "files": {
+    "areas": {
+     "name": "curacao.areas",
+     "sha256": "d675ed96e2a16533d3eb3de189396493285275284128ca28a28d2e2e4b8f3dd8",
+     "size": 198
+    },
+    "hxb": {
+     "name": "curacao.1m.hxb",
+     "sha256": "6971b573be35467ea9af7a53f57acc373d566126bc4f96d2aa7ef3edf2374ef7",
+     "size": 1627640
+    },
+    "route": {
+     "name": "curacao.route",
+     "sha256": "ca16ede145b9a77ce5feea82367aa521cb6509af751a31666c16c1bba2e894cc",
+     "size": 423000
+    },
+    "search": {
+     "name": "curacao.search",
+     "sha256": "f41df4961997ae6434ce1a3d90043e5380c05c14eb732615fbccce12b77f412d",
+     "size": 644795
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "curacao",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "9b27af2bdd0957a4",
+ "region": "curacao",
+ "schema": 1
+}
