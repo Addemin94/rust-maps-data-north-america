@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:10:20Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "guadeloupe.1m.hxb",
+      "sha256": "cb024e66fc40a51629aa94a5d664118168bf9c6d0efc6ffaaafa06162f6682ad",
+      "size": 5856649
+     },
+     {
+      "name": "guadeloupe.route",
+      "sha256": "9f86a01bdeb3378bc6bfd9db8b364774791386194fb2e233845369c9827b002e",
+      "size": 1137872
+     },
+     {
+      "name": "guadeloupe.areas",
+      "sha256": "85432a9a874ed66fee5e3af828ec28ad2b44b3b2d40bfeec4d9791fdb263d01f",
+      "size": 8421
+     },
+     {
+      "name": "guadeloupe.search",
+      "sha256": "7feb90552ec086287bef0e69808838b3d4ec1b7439f2d4e94de297b66e85a9cf",
+      "size": 1754610
+     },
+     {
+      "name": "guadeloupe.coverage.geojson",
+      "sha256": "c91030f2af196512d513662234cecace3ce4161b7f994af5325bc87e10a4d9d6",
+      "size": 1192
+     }
+    ],
+    "name": "guadeloupe.tar.zst",
+    "sha256": "3f4100101528f698c7537ba2576c0310aded9a238f563c99e0ed68885b17c7a6",
+    "size": 7536176
+   },
+   "epoch": "72940944268ad4c4",
+   "epoch_started": "2026-12-18T18:10:20Z",
+   "files": {
+    "areas": {
+     "name": "guadeloupe.areas",
+     "sha256": "85432a9a874ed66fee5e3af828ec28ad2b44b3b2d40bfeec4d9791fdb263d01f",
+     "size": 8421
+    },
+    "hxb": {
+     "name": "guadeloupe.1m.hxb",
+     "sha256": "cb024e66fc40a51629aa94a5d664118168bf9c6d0efc6ffaaafa06162f6682ad",
+     "size": 5856649
+    },
+    "route": {
+     "name": "guadeloupe.route",
+     "sha256": "9f86a01bdeb3378bc6bfd9db8b364774791386194fb2e233845369c9827b002e",
+     "size": 1137872
+    },
+    "search": {
+     "name": "guadeloupe.search",
+     "sha256": "7feb90552ec086287bef0e69808838b3d4ec1b7439f2d4e94de297b66e85a9cf",
+     "size": 1754610
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "guadeloupe",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "72940944268ad4c4",
+ "region": "guadeloupe",
+ "schema": 1
+}
