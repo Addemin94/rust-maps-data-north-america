@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:03:53Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "alaska.1m.hxb",
+      "sha256": "d1a2fd91544dde8d02a56bb76715dd7e30f557df0b725fb0ef92811706849191",
+      "size": 53516911
+     },
+     {
+      "name": "alaska.route",
+      "sha256": "0fb24ac13d2d2687460d65cbe476959e3842ec3258aaa3f7198de9ead251b942",
+      "size": 4219944
+     },
+     {
+      "name": "alaska.areas",
+      "sha256": "ab77d84aeb421644d9ca4b4bb0e61e47a6231e95f8a7fd5e503cc96bdd690dfd",
+      "size": 10345
+     },
+     {
+      "name": "alaska.search",
+      "sha256": "794afa4063e1691e7bee89a0c2e885ee8166efcef29f6c42c7e03ec4fe4328d6",
+      "size": 4507225
+     },
+     {
+      "name": "alaska.coverage.geojson",
+      "sha256": "0803f6de4a0dedff84f37710d5f62facab6e865f3744ae63225302aaf1d6e010",
+      "size": 111663
+     }
+    ],
+    "name": "alaska.tar.zst",
+    "sha256": "dd8f2befc27a264a183d5a5da3e05c3a166d05ef6f7d4ba63203879e0b9aadd0",
+    "size": 58579791
+   },
+   "epoch": "4772b785a8edbf89",
+   "epoch_started": "2026-12-18T18:03:53Z",
+   "files": {
+    "areas": {
+     "name": "alaska.areas",
+     "sha256": "ab77d84aeb421644d9ca4b4bb0e61e47a6231e95f8a7fd5e503cc96bdd690dfd",
+     "size": 10345
+    },
+    "hxb": {
+     "name": "alaska.1m.hxb",
+     "sha256": "d1a2fd91544dde8d02a56bb76715dd7e30f557df0b725fb0ef92811706849191",
+     "size": 53516911
+    },
+    "route": {
+     "name": "alaska.route",
+     "sha256": "0fb24ac13d2d2687460d65cbe476959e3842ec3258aaa3f7198de9ead251b942",
+     "size": 4219944
+    },
+    "search": {
+     "name": "alaska.search",
+     "sha256": "794afa4063e1691e7bee89a0c2e885ee8166efcef29f6c42c7e03ec4fe4328d6",
+     "size": 4507225
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "alaska",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "4772b785a8edbf89",
+ "region": "alaska",
+ "schema": 1
+}
