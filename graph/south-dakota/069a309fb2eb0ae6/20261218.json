@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:09:40Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "south-dakota.1m.hxb",
+      "sha256": "d1241886d7cab86e247b03af635cadef95588142202774d4817c0c3567899130",
+      "size": 13498435
+     },
+     {
+      "name": "south-dakota.route",
+      "sha256": "0189baccfe0c4b626accbe82717ee3b5de80b01d3b0102a078dfb2e8825cbc50",
+      "size": 8628616
+     },
+     {
+      "name": "south-dakota.areas",
+      "sha256": "39cea8b7b7d3f9916308518b931442a279a51d06f8c69334b04c0d9e33386792",
+      "size": 81330
+     },
+     {
+      "name": "south-dakota.search",
+      "sha256": "571bc972e2f8786e03e20fdc79769fdfdd5dfcc3a081307332cc063d2841bee5",
+      "size": 4289443
+     },
+     {
+      "name": "south-dakota.coverage.geojson",
+      "sha256": "3717587ef1a771891482268ded2318f343ee5aa0f95112835be86a9afe4057cd",
+      "size": 49047
+     }
+    ],
+    "name": "south-dakota.tar.zst",
+    "sha256": "fafcb231512c29639d1864d440afd9df3d80646ece9353f1abfe865d514dc788",
+    "size": 22194044
+   },
+   "epoch": "069a309fb2eb0ae6",
+   "epoch_started": "2026-12-18T18:09:40Z",
+   "files": {
+    "areas": {
+     "name": "south-dakota.areas",
+     "sha256": "39cea8b7b7d3f9916308518b931442a279a51d06f8c69334b04c0d9e33386792",
+     "size": 81330
+    },
+    "hxb": {
+     "name": "south-dakota.1m.hxb",
+     "sha256": "d1241886d7cab86e247b03af635cadef95588142202774d4817c0c3567899130",
+     "size": 13498435
+    },
+    "route": {
+     "name": "south-dakota.route",
+     "sha256": "0189baccfe0c4b626accbe82717ee3b5de80b01d3b0102a078dfb2e8825cbc50",
+     "size": 8628616
+    },
+    "search": {
+     "name": "south-dakota.search",
+     "sha256": "571bc972e2f8786e03e20fdc79769fdfdd5dfcc3a081307332cc063d2841bee5",
+     "size": 4289443
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "south-dakota",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "069a309fb2eb0ae6",
+ "region": "south-dakota",
+ "schema": 1
+}
