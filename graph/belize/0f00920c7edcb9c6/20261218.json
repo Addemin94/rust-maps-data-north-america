@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:10:43Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "belize.1m.hxb",
+      "sha256": "81c1f79eaf720f6d23f7ce33f8adc7baee41e6843abc57ff40e91816af05638b",
+      "size": 5695037
+     },
+     {
+      "name": "belize.route",
+      "sha256": "680b520ed572720a9e034a1391fa3f1aa8a0f47d549d33d538db8e7186ddd9fe",
+      "size": 887296
+     },
+     {
+      "name": "belize.areas",
+      "sha256": "df22550811606b0982348a2269668d662e0316b602a9cdaba18a270e19edac89",
+      "size": 10908
+     },
+     {
+      "name": "belize.search",
+      "sha256": "d589afb81fbb9f3acd67258d2177db97078dac43fbe3f858c73f671a18e40ff4",
+      "size": 1077112
+     },
+     {
+      "name": "belize.coverage.geojson",
+      "sha256": "4996c6844acbe6842d51a49e3bfca805b358cc13db22c3fbd2e9ff5a049f0caf",
+      "size": 49989
+     }
+    ],
+    "name": "belize.tar.zst",
+    "sha256": "d0ba1b5d43257c4f4a70de8bb915fa0fe85128e9b9ef047d235ee4445b94e6a3",
+    "size": 6920557
+   },
+   "epoch": "0f00920c7edcb9c6",
+   "epoch_started": "2026-12-18T18:10:43Z",
+   "files": {
+    "areas": {
+     "name": "belize.areas",
+     "sha256": "df22550811606b0982348a2269668d662e0316b602a9cdaba18a270e19edac89",
+     "size": 10908
+    },
+    "hxb": {
+     "name": "belize.1m.hxb",
+     "sha256": "81c1f79eaf720f6d23f7ce33f8adc7baee41e6843abc57ff40e91816af05638b",
+     "size": 5695037
+    },
+    "route": {
+     "name": "belize.route",
+     "sha256": "680b520ed572720a9e034a1391fa3f1aa8a0f47d549d33d538db8e7186ddd9fe",
+     "size": 887296
+    },
+    "search": {
+     "name": "belize.search",
+     "sha256": "d589afb81fbb9f3acd67258d2177db97078dac43fbe3f858c73f671a18e40ff4",
+     "size": 1077112
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "belize",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "0f00920c7edcb9c6",
+ "region": "belize",
+ "schema": 1
+}
