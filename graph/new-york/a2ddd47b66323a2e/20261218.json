@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T17:58:51Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "new-york.1m.hxb",
+      "sha256": "6fb1ed082b9c2e98d6a3aef6fcf185f9c9cec3bdbc492ad89b24294fcde06aff",
+      "size": 152893897
+     },
+     {
+      "name": "new-york.route",
+      "sha256": "de178e390fd3574dd6668b5597a55bde1d8b23435f5baada78eade64a01df30f",
+      "size": 72178944
+     },
+     {
+      "name": "new-york.areas",
+      "sha256": "9bad6346075829b906487ef9e7e15b6214973ea22e3827456178a183489eb9f4",
+      "size": 110343
+     },
+     {
+      "name": "new-york.search",
+      "sha256": "df2ca1f7dc9cbd808d7a04be59b6ba8989a070348af2ef1f9a893d0b5c2fa5b2",
+      "size": 98800632
+     },
+     {
+      "name": "new-york.coverage.geojson",
+      "sha256": "a8d95862484c719a2b1549c2579960c0dc4ba98d4770574ed9238604d23645e7",
+      "size": 5306
+     }
+    ],
+    "name": "new-york.tar.zst",
+    "sha256": "395abc443c22867350823a547b1b5328eed8c02fa5805fb159a976f17bcef623",
+    "size": 259543599
+   },
+   "epoch": "a2ddd47b66323a2e",
+   "epoch_started": "2026-12-18T17:58:51Z",
+   "files": {
+    "areas": {
+     "name": "new-york.areas",
+     "sha256": "9bad6346075829b906487ef9e7e15b6214973ea22e3827456178a183489eb9f4",
+     "size": 110343
+    },
+    "hxb": {
+     "name": "new-york.1m.hxb",
+     "sha256": "6fb1ed082b9c2e98d6a3aef6fcf185f9c9cec3bdbc492ad89b24294fcde06aff",
+     "size": 152893897
+    },
+    "route": {
+     "name": "new-york.route",
+     "sha256": "de178e390fd3574dd6668b5597a55bde1d8b23435f5baada78eade64a01df30f",
+     "size": 72178944
+    },
+    "search": {
+     "name": "new-york.search",
+     "sha256": "df2ca1f7dc9cbd808d7a04be59b6ba8989a070348af2ef1f9a893d0b5c2fa5b2",
+     "size": 98800632
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "new-york",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "a2ddd47b66323a2e",
+ "region": "new-york",
+ "schema": 1
+}
