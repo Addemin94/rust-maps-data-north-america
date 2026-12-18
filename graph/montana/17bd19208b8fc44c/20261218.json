@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:07:50Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "montana.1m.hxb",
+      "sha256": "9ea9e7b60cd4eec2050daac4922443d4aa3263c2baac230c015e17062f858877",
+      "size": 25962903
+     },
+     {
+      "name": "montana.route",
+      "sha256": "50bfb4e681c03e8d8b338063fe387670654703bd05a51d637328f64d808059e7",
+      "size": 10905648
+     },
+     {
+      "name": "montana.areas",
+      "sha256": "76b875d211dc873369c41a1a5949fd6a675c1d140e9bac9f49ca4f525f2d1402",
+      "size": 13147
+     },
+     {
+      "name": "montana.search",
+      "sha256": "1cdebfa510e729f15f82b426f8717dbdd71e80ef130a200437ad1e52e59e74b6",
+      "size": 5929806
+     },
+     {
+      "name": "montana.coverage.geojson",
+      "sha256": "eebcc15eb32cf80a11233212425578bed2c6c3acd66ff263d49db1be75e65437",
+      "size": 48286
+     }
+    ],
+    "name": "montana.tar.zst",
+    "sha256": "1c46f1b5de36bfb42466aa601a89390617dacfcb1dee9e0804f0df6822a355d4",
+    "size": 35698595
+   },
+   "epoch": "17bd19208b8fc44c",
+   "epoch_started": "2026-12-18T18:07:50Z",
+   "files": {
+    "areas": {
+     "name": "montana.areas",
+     "sha256": "76b875d211dc873369c41a1a5949fd6a675c1d140e9bac9f49ca4f525f2d1402",
+     "size": 13147
+    },
+    "hxb": {
+     "name": "montana.1m.hxb",
+     "sha256": "9ea9e7b60cd4eec2050daac4922443d4aa3263c2baac230c015e17062f858877",
+     "size": 25962903
+    },
+    "route": {
+     "name": "montana.route",
+     "sha256": "50bfb4e681c03e8d8b338063fe387670654703bd05a51d637328f64d808059e7",
+     "size": 10905648
+    },
+    "search": {
+     "name": "montana.search",
+     "sha256": "1cdebfa510e729f15f82b426f8717dbdd71e80ef130a200437ad1e52e59e74b6",
+     "size": 5929806
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "montana",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "17bd19208b8fc44c",
+ "region": "montana",
+ "schema": 1
+}
