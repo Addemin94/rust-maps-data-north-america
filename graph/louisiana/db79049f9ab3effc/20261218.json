@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:06:23Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "louisiana.1m.hxb",
+      "sha256": "f16410de45d24d3e1fb17270eb84749bf22a59d1977ac35ae9977302c4e4ae1c",
+      "size": 33188803
+     },
+     {
+      "name": "louisiana.route",
+      "sha256": "bb5e8f79fdafa3871c204fc317ca78405e3f5315be024f7cd05bd92b5fa8de92",
+      "size": 16467872
+     },
+     {
+      "name": "louisiana.areas",
+      "sha256": "f0ec5abcd1805c1c6eccf9951a05d5fe0d2419beda87035a059b00ebab9aca60",
+      "size": 19975
+     },
+     {
+      "name": "louisiana.search",
+      "sha256": "01a347422a1a0832431dfab00a08c3ce0439c991e0b2103281f97b546a781ab6",
+      "size": 14451050
+     },
+     {
+      "name": "louisiana.coverage.geojson",
+      "sha256": "e3c9ac53abfbcbd23dabfee99de45890b764e0ae1efeb74ada3175d9fc5b4b7e",
+      "size": 49762
+     }
+    ],
+    "name": "louisiana.tar.zst",
+    "sha256": "b9c1146a86ecf16432eb75f7cdcf7c416521a05dbefe0dc52e08bc26becd1025",
+    "size": 52072149
+   },
+   "epoch": "db79049f9ab3effc",
+   "epoch_started": "2026-12-18T18:06:23Z",
+   "files": {
+    "areas": {
+     "name": "louisiana.areas",
+     "sha256": "f0ec5abcd1805c1c6eccf9951a05d5fe0d2419beda87035a059b00ebab9aca60",
+     "size": 19975
+    },
+    "hxb": {
+     "name": "louisiana.1m.hxb",
+     "sha256": "f16410de45d24d3e1fb17270eb84749bf22a59d1977ac35ae9977302c4e4ae1c",
+     "size": 33188803
+    },
+    "route": {
+     "name": "louisiana.route",
+     "sha256": "bb5e8f79fdafa3871c204fc317ca78405e3f5315be024f7cd05bd92b5fa8de92",
+     "size": 16467872
+    },
+    "search": {
+     "name": "louisiana.search",
+     "sha256": "01a347422a1a0832431dfab00a08c3ce0439c991e0b2103281f97b546a781ab6",
+     "size": 14451050
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "louisiana",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "db79049f9ab3effc",
+ "region": "louisiana",
+ "schema": 1
+}
