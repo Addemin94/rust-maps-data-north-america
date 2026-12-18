@@ -1,0 +1,1111 @@
+{
+  "binaries": "latest",
+  "pipeline_suffix": "r2",
+  "data_repo": "Addemin94/rust-maps-data-north-america",
+  "hub_repo": "Addemin94/rust-maps-data",
+  "sources": [
+    {
+      "name": "openstreetmap.fr",
+      "region_key": "osmfr",
+      "pbf": "https://download.openstreetmap.fr/extracts/{path}-latest.osm.pbf",
+      "md5": null,
+      "state": "https://download.openstreetmap.fr/extracts/{path}.state.txt",
+      "poly": "https://download.openstreetmap.fr/polygons/{path}.poly"
+    },
+    {
+      "name": "openstreetmap.fr-parent",
+      "region_key": "osmfr_parent",
+      "pbf": "https://download.openstreetmap.fr/extracts/{path}-latest.osm.pbf",
+      "md5": null,
+      "state": "https://download.openstreetmap.fr/extracts/{path}.state.txt",
+      "poly": null
+    }
+  ],
+  "keep_releases_per_region": 2,
+  "patches": {
+    "enabled": true,
+    "bases": 2,
+    "epoch_max_days": 28,
+    "state_release": "builder-state",
+    "hourly": true,
+    "levels": [
+      24
+    ],
+    "epoch_edge": false,
+    "keep_patch_days": 28,
+    "resync_days": 35,
+    "note": "rust-maps builder: every build of an epoch is encoded against the previous build's epoch and ships patches from the previous build and the last daily anchor (levels [24]: the first build of each UTC day is a daily anchor with full files); a fresh epoch after epoch_max_days or a pipeline_version change. hourly: every run (6 h cron) rolls each region forward with the planet's hourly diffs (`replication`, downloaded once per run), clipped to the region's extract polygon (builder --poly); the OSM state (the PBF, saved by each daily anchor; the builds in between re-apply the run's cached planet diffs since) lives in `state_release`; an extract (openstreetmap.fr) only for the first build or a resync every resync_days (35); nodes the OSM API budget left out at the edge stay pending and later anchors ask for them; regions without an osm.fr extract are cut from its europe extract by bases.yml (never re-downloaded automatically).",
+    "replication": "https://planet.openstreetmap.org/replication/hour",
+    "api_budget_per_run": 500,
+    "api_budget_per_region": 6
+  },
+  "keep_binary_releases": 5,
+  "cut_sets": {},
+  "regions": [
+    {
+      "id": "alabama",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/alabama.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "alaska",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/alaska.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "alberta",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/alberta.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "anguilla",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/anguilla.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "antigua-and-barbuda",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/antigua-and-barbuda.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "arizona",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/arizona.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "arkansas",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/arkansas.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "aruba",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/aruba.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "bahamas",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/bahamas.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "barbados",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/barbados.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "belize",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/belize.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "bermuda",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/bermuda.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "british-columbia",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/british-columbia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "british-virgin-islands",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/british-virgin-islands.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "california",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/california.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1,
+      "test_route": {
+        "from": [
+          34.0522,
+          -118.2437
+        ],
+        "to": [
+          37.7749,
+          -122.4194
+        ],
+        "profile": "car"
+      }
+    },
+    {
+      "id": "cayman-islands",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/cayman-islands.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "colorado",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/colorado.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "connecticut",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/connecticut.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "costa-rica",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/costa-rica.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "cuba",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/cuba.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "curacao",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/curacao.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "delaware",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/delaware.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "district-of-columbia",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/district-of-columbia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "dominica",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/dominica.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "dominican-republic",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/dominican-republic.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "el-salvador",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/el-salvador.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "florida",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/florida.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "georgia",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/georgia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "grenada",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/grenada.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "guadeloupe",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/guadeloupe.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "guatemala",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/guatemala.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "haiti",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/haiti.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "hawaii",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/hawaii.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "honduras",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/honduras.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "idaho",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/idaho.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "illinois",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/illinois.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "indiana",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/indiana.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "iowa",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/iowa.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "jamaica",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/jamaica.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "kansas",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/kansas.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "kentucky",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/kentucky.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "louisiana",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/louisiana.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "maine",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/maine.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "manitoba",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/manitoba.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "martinique",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/martinique.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "maryland",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/maryland.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "massachusetts",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/massachusetts.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "mexico",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/mexico.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1,
+      "test_route": {
+        "from": [
+          19.4326,
+          -99.1332
+        ],
+        "to": [
+          19.0414,
+          -98.2063
+        ],
+        "profile": "car"
+      }
+    },
+    {
+      "id": "michigan",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/michigan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "minnesota",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/minnesota.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "mississippi",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/mississippi.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "missouri",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/missouri.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "montana",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/montana.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "montserrat",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/montserrat.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "nebraska",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/nebraska.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "nevada",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/nevada.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "new-brunswick",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/new-brunswick.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "new-hampshire",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/new-hampshire.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "new-jersey",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/new-jersey.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "new-mexico",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/new-mexico.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "new-york",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/new-york.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1,
+      "test_route": {
+        "from": [
+          40.7128,
+          -74.006
+        ],
+        "to": [
+          42.6526,
+          -73.7562
+        ],
+        "profile": "car"
+      }
+    },
+    {
+      "id": "newfoundland-and-labrador",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/newfoundland-and-labrador.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "nicaragua",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/nicaragua.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "north-carolina",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/north-carolina.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "north-dakota",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/north-dakota.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "northwest-territories",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/northwest-territories.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "nova-scotia",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/nova-scotia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "nunavut",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/nunavut.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "ohio",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/ohio.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "oklahoma",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/oklahoma.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "ontario",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/ontario.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1,
+      "test_route": {
+        "from": [
+          43.6532,
+          -79.3832
+        ],
+        "to": [
+          45.4215,
+          -75.6972
+        ],
+        "profile": "car"
+      }
+    },
+    {
+      "id": "oregon",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/oregon.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "panama",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/panama.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "pennsylvania",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/pennsylvania.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "prince-edward-island",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/prince-edward-island.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "puerto-rico",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/puerto-rico.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "quebec",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/quebec.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "rhode-island",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/rhode-island.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "saint-barthelemy",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/saint-barthelemy.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "saint-kitts-and-nevis",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/saint-kitts-and-nevis.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "saint-lucia",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/saint-lucia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "saint-martin",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/saint-martin.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "saint-pierre-and-miquelon",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/saint-pierre-and-miquelon.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "saint-vincent-and-the-grenadines",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/saint-vincent-and-the-grenadines.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "saskatchewan",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/saskatchewan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "sint-maarten",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/sint-maarten.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "south-carolina",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/south-carolina.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "south-dakota",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/south-dakota.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "tennessee",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/tennessee.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "texas",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/texas.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1,
+      "test_route": {
+        "from": [
+          29.7604,
+          -95.3698
+        ],
+        "to": [
+          32.7767,
+          -96.797
+        ],
+        "profile": "car"
+      }
+    },
+    {
+      "id": "trinidad-and-tobago",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/trinidad-and-tobago.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "turks-and-caicos-islands",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/turks-and-caicos-islands.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "united-states-virgin-islands",
+      "osmfr_parent": "central-america",
+      "poly": "pipeline/polys/united-states-virgin-islands.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "utah",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/utah.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "vermont",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/vermont.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "virginia",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/virginia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "washington",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/washington.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "west-virginia",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/west-virginia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "wisconsin",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/wisconsin.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "wyoming",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/wyoming.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "yukon",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/yukon.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    }
+  ]
+}

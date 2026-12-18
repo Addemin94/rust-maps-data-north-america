@@ -1,0 +1,35 @@
+# Region bases of this data repo (by hand, rarely): the hub's reusable pipeline-bases.yml cuts the
+# regions without an osm.fr extract of their own (`osmfr_parent`) out of their parent extract and
+# stores them as their OSM state. Never overlaps a map build (same concurrency group). A
+# continent repo has this same file with `uses: Addemin94/rust-maps-data/.github/workflows/pipeline-bases.yml@<sha>`
+# and `pipeline_ref: <sha>`.
+
+name: Region bases
+
+on:
+  workflow_dispatch:
+    inputs:
+      regions:
+        description: "Comma-separated region ids (empty = every region with osmfr_parent)"
+        type: string
+        default: ""
+      if_newer:
+        description: "Only when the continent extract is newer than a region's base (the schedule gate's periodic re-cut)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: build-maps
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  bases:
+    permissions:
+      contents: write
+    uses: Addemin94/rust-maps-data/.github/workflows/pipeline-bases.yml@eaaaac91b2d67b17a5c7cdbf0f4a6cacbad561df
+    with:
+      regions: ${{ inputs.regions }}
+      if_newer: ${{ inputs.if_newer }}
+      pipeline_ref: eaaaac91b2d67b17a5c7cdbf0f4a6cacbad561df
