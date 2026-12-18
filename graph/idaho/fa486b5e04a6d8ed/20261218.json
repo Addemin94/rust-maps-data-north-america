@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:06:34Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "idaho.1m.hxb",
+      "sha256": "feeb836e453ebe821988db2703c23dcf00f44625789a4bbeb70b6aec7d57ae59",
+      "size": 29572714
+     },
+     {
+      "name": "idaho.route",
+      "sha256": "cc77a9bd03c9916d623004f817e8bff42128176bd19219b5708c8df3a1c113cf",
+      "size": 16906464
+     },
+     {
+      "name": "idaho.areas",
+      "sha256": "e149b19e986edb563f444920f29d4de05c8c7f3ac52e7b2ea08585deb9942f5c",
+      "size": 13900
+     },
+     {
+      "name": "idaho.search",
+      "sha256": "6800211815618042cba87dea510145c3c109f62fa806367bb12328bd4ac077ea",
+      "size": 11034958
+     },
+     {
+      "name": "idaho.coverage.geojson",
+      "sha256": "ab0c69aaa20140029bbb10324fb3a588e818666479c9d64252c13727d9648e35",
+      "size": 48523
+     }
+    ],
+    "name": "idaho.tar.zst",
+    "sha256": "ac1fc45bf58c191145eee229030708c105f32c63cf9434bd8c60741459b0300c",
+    "size": 45733228
+   },
+   "epoch": "fa486b5e04a6d8ed",
+   "epoch_started": "2026-12-18T18:06:34Z",
+   "files": {
+    "areas": {
+     "name": "idaho.areas",
+     "sha256": "e149b19e986edb563f444920f29d4de05c8c7f3ac52e7b2ea08585deb9942f5c",
+     "size": 13900
+    },
+    "hxb": {
+     "name": "idaho.1m.hxb",
+     "sha256": "feeb836e453ebe821988db2703c23dcf00f44625789a4bbeb70b6aec7d57ae59",
+     "size": 29572714
+    },
+    "route": {
+     "name": "idaho.route",
+     "sha256": "cc77a9bd03c9916d623004f817e8bff42128176bd19219b5708c8df3a1c113cf",
+     "size": 16906464
+    },
+    "search": {
+     "name": "idaho.search",
+     "sha256": "6800211815618042cba87dea510145c3c109f62fa806367bb12328bd4ac077ea",
+     "size": 11034958
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "idaho",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "fa486b5e04a6d8ed",
+ "region": "idaho",
+ "schema": 1
+}
