@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:07:35Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "arkansas.1m.hxb",
+      "sha256": "bf2caa7514ed3a50ac27c636dcb0fdd67f5d75eff508703488d000f9de1e27f0",
+      "size": 27122856
+     },
+     {
+      "name": "arkansas.route",
+      "sha256": "78bc5ea470a7957f8d3019c4cc14d5f934577ba6b2b3fe26412dd6af9760f0ee",
+      "size": 16578872
+     },
+     {
+      "name": "arkansas.areas",
+      "sha256": "c46a36158fb3671b42cf5f202758305a685ab96eef05656a5d44a65246b67f41",
+      "size": 27696
+     },
+     {
+      "name": "arkansas.search",
+      "sha256": "d8a43832efd06284e61c1ad6237cdb2d8755dd4a453dce893f8448a7ca313eed",
+      "size": 14463890
+     },
+     {
+      "name": "arkansas.coverage.geojson",
+      "sha256": "5a0e95ae03ef5e92e93918303ae52907680c6d3dd4f83be278289237d9bb4d86",
+      "size": 48556
+     }
+    ],
+    "name": "arkansas.tar.zst",
+    "sha256": "5d57d9bbed0919c377ff95d5ba66755414b0161d4d88d346b19f037ed8959031",
+    "size": 44762222
+   },
+   "epoch": "2bcdaa7bb8dbefd0",
+   "epoch_started": "2026-12-18T18:07:35Z",
+   "files": {
+    "areas": {
+     "name": "arkansas.areas",
+     "sha256": "c46a36158fb3671b42cf5f202758305a685ab96eef05656a5d44a65246b67f41",
+     "size": 27696
+    },
+    "hxb": {
+     "name": "arkansas.1m.hxb",
+     "sha256": "bf2caa7514ed3a50ac27c636dcb0fdd67f5d75eff508703488d000f9de1e27f0",
+     "size": 27122856
+    },
+    "route": {
+     "name": "arkansas.route",
+     "sha256": "78bc5ea470a7957f8d3019c4cc14d5f934577ba6b2b3fe26412dd6af9760f0ee",
+     "size": 16578872
+    },
+    "search": {
+     "name": "arkansas.search",
+     "sha256": "d8a43832efd06284e61c1ad6237cdb2d8755dd4a453dce893f8448a7ca313eed",
+     "size": 14463890
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "arkansas",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "2bcdaa7bb8dbefd0",
+ "region": "arkansas",
+ "schema": 1
+}
