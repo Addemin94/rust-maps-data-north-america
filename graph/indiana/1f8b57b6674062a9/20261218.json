@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:04:57Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "indiana.1m.hxb",
+      "sha256": "3abec315070796e77f5cf83ff68371c3ae3799d417537a88d745432d946bf0fd",
+      "size": 53817187
+     },
+     {
+      "name": "indiana.route",
+      "sha256": "f2551fa1949a7f7bab4fe5b6dda685694af8404e85a09199424a4bcd38d56cfa",
+      "size": 47470960
+     },
+     {
+      "name": "indiana.areas",
+      "sha256": "ed0b259f396014e76c735e0d80d2dc935b8fa571d6b0559d7d1b4c27ff1f4456",
+      "size": 42657
+     },
+     {
+      "name": "indiana.search",
+      "sha256": "657829b05fd913b2b71dfef8f6934d604b37e643332be89c030a347c4cae1650",
+      "size": 22041854
+     },
+     {
+      "name": "indiana.coverage.geojson",
+      "sha256": "107f57b776603734ba6a90c0523d1c47c4ac843e38297cb6ac478049f348b71c",
+      "size": 48721
+     }
+    ],
+    "name": "indiana.tar.zst",
+    "sha256": "d3694284b62685bfc98f412d491da5a0ebf9dd156e8509957e9656244ebdba9f",
+    "size": 97798874
+   },
+   "epoch": "1f8b57b6674062a9",
+   "epoch_started": "2026-12-18T18:04:57Z",
+   "files": {
+    "areas": {
+     "name": "indiana.areas",
+     "sha256": "ed0b259f396014e76c735e0d80d2dc935b8fa571d6b0559d7d1b4c27ff1f4456",
+     "size": 42657
+    },
+    "hxb": {
+     "name": "indiana.1m.hxb",
+     "sha256": "3abec315070796e77f5cf83ff68371c3ae3799d417537a88d745432d946bf0fd",
+     "size": 53817187
+    },
+    "route": {
+     "name": "indiana.route",
+     "sha256": "f2551fa1949a7f7bab4fe5b6dda685694af8404e85a09199424a4bcd38d56cfa",
+     "size": 47470960
+    },
+    "search": {
+     "name": "indiana.search",
+     "sha256": "657829b05fd913b2b71dfef8f6934d604b37e643332be89c030a347c4cae1650",
+     "size": 22041854
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "indiana",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "1f8b57b6674062a9",
+ "region": "indiana",
+ "schema": 1
+}
