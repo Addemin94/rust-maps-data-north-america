@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T17:54:44Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "ontario.1m.hxb",
+      "sha256": "67dc64f135af033804f0d0e8f66990a2773dbbce07c64c3ac59aae37591f9503",
+      "size": 246212605
+     },
+     {
+      "name": "ontario.route",
+      "sha256": "75c8bc9e616a5599c2080aac0c5f9bb4e742b157f9c34f059be9a6082c3c4f6d",
+      "size": 59432824
+     },
+     {
+      "name": "ontario.areas",
+      "sha256": "ab69bca2a1012530568b54723491fae924b06f8f3656cc9a9bf1a0574e59b13c",
+      "size": 95865
+     },
+     {
+      "name": "ontario.search",
+      "sha256": "414f7915ae9e01fe4764b205c940033ae5db983154b3483384ce7bfd01551cc1",
+      "size": 58748995
+     },
+     {
+      "name": "ontario.coverage.geojson",
+      "sha256": "c269a45c5c9cd250b30f0d6fa0cc520000c2294a28896788414cddcc111323be",
+      "size": 6482
+     }
+    ],
+    "name": "ontario.tar.zst",
+    "sha256": "f5283f8ec815fc6655fbb814987eedb3dc9f57443f2db6e121754216efd7ecbb",
+    "size": 317839205
+   },
+   "epoch": "0197061e7034cd20",
+   "epoch_started": "2026-12-18T17:54:44Z",
+   "files": {
+    "areas": {
+     "name": "ontario.areas",
+     "sha256": "ab69bca2a1012530568b54723491fae924b06f8f3656cc9a9bf1a0574e59b13c",
+     "size": 95865
+    },
+    "hxb": {
+     "name": "ontario.1m.hxb",
+     "sha256": "67dc64f135af033804f0d0e8f66990a2773dbbce07c64c3ac59aae37591f9503",
+     "size": 246212605
+    },
+    "route": {
+     "name": "ontario.route",
+     "sha256": "75c8bc9e616a5599c2080aac0c5f9bb4e742b157f9c34f059be9a6082c3c4f6d",
+     "size": 59432824
+    },
+    "search": {
+     "name": "ontario.search",
+     "sha256": "414f7915ae9e01fe4764b205c940033ae5db983154b3483384ce7bfd01551cc1",
+     "size": 58748995
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "ontario",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "0197061e7034cd20",
+ "region": "ontario",
+ "schema": 1
+}
