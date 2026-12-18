@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:06:05Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "kentucky.1m.hxb",
+      "sha256": "fafe59ce1fefcb96323cf104f2180f701fec711adbf7ca356e839842a2c4c549",
+      "size": 34219478
+     },
+     {
+      "name": "kentucky.route",
+      "sha256": "91a1b41572f7b6cd024fc620bbc2b4cf388c34f65cc9a2d938e3c6531269642e",
+      "size": 19752728
+     },
+     {
+      "name": "kentucky.areas",
+      "sha256": "f1e298e47630b4feee7ac6e9ea9aac4bab3e4f77ed87d9eddd198b24cae401ce",
+      "size": 37827
+     },
+     {
+      "name": "kentucky.search",
+      "sha256": "45004571ec2d3021c12f2e8c999435ddea58e413b94f6ffdeed2fddb1b60e388",
+      "size": 20163661
+     },
+     {
+      "name": "kentucky.coverage.geojson",
+      "sha256": "7f5ba3979e742273a827eb6c03ba27636b979c4daaadcd8e822d38d6fa87b36d",
+      "size": 48578
+     }
+    ],
+    "name": "kentucky.tar.zst",
+    "sha256": "f668c574d278ac52ad2b7237552f7c006120adacf6a62dd09348181ede7edaf8",
+    "size": 56217481
+   },
+   "epoch": "dd678b72df25667f",
+   "epoch_started": "2026-12-18T18:06:05Z",
+   "files": {
+    "areas": {
+     "name": "kentucky.areas",
+     "sha256": "f1e298e47630b4feee7ac6e9ea9aac4bab3e4f77ed87d9eddd198b24cae401ce",
+     "size": 37827
+    },
+    "hxb": {
+     "name": "kentucky.1m.hxb",
+     "sha256": "fafe59ce1fefcb96323cf104f2180f701fec711adbf7ca356e839842a2c4c549",
+     "size": 34219478
+    },
+    "route": {
+     "name": "kentucky.route",
+     "sha256": "91a1b41572f7b6cd024fc620bbc2b4cf388c34f65cc9a2d938e3c6531269642e",
+     "size": 19752728
+    },
+    "search": {
+     "name": "kentucky.search",
+     "sha256": "45004571ec2d3021c12f2e8c999435ddea58e413b94f6ffdeed2fddb1b60e388",
+     "size": 20163661
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "kentucky",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "dd678b72df25667f",
+ "region": "kentucky",
+ "schema": 1
+}
