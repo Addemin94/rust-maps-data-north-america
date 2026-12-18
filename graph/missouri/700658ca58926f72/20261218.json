@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:05:13Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "missouri.1m.hxb",
+      "sha256": "688c17a3a7a8feea934cf8964a3fe60d464968c4f80e3d7341d0d4eddce39199",
+      "size": 53757284
+     },
+     {
+      "name": "missouri.route",
+      "sha256": "51de68bb5e9381a04420f78412e0dc3278dfcc413d1edd9c40c1876674f44e38",
+      "size": 43181272
+     },
+     {
+      "name": "missouri.areas",
+      "sha256": "3a070708d1f72bf3b92664020a6c4ca96fcae55d60b8a211335aed7c6c12fc2d",
+      "size": 62373
+     },
+     {
+      "name": "missouri.search",
+      "sha256": "f5f306fa53835f0bd0611188b3f0b9bd3fc1c0bd84528ff43f4d58dd2f67db29",
+      "size": 23541465
+     },
+     {
+      "name": "missouri.coverage.geojson",
+      "sha256": "2bc3c8e74a1853333ed4896582f291e72c36800c6f17841a66ecacc394c3f47a",
+      "size": 48928
+     }
+    ],
+    "name": "missouri.tar.zst",
+    "sha256": "aaf62357362545af50ae05fc8fda15783c684ff5d6a1e1d2daaf16691a047088",
+    "size": 95430386
+   },
+   "epoch": "700658ca58926f72",
+   "epoch_started": "2026-12-18T18:05:13Z",
+   "files": {
+    "areas": {
+     "name": "missouri.areas",
+     "sha256": "3a070708d1f72bf3b92664020a6c4ca96fcae55d60b8a211335aed7c6c12fc2d",
+     "size": 62373
+    },
+    "hxb": {
+     "name": "missouri.1m.hxb",
+     "sha256": "688c17a3a7a8feea934cf8964a3fe60d464968c4f80e3d7341d0d4eddce39199",
+     "size": 53757284
+    },
+    "route": {
+     "name": "missouri.route",
+     "sha256": "51de68bb5e9381a04420f78412e0dc3278dfcc413d1edd9c40c1876674f44e38",
+     "size": 43181272
+    },
+    "search": {
+     "name": "missouri.search",
+     "sha256": "f5f306fa53835f0bd0611188b3f0b9bd3fc1c0bd84528ff43f4d58dd2f67db29",
+     "size": 23541465
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "missouri",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "700658ca58926f72",
+ "region": "missouri",
+ "schema": 1
+}
