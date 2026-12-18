@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:09:14Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "nicaragua.1m.hxb",
+      "sha256": "4a2f867a2faa05f7aa7c8e050b8918a4c7afc3695d196c3edf63838ba79760d7",
+      "size": 17975765
+     },
+     {
+      "name": "nicaragua.route",
+      "sha256": "d61914ee067d79839398368061470e7b7e9235d8f7b9257911452fba99095b95",
+      "size": 3072760
+     },
+     {
+      "name": "nicaragua.areas",
+      "sha256": "5ac08ff35c8dbaec2f33f1e3c9d3e9af76d05231c0493671fe8043e0ab5bf8a2",
+      "size": 267507
+     },
+     {
+      "name": "nicaragua.search",
+      "sha256": "b0ce5be57c79f38e532c6419df184438045543adf1af0317f6e0d00e3e42a1fd",
+      "size": 4635873
+     },
+     {
+      "name": "nicaragua.coverage.geojson",
+      "sha256": "fbb432e6835bf7cc6383dce59ea57130ab39f42d438a9b380eedeec6bf5b63b1",
+      "size": 8300
+     }
+    ],
+    "name": "nicaragua.tar.zst",
+    "sha256": "5822424c9c52024e0968c5d5eb9d257513eb802440a317c3deff9d8941c6a2b1",
+    "size": 22466439
+   },
+   "epoch": "47a0c48033a146b0",
+   "epoch_started": "2026-12-18T18:09:14Z",
+   "files": {
+    "areas": {
+     "name": "nicaragua.areas",
+     "sha256": "5ac08ff35c8dbaec2f33f1e3c9d3e9af76d05231c0493671fe8043e0ab5bf8a2",
+     "size": 267507
+    },
+    "hxb": {
+     "name": "nicaragua.1m.hxb",
+     "sha256": "4a2f867a2faa05f7aa7c8e050b8918a4c7afc3695d196c3edf63838ba79760d7",
+     "size": 17975765
+    },
+    "route": {
+     "name": "nicaragua.route",
+     "sha256": "d61914ee067d79839398368061470e7b7e9235d8f7b9257911452fba99095b95",
+     "size": 3072760
+    },
+    "search": {
+     "name": "nicaragua.search",
+     "sha256": "b0ce5be57c79f38e532c6419df184438045543adf1af0317f6e0d00e3e42a1fd",
+     "size": 4635873
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "nicaragua",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "47a0c48033a146b0",
+ "region": "nicaragua",
+ "schema": 1
+}
