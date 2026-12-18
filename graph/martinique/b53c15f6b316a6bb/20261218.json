@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:10:14Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "martinique.1m.hxb",
+      "sha256": "0801713596bae677a5310dfbd8697a96feb06d72e98d7fb01bb847b43202ebf3",
+      "size": 4574767
+     },
+     {
+      "name": "martinique.route",
+      "sha256": "dc7110c9174752534a6e50b5171bad38c327f18e4e2399bd74a6a6a2400d8621",
+      "size": 957136
+     },
+     {
+      "name": "martinique.areas",
+      "sha256": "6b5614f75d2d31a0d303fc8ff41f4aee04d72716f5c6687dfdc59d1625c596c2",
+      "size": 8024
+     },
+     {
+      "name": "martinique.search",
+      "sha256": "9106c5db71ab34091ef0aea90e77c951a5af01776f9f2f4bc2ec095b7dbc8163",
+      "size": 1775622
+     },
+     {
+      "name": "martinique.coverage.geojson",
+      "sha256": "e436b4a252cd3c23d6ed5933d954c6e7dffea8714fe12cb8d821d193bfff9ed6",
+      "size": 1493
+     }
+    ],
+    "name": "martinique.tar.zst",
+    "sha256": "5509aa4906372fb5c65985425cc84f76eb2b4ec25122bca04066f5b9491d9060",
+    "size": 6172917
+   },
+   "epoch": "b53c15f6b316a6bb",
+   "epoch_started": "2026-12-18T18:10:14Z",
+   "files": {
+    "areas": {
+     "name": "martinique.areas",
+     "sha256": "6b5614f75d2d31a0d303fc8ff41f4aee04d72716f5c6687dfdc59d1625c596c2",
+     "size": 8024
+    },
+    "hxb": {
+     "name": "martinique.1m.hxb",
+     "sha256": "0801713596bae677a5310dfbd8697a96feb06d72e98d7fb01bb847b43202ebf3",
+     "size": 4574767
+    },
+    "route": {
+     "name": "martinique.route",
+     "sha256": "dc7110c9174752534a6e50b5171bad38c327f18e4e2399bd74a6a6a2400d8621",
+     "size": 957136
+    },
+    "search": {
+     "name": "martinique.search",
+     "sha256": "9106c5db71ab34091ef0aea90e77c951a5af01776f9f2f4bc2ec095b7dbc8163",
+     "size": 1775622
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "martinique",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "b53c15f6b316a6bb",
+ "region": "martinique",
+ "schema": 1
+}
