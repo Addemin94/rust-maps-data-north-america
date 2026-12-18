@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:08:15Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "wyoming.1m.hxb",
+      "sha256": "a44c2846c3d099e9f6cc0605824085c0d77bc6dd49a1e4a798fbf1610a649f87",
+      "size": 26015998
+     },
+     {
+      "name": "wyoming.route",
+      "sha256": "dc4b8ebe21abb4b13b25f95e9503ab34914a5bdd02572c1ff89643832d9b8198",
+      "size": 8160160
+     },
+     {
+      "name": "wyoming.areas",
+      "sha256": "8387cc5af893bf284c85bf90d39b40d7c2d583dda3edf241cfdec98eef706341",
+      "size": 6314
+     },
+     {
+      "name": "wyoming.search",
+      "sha256": "b290753016c1e0ed39717d772fc5acfcfe73513371f72b190c2d6b8c99e873c2",
+      "size": 3452895
+     },
+     {
+      "name": "wyoming.coverage.geojson",
+      "sha256": "da2bfb9c2bf1d8e9b541e91fef5506105dfa7081b74a75736431c4275bcf7e05",
+      "size": 25278
+     }
+    ],
+    "name": "wyoming.tar.zst",
+    "sha256": "0932872475f9c3a861eab2ffe188ce37298e7425a16e904fbace19c9e00e1f04",
+    "size": 33725815
+   },
+   "epoch": "16e945c073b41e76",
+   "epoch_started": "2026-12-18T18:08:15Z",
+   "files": {
+    "areas": {
+     "name": "wyoming.areas",
+     "sha256": "8387cc5af893bf284c85bf90d39b40d7c2d583dda3edf241cfdec98eef706341",
+     "size": 6314
+    },
+    "hxb": {
+     "name": "wyoming.1m.hxb",
+     "sha256": "a44c2846c3d099e9f6cc0605824085c0d77bc6dd49a1e4a798fbf1610a649f87",
+     "size": 26015998
+    },
+    "route": {
+     "name": "wyoming.route",
+     "sha256": "dc4b8ebe21abb4b13b25f95e9503ab34914a5bdd02572c1ff89643832d9b8198",
+     "size": 8160160
+    },
+    "search": {
+     "name": "wyoming.search",
+     "sha256": "b290753016c1e0ed39717d772fc5acfcfe73513371f72b190c2d6b8c99e873c2",
+     "size": 3452895
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "wyoming",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "16e945c073b41e76",
+ "region": "wyoming",
+ "schema": 1
+}
