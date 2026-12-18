@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T17:54:27Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "nunavut.1m.hxb",
+      "sha256": "099f23dfb05622c47b283d8bc8b0b0c66af3bec67421e682e2afc92cc56c8410",
+      "size": 294792325
+     },
+     {
+      "name": "nunavut.route",
+      "sha256": "c41a649b26a99dc4706fbe51b97df10d9dbfaf80e4e0283e295fc775e4a844a8",
+      "size": 335432
+     },
+     {
+      "name": "nunavut.areas",
+      "sha256": "fd8c3c1f954e82593c2bd2bc2fa3cd494d0d50770b7a61e5e1eccafbc2527491",
+      "size": 4882
+     },
+     {
+      "name": "nunavut.search",
+      "sha256": "74cc7b5e1b170c21caec66ff5f82927342c280d32d922c5debae56bdbdf19926",
+      "size": 960165
+     },
+     {
+      "name": "nunavut.coverage.geojson",
+      "sha256": "d99356efab3100c236ddcacb6dd4a1256de25215c44878044be6b7c3e3b5d7a5",
+      "size": 2521
+     }
+    ],
+    "name": "nunavut.tar.zst",
+    "sha256": "2c582fdb36fc13e52fb9c4d37eaa458eb5eb8cd11ea97ad8b72e4a9842c690bf",
+    "size": 294661842
+   },
+   "epoch": "a4eaaa3e0e2ddf4d",
+   "epoch_started": "2026-12-18T17:54:27Z",
+   "files": {
+    "areas": {
+     "name": "nunavut.areas",
+     "sha256": "fd8c3c1f954e82593c2bd2bc2fa3cd494d0d50770b7a61e5e1eccafbc2527491",
+     "size": 4882
+    },
+    "hxb": {
+     "name": "nunavut.1m.hxb",
+     "sha256": "099f23dfb05622c47b283d8bc8b0b0c66af3bec67421e682e2afc92cc56c8410",
+     "size": 294792325
+    },
+    "route": {
+     "name": "nunavut.route",
+     "sha256": "c41a649b26a99dc4706fbe51b97df10d9dbfaf80e4e0283e295fc775e4a844a8",
+     "size": 335432
+    },
+    "search": {
+     "name": "nunavut.search",
+     "sha256": "74cc7b5e1b170c21caec66ff5f82927342c280d32d922c5debae56bdbdf19926",
+     "size": 960165
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "nunavut",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "a4eaaa3e0e2ddf4d",
+ "region": "nunavut",
+ "schema": 1
+}
