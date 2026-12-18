@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:08:46Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "puerto-rico.1m.hxb",
+      "sha256": "a5f98b99e40a596a10bd7c5f970a612f88d191375636374ecf8fb96e20302d4d",
+      "size": 18570626
+     },
+     {
+      "name": "puerto-rico.route",
+      "sha256": "92372d167b0c6cb6e8567bc75977196c86b9f44a5a65a4aae032ec649db8b007",
+      "size": 4949320
+     },
+     {
+      "name": "puerto-rico.areas",
+      "sha256": "acbdd77c20705578758f6e39a6ce337f972c5b6a9c73380b7fd4c9c7f0acdff2",
+      "size": 61877
+     },
+     {
+      "name": "puerto-rico.search",
+      "sha256": "ee5c5655506577ae79dd048dfd9a679aed5c6bd7208e98ce0d6d336ced06e1c4",
+      "size": 6710014
+     },
+     {
+      "name": "puerto-rico.coverage.geojson",
+      "sha256": "14736cd165b099a0c5613134b86dec39d482eeddc2d48e0adfc9a2934a0fb281",
+      "size": 2267
+     }
+    ],
+    "name": "puerto-rico.tar.zst",
+    "sha256": "99a14306c0e3a355d76ca0b5a9bfe0adbdb8bc6986f638a9571c5fa21352a4bb",
+    "size": 25182078
+   },
+   "epoch": "13209eb9894b24d4",
+   "epoch_started": "2026-12-18T18:08:46Z",
+   "files": {
+    "areas": {
+     "name": "puerto-rico.areas",
+     "sha256": "acbdd77c20705578758f6e39a6ce337f972c5b6a9c73380b7fd4c9c7f0acdff2",
+     "size": 61877
+    },
+    "hxb": {
+     "name": "puerto-rico.1m.hxb",
+     "sha256": "a5f98b99e40a596a10bd7c5f970a612f88d191375636374ecf8fb96e20302d4d",
+     "size": 18570626
+    },
+    "route": {
+     "name": "puerto-rico.route",
+     "sha256": "92372d167b0c6cb6e8567bc75977196c86b9f44a5a65a4aae032ec649db8b007",
+     "size": 4949320
+    },
+    "search": {
+     "name": "puerto-rico.search",
+     "sha256": "ee5c5655506577ae79dd048dfd9a679aed5c6bd7208e98ce0d6d336ced06e1c4",
+     "size": 6710014
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "puerto-rico",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "13209eb9894b24d4",
+ "region": "puerto-rico",
+ "schema": 1
+}
