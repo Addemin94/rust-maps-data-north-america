@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:07:50Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "nebraska.1m.hxb",
+      "sha256": "f43476186ff3067967d266c148949675218b97c0399b251af5560dc2fb3c5402",
+      "size": 25713639
+     },
+     {
+      "name": "nebraska.route",
+      "sha256": "976101eea21ef06e203a5be64d3a497fd4709db658d72887154606394f0d85da",
+      "size": 19312784
+     },
+     {
+      "name": "nebraska.areas",
+      "sha256": "5a5a5f41606d0510fcd2a7ffc4985f28345c4d7d21866e918b171c0308920435",
+      "size": 46713
+     },
+     {
+      "name": "nebraska.search",
+      "sha256": "7198f67dff091de6df8e300ff0292b71d13aed6f933355fffecb25f9cf89de64",
+      "size": 7439787
+     },
+     {
+      "name": "nebraska.coverage.geojson",
+      "sha256": "dfc401f39938d80130f69b86b9113fd0d729a1224e8393a35bd359f2d228c337",
+      "size": 48120
+     }
+    ],
+    "name": "nebraska.tar.zst",
+    "sha256": "8202ee3dae171a339af2f6a055fbdf05fd4511fd37bb027a10caa61c1e97888a",
+    "size": 43905401
+   },
+   "epoch": "b5c4e226336e5e4a",
+   "epoch_started": "2026-12-18T18:07:50Z",
+   "files": {
+    "areas": {
+     "name": "nebraska.areas",
+     "sha256": "5a5a5f41606d0510fcd2a7ffc4985f28345c4d7d21866e918b171c0308920435",
+     "size": 46713
+    },
+    "hxb": {
+     "name": "nebraska.1m.hxb",
+     "sha256": "f43476186ff3067967d266c148949675218b97c0399b251af5560dc2fb3c5402",
+     "size": 25713639
+    },
+    "route": {
+     "name": "nebraska.route",
+     "sha256": "976101eea21ef06e203a5be64d3a497fd4709db658d72887154606394f0d85da",
+     "size": 19312784
+    },
+    "search": {
+     "name": "nebraska.search",
+     "sha256": "7198f67dff091de6df8e300ff0292b71d13aed6f933355fffecb25f9cf89de64",
+     "size": 7439787
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "nebraska",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "b5c4e226336e5e4a",
+ "region": "nebraska",
+ "schema": 1
+}
