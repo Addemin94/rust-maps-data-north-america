@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:11:49Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "montserrat.1m.hxb",
+      "sha256": "a440522bfa68db387ced08dc31793cf430c9ae5f81dbc9e42a2cffcabee0b8ea",
+      "size": 193931
+     },
+     {
+      "name": "montserrat.route",
+      "sha256": "a7313c2bac23df4a45e2953d245bc4d6d6daae95b24b11c16bdf8de86ae7df94",
+      "size": 17568
+     },
+     {
+      "name": "montserrat.areas",
+      "sha256": "53989080184b47926a23e4fc426c6c976b0e5e467d9c2c1c428a7aab08a82040",
+      "size": 363
+     },
+     {
+      "name": "montserrat.search",
+      "sha256": "339fdc809e45b7d81d349a6dc8d31390fad3f3920c6f30d93fb75ba8e6a21971",
+      "size": 37896
+     },
+     {
+      "name": "montserrat.coverage.geojson",
+      "sha256": "d25a363bb840b7606e2bf4698d5d4ac6c7f4e790eafef77e3b6e24fde95a5adb",
+      "size": 963
+     }
+    ],
+    "name": "montserrat.tar.zst",
+    "sha256": "03d7d962c1cef23cb6010951c1727faa36d1cd00e7a2e771195ea7069af62c5f",
+    "size": 225888
+   },
+   "epoch": "f69fdb1ce7d1742d",
+   "epoch_started": "2026-12-18T18:11:49Z",
+   "files": {
+    "areas": {
+     "name": "montserrat.areas",
+     "sha256": "53989080184b47926a23e4fc426c6c976b0e5e467d9c2c1c428a7aab08a82040",
+     "size": 363
+    },
+    "hxb": {
+     "name": "montserrat.1m.hxb",
+     "sha256": "a440522bfa68db387ced08dc31793cf430c9ae5f81dbc9e42a2cffcabee0b8ea",
+     "size": 193931
+    },
+    "route": {
+     "name": "montserrat.route",
+     "sha256": "a7313c2bac23df4a45e2953d245bc4d6d6daae95b24b11c16bdf8de86ae7df94",
+     "size": 17568
+    },
+    "search": {
+     "name": "montserrat.search",
+     "sha256": "339fdc809e45b7d81d349a6dc8d31390fad3f3920c6f30d93fb75ba8e6a21971",
+     "size": 37896
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "montserrat",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "f69fdb1ce7d1742d",
+ "region": "montserrat",
+ "schema": 1
+}
