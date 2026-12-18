@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:08:45Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "new-brunswick.1m.hxb",
+      "sha256": "a7b57cccc0e0471978b3c375273a3af526f602c4902729b1ee1b1d45ece0b0d1",
+      "size": 16603035
+     },
+     {
+      "name": "new-brunswick.route",
+      "sha256": "5f5019dce6adef6164d9fb63ea68583e633437d269076343fba0315e3beb7d27",
+      "size": 3356088
+     },
+     {
+      "name": "new-brunswick.areas",
+      "sha256": "039a1a1079f38a7ad8ab26f3bce89172d17e0745dc1dd4237e749d43ac512e8f",
+      "size": 99504
+     },
+     {
+      "name": "new-brunswick.search",
+      "sha256": "3e09f8289740221d2a90fafd5ea35cad446b2b78f0133c30368df57d01a66478",
+      "size": 4009365
+     },
+     {
+      "name": "new-brunswick.coverage.geojson",
+      "sha256": "1953d8056edfeb56fd57f45679a3111966f0162785be8187548a0b4ee19f9cbc",
+      "size": 4574
+     }
+    ],
+    "name": "new-brunswick.tar.zst",
+    "sha256": "6cd5b251d41562612c872abc6f458f5ce4320d91bb0e015c03575aeeb48b0e69",
+    "size": 21152454
+   },
+   "epoch": "de04f6a55ff550c3",
+   "epoch_started": "2026-12-18T18:08:45Z",
+   "files": {
+    "areas": {
+     "name": "new-brunswick.areas",
+     "sha256": "039a1a1079f38a7ad8ab26f3bce89172d17e0745dc1dd4237e749d43ac512e8f",
+     "size": 99504
+    },
+    "hxb": {
+     "name": "new-brunswick.1m.hxb",
+     "sha256": "a7b57cccc0e0471978b3c375273a3af526f602c4902729b1ee1b1d45ece0b0d1",
+     "size": 16603035
+    },
+    "route": {
+     "name": "new-brunswick.route",
+     "sha256": "5f5019dce6adef6164d9fb63ea68583e633437d269076343fba0315e3beb7d27",
+     "size": 3356088
+    },
+    "search": {
+     "name": "new-brunswick.search",
+     "sha256": "3e09f8289740221d2a90fafd5ea35cad446b2b78f0133c30368df57d01a66478",
+     "size": 4009365
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "new-brunswick",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "de04f6a55ff550c3",
+ "region": "new-brunswick",
+ "schema": 1
+}
