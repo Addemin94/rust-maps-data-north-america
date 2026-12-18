@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:11:52Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "saint-barthelemy.1m.hxb",
+      "sha256": "8c9e2914e2292a60f36fd74ba2e9c03d82435febbb88c923b6c2cdec95160ac5",
+      "size": 373056
+     },
+     {
+      "name": "saint-barthelemy.route",
+      "sha256": "a18a1a9664e277c6b3ff3bf820e90d01df9cc82826a91a944bc20b2fdb505df1",
+      "size": 46992
+     },
+     {
+      "name": "saint-barthelemy.areas",
+      "sha256": "3f94a1fd5c0e115f709924cf6de711fa1127739d6afd2ab53db271a9c4257836",
+      "size": 599
+     },
+     {
+      "name": "saint-barthelemy.search",
+      "sha256": "4e4d100bb562f8bea7d4f97bf7b467b6e895776e608b87a6f5ddfd0e27797682",
+      "size": 163408
+     },
+     {
+      "name": "saint-barthelemy.coverage.geojson",
+      "sha256": "206d3d5e8531d56368785d6f823c6a3be9d9f5aa40369f783f843bfa43a3c275",
+      "size": 1225
+     }
+    ],
+    "name": "saint-barthelemy.tar.zst",
+    "sha256": "d20e4db4672703feedfcea9f7685eb9127c9870407799d089a6c6e197f5646f0",
+    "size": 496545
+   },
+   "epoch": "50eaced15653da1b",
+   "epoch_started": "2026-12-18T18:11:52Z",
+   "files": {
+    "areas": {
+     "name": "saint-barthelemy.areas",
+     "sha256": "3f94a1fd5c0e115f709924cf6de711fa1127739d6afd2ab53db271a9c4257836",
+     "size": 599
+    },
+    "hxb": {
+     "name": "saint-barthelemy.1m.hxb",
+     "sha256": "8c9e2914e2292a60f36fd74ba2e9c03d82435febbb88c923b6c2cdec95160ac5",
+     "size": 373056
+    },
+    "route": {
+     "name": "saint-barthelemy.route",
+     "sha256": "a18a1a9664e277c6b3ff3bf820e90d01df9cc82826a91a944bc20b2fdb505df1",
+     "size": 46992
+    },
+    "search": {
+     "name": "saint-barthelemy.search",
+     "sha256": "4e4d100bb562f8bea7d4f97bf7b467b6e895776e608b87a6f5ddfd0e27797682",
+     "size": 163408
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "saint-barthelemy",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "50eaced15653da1b",
+ "region": "saint-barthelemy",
+ "schema": 1
+}
