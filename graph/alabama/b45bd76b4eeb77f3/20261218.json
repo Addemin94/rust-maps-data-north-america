@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:06:22Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "alabama.1m.hxb",
+      "sha256": "c11e01dabfec075a74137c741ecbf01df90419fcda2f7ad5a79de88cff9c8c92",
+      "size": 39927024
+     },
+     {
+      "name": "alabama.route",
+      "sha256": "112a7ea43960fa5661e53aa2c90832368eb0aa2f3283bb2d388f110953f15371",
+      "size": 22489360
+     },
+     {
+      "name": "alabama.areas",
+      "sha256": "b2d6ce46119e49de95766c0a610722c03e6a783b5ba0f65bef5430c0a28ae8ad",
+      "size": 44284
+     },
+     {
+      "name": "alabama.search",
+      "sha256": "8223fe569eb57c3b648f792fc1acb138ef455e0286092f0a9c620c915b5c9374",
+      "size": 15217070
+     },
+     {
+      "name": "alabama.coverage.geojson",
+      "sha256": "9abd99dc6c2952089a935dbb1b8efacad54d1bcae0387289b419145417bcd07d",
+      "size": 49062
+     }
+    ],
+    "name": "alabama.tar.zst",
+    "sha256": "4d30a09b720dfc389a0ea13abc51159f569565787934193b39276546a2271297",
+    "size": 60878849
+   },
+   "epoch": "b45bd76b4eeb77f3",
+   "epoch_started": "2026-12-18T18:06:22Z",
+   "files": {
+    "areas": {
+     "name": "alabama.areas",
+     "sha256": "b2d6ce46119e49de95766c0a610722c03e6a783b5ba0f65bef5430c0a28ae8ad",
+     "size": 44284
+    },
+    "hxb": {
+     "name": "alabama.1m.hxb",
+     "sha256": "c11e01dabfec075a74137c741ecbf01df90419fcda2f7ad5a79de88cff9c8c92",
+     "size": 39927024
+    },
+    "route": {
+     "name": "alabama.route",
+     "sha256": "112a7ea43960fa5661e53aa2c90832368eb0aa2f3283bb2d388f110953f15371",
+     "size": 22489360
+    },
+    "search": {
+     "name": "alabama.search",
+     "sha256": "8223fe569eb57c3b648f792fc1acb138ef455e0286092f0a9c620c915b5c9374",
+     "size": 15217070
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "alabama",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "b45bd76b4eeb77f3",
+ "region": "alabama",
+ "schema": 1
+}
