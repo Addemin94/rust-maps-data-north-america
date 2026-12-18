@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:01:51Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "massachusetts.1m.hxb",
+      "sha256": "2b7c98d5ef7b570847f9197c5ed6ddbf939ae0e5e4f75196b74a4725849755d0",
+      "size": 64311055
+     },
+     {
+      "name": "massachusetts.route",
+      "sha256": "a66f4b32248129856d00823d9bf8b48ccb53da9cd4d4cacb38c2ea5390e0464f",
+      "size": 32313816
+     },
+     {
+      "name": "massachusetts.areas",
+      "sha256": "ac77839f809fe9b39cf6d39881659f374d13115c9064236bceceb40b59ba9e8c",
+      "size": 28171
+     },
+     {
+      "name": "massachusetts.search",
+      "sha256": "31bc88f1e63876ee99d0d9a7c8dfdcde4da2152980de6fd53cddc73f1b6f3f87",
+      "size": 36671145
+     },
+     {
+      "name": "massachusetts.coverage.geojson",
+      "sha256": "ed99eef70e2becf735549b5f6d39d72ede3f7874db93b0cc58bd563114b00d8b",
+      "size": 49863
+     }
+    ],
+    "name": "massachusetts.tar.zst",
+    "sha256": "be04461b3f5386ae75819cb51597cc9d7705927a1fcd575f3f18e18ece003b3c",
+    "size": 105091837
+   },
+   "epoch": "66bd30115e98eec4",
+   "epoch_started": "2026-12-18T18:01:51Z",
+   "files": {
+    "areas": {
+     "name": "massachusetts.areas",
+     "sha256": "ac77839f809fe9b39cf6d39881659f374d13115c9064236bceceb40b59ba9e8c",
+     "size": 28171
+    },
+    "hxb": {
+     "name": "massachusetts.1m.hxb",
+     "sha256": "2b7c98d5ef7b570847f9197c5ed6ddbf939ae0e5e4f75196b74a4725849755d0",
+     "size": 64311055
+    },
+    "route": {
+     "name": "massachusetts.route",
+     "sha256": "a66f4b32248129856d00823d9bf8b48ccb53da9cd4d4cacb38c2ea5390e0464f",
+     "size": 32313816
+    },
+    "search": {
+     "name": "massachusetts.search",
+     "sha256": "31bc88f1e63876ee99d0d9a7c8dfdcde4da2152980de6fd53cddc73f1b6f3f87",
+     "size": 36671145
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "massachusetts",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "66bd30115e98eec4",
+ "region": "massachusetts",
+ "schema": 1
+}
