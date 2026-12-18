@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:05:13Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "new-jersey.1m.hxb",
+      "sha256": "be3d22f757c49b53b52fe550ab44d1873f917388f476b514a9901e11ca135818",
+      "size": 43582057
+     },
+     {
+      "name": "new-jersey.route",
+      "sha256": "a1e9c75d9811c62cabebd140f9905403caeafe3aae9dcf9426ab81be9a1095f3",
+      "size": 29731520
+     },
+     {
+      "name": "new-jersey.areas",
+      "sha256": "a8bfd84a5f003d3ef5f1f599f12e88c4753b43922adb81f2eac9e32a1b2e43da",
+      "size": 40360
+     },
+     {
+      "name": "new-jersey.search",
+      "sha256": "5f664af855166606f7b11ab48b6a14d443aeb1ecb9b97bc272bf80215a26a40b",
+      "size": 18450494
+     },
+     {
+      "name": "new-jersey.coverage.geojson",
+      "sha256": "9a1d349c1900995d54bff74029cd3444f0997200743bb751c898d6815b1bf1d0",
+      "size": 49686
+     }
+    ],
+    "name": "new-jersey.tar.zst",
+    "sha256": "f8590247d0d5bcf0de7acc3e77d92e3d8ef037f66702320daf6f23ba02d0d888",
+    "size": 70401087
+   },
+   "epoch": "1787d103cc3e17e0",
+   "epoch_started": "2026-12-18T18:05:13Z",
+   "files": {
+    "areas": {
+     "name": "new-jersey.areas",
+     "sha256": "a8bfd84a5f003d3ef5f1f599f12e88c4753b43922adb81f2eac9e32a1b2e43da",
+     "size": 40360
+    },
+    "hxb": {
+     "name": "new-jersey.1m.hxb",
+     "sha256": "be3d22f757c49b53b52fe550ab44d1873f917388f476b514a9901e11ca135818",
+     "size": 43582057
+    },
+    "route": {
+     "name": "new-jersey.route",
+     "sha256": "a1e9c75d9811c62cabebd140f9905403caeafe3aae9dcf9426ab81be9a1095f3",
+     "size": 29731520
+    },
+    "search": {
+     "name": "new-jersey.search",
+     "sha256": "5f664af855166606f7b11ab48b6a14d443aeb1ecb9b97bc272bf80215a26a40b",
+     "size": 18450494
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "new-jersey",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "1787d103cc3e17e0",
+ "region": "new-jersey",
+ "schema": 1
+}
