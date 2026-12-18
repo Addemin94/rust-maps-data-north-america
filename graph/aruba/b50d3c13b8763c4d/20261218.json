@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:10:51Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "aruba.1m.hxb",
+      "sha256": "e8e05728f47d80023f09519752736b14b1a60728daa14088ee3763ddfc3f0bda",
+      "size": 1221379
+     },
+     {
+      "name": "aruba.route",
+      "sha256": "b5703e4f2685fefa3f9a86f27d5ad06609692a7310f8a4e7b9a02b298af5673d",
+      "size": 230520
+     },
+     {
+      "name": "aruba.areas",
+      "sha256": "868161d4f32eae139b0f19174f6cb60b9199df8369f5196009218e0470bba816",
+      "size": 403
+     },
+     {
+      "name": "aruba.search",
+      "sha256": "54f7a28925b020a1449d6d76e3917e5e08615a5151857ad1da1bb26240bc8b1a",
+      "size": 714147
+     },
+     {
+      "name": "aruba.coverage.geojson",
+      "sha256": "1fb1be0eaed1c226f0490daaa0049293e6bd30a3ab69f9a9ae7feeeedc9d1114",
+      "size": 1476
+     }
+    ],
+    "name": "aruba.tar.zst",
+    "sha256": "93deae96d8ab050b40bfb4b1107c573ea2105143e9591c9f298d0e868d798373",
+    "size": 1792316
+   },
+   "epoch": "b50d3c13b8763c4d",
+   "epoch_started": "2026-12-18T18:10:51Z",
+   "files": {
+    "areas": {
+     "name": "aruba.areas",
+     "sha256": "868161d4f32eae139b0f19174f6cb60b9199df8369f5196009218e0470bba816",
+     "size": 403
+    },
+    "hxb": {
+     "name": "aruba.1m.hxb",
+     "sha256": "e8e05728f47d80023f09519752736b14b1a60728daa14088ee3763ddfc3f0bda",
+     "size": 1221379
+    },
+    "route": {
+     "name": "aruba.route",
+     "sha256": "b5703e4f2685fefa3f9a86f27d5ad06609692a7310f8a4e7b9a02b298af5673d",
+     "size": 230520
+    },
+    "search": {
+     "name": "aruba.search",
+     "sha256": "54f7a28925b020a1449d6d76e3917e5e08615a5151857ad1da1bb26240bc8b1a",
+     "size": 714147
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "aruba",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "b50d3c13b8763c4d",
+ "region": "aruba",
+ "schema": 1
+}
