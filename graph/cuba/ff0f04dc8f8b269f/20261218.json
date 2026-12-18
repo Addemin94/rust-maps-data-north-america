@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:08:45Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "cuba.1m.hxb",
+      "sha256": "f8243377a65ba1611d72af85760bda96829e7b41d60600b2266c0599806dba65",
+      "size": 17500288
+     },
+     {
+      "name": "cuba.route",
+      "sha256": "5b7111f02536d98b0a82a807055e2836ff0ec02bf567524123b31410892d3c70",
+      "size": 7829904
+     },
+     {
+      "name": "cuba.areas",
+      "sha256": "ef36c7a902a645b6dd71bfb083640910c0921c5eb2f9476a71194e5a7d9b44c2",
+      "size": 42219
+     },
+     {
+      "name": "cuba.search",
+      "sha256": "79d3b068855da650cf1d07fbedf353e512d6062da756d6062dec161483fc72bb",
+      "size": 6948604
+     },
+     {
+      "name": "cuba.coverage.geojson",
+      "sha256": "1e0a7ea81b3545b8a1571809048d29b1a3493ba7038b3a4c1683295b83290302",
+      "size": 5313
+     }
+    ],
+    "name": "cuba.tar.zst",
+    "sha256": "b50f41050c5783a6cdcfffa890c3121692c3fc255fc02848ec4aa647ef68fada",
+    "size": 26397947
+   },
+   "epoch": "ff0f04dc8f8b269f",
+   "epoch_started": "2026-12-18T18:08:45Z",
+   "files": {
+    "areas": {
+     "name": "cuba.areas",
+     "sha256": "ef36c7a902a645b6dd71bfb083640910c0921c5eb2f9476a71194e5a7d9b44c2",
+     "size": 42219
+    },
+    "hxb": {
+     "name": "cuba.1m.hxb",
+     "sha256": "f8243377a65ba1611d72af85760bda96829e7b41d60600b2266c0599806dba65",
+     "size": 17500288
+    },
+    "route": {
+     "name": "cuba.route",
+     "sha256": "5b7111f02536d98b0a82a807055e2836ff0ec02bf567524123b31410892d3c70",
+     "size": 7829904
+    },
+    "search": {
+     "name": "cuba.search",
+     "sha256": "79d3b068855da650cf1d07fbedf353e512d6062da756d6062dec161483fc72bb",
+     "size": 6948604
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "cuba",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "ff0f04dc8f8b269f",
+ "region": "cuba",
+ "schema": 1
+}
