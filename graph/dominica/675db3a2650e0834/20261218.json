@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:11:16Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "dominica.1m.hxb",
+      "sha256": "770c4746dc9d086cd3d00a5bedbab8795f493f490d83bd2d126aef48255f254e",
+      "size": 717829
+     },
+     {
+      "name": "dominica.route",
+      "sha256": "e6a4488b998b21b9ad541cec238a16ab49266ddfcf3954ee18a3f34779b8a72e",
+      "size": 102056
+     },
+     {
+      "name": "dominica.areas",
+      "sha256": "f1d853d8333f3e76e5b5aee9da0684416d528f672824da1d5b7674e2a9baefa8",
+      "size": 951
+     },
+     {
+      "name": "dominica.search",
+      "sha256": "abb34dcceb5e6ac46ed3ad377f6dbc7d116dc6293605e21210f1ce76a09e4b39",
+      "size": 170653
+     },
+     {
+      "name": "dominica.coverage.geojson",
+      "sha256": "df7d66cffe826be57233dca7e173409982f22177193e70ac83001b80a8018eb9",
+      "size": 1363
+     }
+    ],
+    "name": "dominica.tar.zst",
+    "sha256": "42b1711d6b42f187736122cf3c027fe1b3eee49326dd30900c98b46ccca03aa9",
+    "size": 881906
+   },
+   "epoch": "675db3a2650e0834",
+   "epoch_started": "2026-12-18T18:11:16Z",
+   "files": {
+    "areas": {
+     "name": "dominica.areas",
+     "sha256": "f1d853d8333f3e76e5b5aee9da0684416d528f672824da1d5b7674e2a9baefa8",
+     "size": 951
+    },
+    "hxb": {
+     "name": "dominica.1m.hxb",
+     "sha256": "770c4746dc9d086cd3d00a5bedbab8795f493f490d83bd2d126aef48255f254e",
+     "size": 717829
+    },
+    "route": {
+     "name": "dominica.route",
+     "sha256": "e6a4488b998b21b9ad541cec238a16ab49266ddfcf3954ee18a3f34779b8a72e",
+     "size": 102056
+    },
+    "search": {
+     "name": "dominica.search",
+     "sha256": "abb34dcceb5e6ac46ed3ad377f6dbc7d116dc6293605e21210f1ce76a09e4b39",
+     "size": 170653
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "dominica",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "675db3a2650e0834",
+ "region": "dominica",
+ "schema": 1
+}
