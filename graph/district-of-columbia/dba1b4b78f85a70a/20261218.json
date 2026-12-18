@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:10:21Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "district-of-columbia.1m.hxb",
+      "sha256": "5bbd9e94cb27b7ad87a1f0bc809ef14a4be9eb4e925aa722f39d5f9b244827d2",
+      "size": 5750591
+     },
+     {
+      "name": "district-of-columbia.route",
+      "sha256": "aa0601f0ac7ba9c2ef35330bbdc67d984522158e150ff04061288e722dce1033",
+      "size": 4752664
+     },
+     {
+      "name": "district-of-columbia.areas",
+      "sha256": "1416c248e10931a9d75d1662bd5939ac5ede7760bdc523e96377a04f0a8bb8ca",
+      "size": 860
+     },
+     {
+      "name": "district-of-columbia.search",
+      "sha256": "83e346b706dc841017c7a2e54f35c8a3d2053d25b2f2d6034caf4bb32b6e2101",
+      "size": 2893133
+     },
+     {
+      "name": "district-of-columbia.coverage.geojson",
+      "sha256": "cdd0a34aad1ef08dc465c859638eaacf676c1e886315ff3ace5b9bee993e23cd",
+      "size": 16469
+     }
+    ],
+    "name": "district-of-columbia.tar.zst",
+    "sha256": "a7128ae0ba57f2e2f709bdc8e1bc980236b1f7b54f761f68e5bd2b0ef5019242",
+    "size": 10683060
+   },
+   "epoch": "dba1b4b78f85a70a",
+   "epoch_started": "2026-12-18T18:10:21Z",
+   "files": {
+    "areas": {
+     "name": "district-of-columbia.areas",
+     "sha256": "1416c248e10931a9d75d1662bd5939ac5ede7760bdc523e96377a04f0a8bb8ca",
+     "size": 860
+    },
+    "hxb": {
+     "name": "district-of-columbia.1m.hxb",
+     "sha256": "5bbd9e94cb27b7ad87a1f0bc809ef14a4be9eb4e925aa722f39d5f9b244827d2",
+     "size": 5750591
+    },
+    "route": {
+     "name": "district-of-columbia.route",
+     "sha256": "aa0601f0ac7ba9c2ef35330bbdc67d984522158e150ff04061288e722dce1033",
+     "size": 4752664
+    },
+    "search": {
+     "name": "district-of-columbia.search",
+     "sha256": "83e346b706dc841017c7a2e54f35c8a3d2053d25b2f2d6034caf4bb32b6e2101",
+     "size": 2893133
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "district-of-columbia",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "dba1b4b78f85a70a",
+ "region": "district-of-columbia",
+ "schema": 1
+}
