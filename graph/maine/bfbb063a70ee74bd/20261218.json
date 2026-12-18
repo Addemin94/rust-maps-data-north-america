@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:08:29Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "maine.1m.hxb",
+      "sha256": "3d1de1fed745ce2a877a030a93278a9ca8473544d95c0a4d16831471bdbd4643",
+      "size": 23024193
+     },
+     {
+      "name": "maine.route",
+      "sha256": "8193c786adb23c58cc316c052643ffa655f529c525114effdd73026389f974bd",
+      "size": 7503808
+     },
+     {
+      "name": "maine.areas",
+      "sha256": "ea0bd162a917a9690e29ba8dfac9a8f90a122d6e01d988d62ef52b2a0fe5ab40",
+      "size": 52088
+     },
+     {
+      "name": "maine.search",
+      "sha256": "7ef3f58b26bd0923323b204ab240c50afddf6ec707278f04aa074d6386b6c476",
+      "size": 14467918
+     },
+     {
+      "name": "maine.coverage.geojson",
+      "sha256": "3f8412f7b6102d579784b078747711e673adee34069bfefff3836038302ad5a0",
+      "size": 50035
+     }
+    ],
+    "name": "maine.tar.zst",
+    "sha256": "c9ff6d9165fdb20864c2ce302551f8c1d34c90254381ce583d4a0b8fc9359d61",
+    "size": 37008441
+   },
+   "epoch": "bfbb063a70ee74bd",
+   "epoch_started": "2026-12-18T18:08:29Z",
+   "files": {
+    "areas": {
+     "name": "maine.areas",
+     "sha256": "ea0bd162a917a9690e29ba8dfac9a8f90a122d6e01d988d62ef52b2a0fe5ab40",
+     "size": 52088
+    },
+    "hxb": {
+     "name": "maine.1m.hxb",
+     "sha256": "3d1de1fed745ce2a877a030a93278a9ca8473544d95c0a4d16831471bdbd4643",
+     "size": 23024193
+    },
+    "route": {
+     "name": "maine.route",
+     "sha256": "8193c786adb23c58cc316c052643ffa655f529c525114effdd73026389f974bd",
+     "size": 7503808
+    },
+    "search": {
+     "name": "maine.search",
+     "sha256": "7ef3f58b26bd0923323b204ab240c50afddf6ec707278f04aa074d6386b6c476",
+     "size": 14467918
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "maine",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "bfbb063a70ee74bd",
+ "region": "maine",
+ "schema": 1
+}
