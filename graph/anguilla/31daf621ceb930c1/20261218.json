@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:11:49Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "anguilla.1m.hxb",
+      "sha256": "b2db00fc1b796f04cf3c54313b9a4d3aa8f0a18c9172993a3a85ef66dc4f21db",
+      "size": 307884
+     },
+     {
+      "name": "anguilla.route",
+      "sha256": "51e89cb101b236db236d620484b8cea57e600adb010cadfb61efd24f894429fc",
+      "size": 52360
+     },
+     {
+      "name": "anguilla.areas",
+      "sha256": "d33ef57b60087c36f0c98093ce55fcf2f15b90bbf991211588fd6b8e46b13060",
+      "size": 198
+     },
+     {
+      "name": "anguilla.search",
+      "sha256": "af879ee10532a6ecf658630b29fc62817b6e6b6fc63e158d8447fee6f5f9781a",
+      "size": 43760
+     },
+     {
+      "name": "anguilla.coverage.geojson",
+      "sha256": "f504d5a162f2f7eba8c374a14c436be3de2239993d3d5d2080450b31500d1ca3",
+      "size": 1085
+     }
+    ],
+    "name": "anguilla.tar.zst",
+    "sha256": "f1cd607e874a815f79efeae529d44424462e6fefc047b57b4ea17a6151a93018",
+    "size": 364225
+   },
+   "epoch": "31daf621ceb930c1",
+   "epoch_started": "2026-12-18T18:11:49Z",
+   "files": {
+    "areas": {
+     "name": "anguilla.areas",
+     "sha256": "d33ef57b60087c36f0c98093ce55fcf2f15b90bbf991211588fd6b8e46b13060",
+     "size": 198
+    },
+    "hxb": {
+     "name": "anguilla.1m.hxb",
+     "sha256": "b2db00fc1b796f04cf3c54313b9a4d3aa8f0a18c9172993a3a85ef66dc4f21db",
+     "size": 307884
+    },
+    "route": {
+     "name": "anguilla.route",
+     "sha256": "51e89cb101b236db236d620484b8cea57e600adb010cadfb61efd24f894429fc",
+     "size": 52360
+    },
+    "search": {
+     "name": "anguilla.search",
+     "sha256": "af879ee10532a6ecf658630b29fc62817b6e6b6fc63e158d8447fee6f5f9781a",
+     "size": 43760
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "anguilla",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "31daf621ceb930c1",
+ "region": "anguilla",
+ "schema": 1
+}
