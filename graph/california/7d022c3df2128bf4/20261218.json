@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T17:57:47Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "california.1m.hxb",
+      "sha256": "3ecd469046b706d83a799a572d6f9010f6d758fc94a6c16dec189dc9a20279fe",
+      "size": 321892021
+     },
+     {
+      "name": "california.route",
+      "sha256": "aed78bcf3c74983422afb3662f02086abb3d63096b1085a31e695e90a5944cd3",
+      "size": 163755896
+     },
+     {
+      "name": "california.areas",
+      "sha256": "4da66a7206da69bde46d1bd9398553a02dbf84d5f32a5f64dbda7b37928e919f",
+      "size": 68261
+     },
+     {
+      "name": "california.search",
+      "sha256": "1e9e68357d089e131e1e9634f70f317eaab96f471854fc6da53a2446e0c3dd7b",
+      "size": 108847239
+     },
+     {
+      "name": "california.coverage.geojson",
+      "sha256": "a9e83c13a976b1b8c37b8b5bfec48ea384675bc0fcb8ea0da529eae1497a60b8",
+      "size": 2129
+     }
+    ],
+    "name": "california.tar.zst",
+    "sha256": "0ba9dc8287fc7a67e646dc44523abcef15d6179073f7b358234078690f2d7c07",
+    "size": 482106980
+   },
+   "epoch": "7d022c3df2128bf4",
+   "epoch_started": "2026-12-18T17:57:47Z",
+   "files": {
+    "areas": {
+     "name": "california.areas",
+     "sha256": "4da66a7206da69bde46d1bd9398553a02dbf84d5f32a5f64dbda7b37928e919f",
+     "size": 68261
+    },
+    "hxb": {
+     "name": "california.1m.hxb",
+     "sha256": "3ecd469046b706d83a799a572d6f9010f6d758fc94a6c16dec189dc9a20279fe",
+     "size": 321892021
+    },
+    "route": {
+     "name": "california.route",
+     "sha256": "aed78bcf3c74983422afb3662f02086abb3d63096b1085a31e695e90a5944cd3",
+     "size": 163755896
+    },
+    "search": {
+     "name": "california.search",
+     "sha256": "1e9e68357d089e131e1e9634f70f317eaab96f471854fc6da53a2446e0c3dd7b",
+     "size": 108847239
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "california",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "7d022c3df2128bf4",
+ "region": "california",
+ "schema": 1
+}
