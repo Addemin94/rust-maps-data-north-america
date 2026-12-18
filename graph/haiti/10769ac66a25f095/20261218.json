@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:09:18Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "haiti.1m.hxb",
+      "sha256": "5c52b48878d119cbb2770190fb78cdf7c534b50abfd9357f6e309760c024637c",
+      "size": 14679863
+     },
+     {
+      "name": "haiti.route",
+      "sha256": "f2a1588f6312c7bc0ebd94a2046ef83a563dc4ea2575b355e28c12cecf9282bb",
+      "size": 3347088
+     },
+     {
+      "name": "haiti.areas",
+      "sha256": "332e0249c0ed0026645a652a0722716c96039323ba534090cf46533da801d2c5",
+      "size": 53795
+     },
+     {
+      "name": "haiti.search",
+      "sha256": "5be8c07e3efc25a7c677d271eba1ce9d51e4cae5e70b118592be4e94b21ad7a4",
+      "size": 3103396
+     },
+     {
+      "name": "haiti.coverage.geojson",
+      "sha256": "9f513edaf79489beaf505efc73a74bd572444b8b54facdc911c4f821118a57f6",
+      "size": 1801
+     }
+    ],
+    "name": "haiti.tar.zst",
+    "sha256": "a336827f5543f9ed65559262df25e83722888259f85e77a9b27a0c7ed11e7a7c",
+    "size": 18371869
+   },
+   "epoch": "10769ac66a25f095",
+   "epoch_started": "2026-12-18T18:09:18Z",
+   "files": {
+    "areas": {
+     "name": "haiti.areas",
+     "sha256": "332e0249c0ed0026645a652a0722716c96039323ba534090cf46533da801d2c5",
+     "size": 53795
+    },
+    "hxb": {
+     "name": "haiti.1m.hxb",
+     "sha256": "5c52b48878d119cbb2770190fb78cdf7c534b50abfd9357f6e309760c024637c",
+     "size": 14679863
+    },
+    "route": {
+     "name": "haiti.route",
+     "sha256": "f2a1588f6312c7bc0ebd94a2046ef83a563dc4ea2575b355e28c12cecf9282bb",
+     "size": 3347088
+    },
+    "search": {
+     "name": "haiti.search",
+     "sha256": "5be8c07e3efc25a7c677d271eba1ce9d51e4cae5e70b118592be4e94b21ad7a4",
+     "size": 3103396
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "haiti",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "10769ac66a25f095",
+ "region": "haiti",
+ "schema": 1
+}
