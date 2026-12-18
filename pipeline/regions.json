@@ -50,7 +50,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "alaska",
@@ -60,7 +61,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "alberta",
@@ -70,7 +72,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 357
     },
     {
       "id": "anguilla",
@@ -100,7 +103,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "arkansas",
@@ -110,7 +114,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "aruba",
@@ -170,7 +175,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 1000
     },
     {
       "id": "british-virgin-islands",
@@ -191,6 +197,7 @@
       ],
       "enabled": true,
       "tolerance": 1,
+      "size_mb": 1000,
       "test_route": {
         "from": [
           34.0522,
@@ -221,7 +228,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 401
     },
     {
       "id": "connecticut",
@@ -231,7 +239,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "costa-rica",
@@ -271,7 +280,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "district-of-columbia",
@@ -281,7 +291,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "dominica",
@@ -321,7 +332,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 683
     },
     {
       "id": "georgia",
@@ -331,7 +343,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 110
     },
     {
       "id": "grenada",
@@ -381,7 +394,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "honduras",
@@ -401,7 +415,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "illinois",
@@ -411,7 +426,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 385
     },
     {
       "id": "indiana",
@@ -421,7 +437,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "iowa",
@@ -431,7 +448,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "jamaica",
@@ -451,7 +469,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "kentucky",
@@ -461,7 +480,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "louisiana",
@@ -471,7 +491,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "maine",
@@ -481,7 +502,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "manitoba",
@@ -491,7 +513,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 207
     },
     {
       "id": "martinique",
@@ -511,7 +534,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "massachusetts",
@@ -521,7 +545,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "mexico",
@@ -552,7 +577,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 335
     },
     {
       "id": "minnesota",
@@ -562,7 +588,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "mississippi",
@@ -572,7 +599,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "missouri",
@@ -582,7 +610,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "montana",
@@ -592,7 +621,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "montserrat",
@@ -612,7 +642,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "nevada",
@@ -622,7 +653,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "new-brunswick",
@@ -642,7 +674,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "new-jersey",
@@ -652,7 +685,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "new-mexico",
@@ -662,7 +696,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "new-york",
@@ -673,6 +708,7 @@
       ],
       "enabled": true,
       "tolerance": 1,
+      "size_mb": 517,
       "test_route": {
         "from": [
           40.7128,
@@ -693,7 +729,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 260
     },
     {
       "id": "nicaragua",
@@ -713,7 +750,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 460
     },
     {
       "id": "north-dakota",
@@ -723,7 +761,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "northwest-territories",
@@ -733,7 +772,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 455
     },
     {
       "id": "nova-scotia",
@@ -743,7 +783,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 101
     },
     {
       "id": "nunavut",
@@ -753,7 +794,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 1000
     },
     {
       "id": "ohio",
@@ -763,7 +805,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "oklahoma",
@@ -773,7 +816,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "ontario",
@@ -784,6 +828,7 @@
       ],
       "enabled": true,
       "tolerance": 1,
+      "size_mb": 1016,
       "test_route": {
         "from": [
           43.6532,
@@ -804,7 +849,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "panama",
@@ -824,7 +870,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "prince-edward-island",
@@ -854,7 +901,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 1000
     },
     {
       "id": "rhode-island",
@@ -864,7 +912,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "saint-barthelemy",
@@ -934,7 +983,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 115
     },
     {
       "id": "sint-maarten",
@@ -954,7 +1004,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "south-dakota",
@@ -964,7 +1015,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "tennessee",
@@ -974,7 +1026,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "texas",
@@ -985,6 +1038,7 @@
       ],
       "enabled": true,
       "tolerance": 1,
+      "size_mb": 777,
       "test_route": {
         "from": [
           29.7604,
@@ -1035,7 +1089,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "vermont",
@@ -1045,7 +1100,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "virginia",
@@ -1055,7 +1111,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 446
     },
     {
       "id": "washington",
@@ -1065,7 +1122,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "west-virginia",
@@ -1075,7 +1133,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "wisconsin",
@@ -1085,7 +1144,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "wyoming",
@@ -1095,7 +1155,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "yukon",
