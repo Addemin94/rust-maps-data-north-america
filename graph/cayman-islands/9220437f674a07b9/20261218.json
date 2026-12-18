@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:11:22Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "cayman-islands.1m.hxb",
+      "sha256": "2f4a5ca13f69156be6a6a9c2c8284b17d6d366c32f51b712a22533c1e54dba49",
+      "size": 471687
+     },
+     {
+      "name": "cayman-islands.route",
+      "sha256": "54db438fe5cd11690dc39b5c0c23f420c1418770fc1aed28cf621561f0c35c6a",
+      "size": 134160
+     },
+     {
+      "name": "cayman-islands.areas",
+      "sha256": "e92a4b69de651989f16b6e564f978c17072f6a4767f7f366acaadd61e4f9c3ad",
+      "size": 597
+     },
+     {
+      "name": "cayman-islands.search",
+      "sha256": "5cf5ab3c986e7958a8693533e9e87b3ba9fc56afb50d9b8af8ea5e38265e6aa5",
+      "size": 245672
+     },
+     {
+      "name": "cayman-islands.coverage.geojson",
+      "sha256": "f383e137dd42eb6c548c6226e3596bf09a43feb453c427202a13161379f9075e",
+      "size": 1421
+     }
+    ],
+    "name": "cayman-islands.tar.zst",
+    "sha256": "cb6bbe2acaa5b3e454bb851841c0cf645e7c41a533fd9dee5ca0555919d7a6ea",
+    "size": 696534
+   },
+   "epoch": "9220437f674a07b9",
+   "epoch_started": "2026-12-18T18:11:22Z",
+   "files": {
+    "areas": {
+     "name": "cayman-islands.areas",
+     "sha256": "e92a4b69de651989f16b6e564f978c17072f6a4767f7f366acaadd61e4f9c3ad",
+     "size": 597
+    },
+    "hxb": {
+     "name": "cayman-islands.1m.hxb",
+     "sha256": "2f4a5ca13f69156be6a6a9c2c8284b17d6d366c32f51b712a22533c1e54dba49",
+     "size": 471687
+    },
+    "route": {
+     "name": "cayman-islands.route",
+     "sha256": "54db438fe5cd11690dc39b5c0c23f420c1418770fc1aed28cf621561f0c35c6a",
+     "size": 134160
+    },
+    "search": {
+     "name": "cayman-islands.search",
+     "sha256": "5cf5ab3c986e7958a8693533e9e87b3ba9fc56afb50d9b8af8ea5e38265e6aa5",
+     "size": 245672
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "cayman-islands",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "9220437f674a07b9",
+ "region": "cayman-islands",
+ "schema": 1
+}
