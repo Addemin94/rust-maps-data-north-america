@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T17:58:53Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "illinois.1m.hxb",
+      "sha256": "ca62301e8c6fb8b05bbc78eeae5304893d1ef40e361d9aa0a15144431da0d0b5",
+      "size": 95890820
+     },
+     {
+      "name": "illinois.route",
+      "sha256": "f5f47b46a178ff2db196d68f1ef016c7a323720bca95febbc82160c3fde74dca",
+      "size": 86524848
+     },
+     {
+      "name": "illinois.areas",
+      "sha256": "a5e304bb652edd22ce9da14c7aae02776d14bf571905e5ac4dc7891e2cc2e50e",
+      "size": 107189
+     },
+     {
+      "name": "illinois.search",
+      "sha256": "a787f1130a5a23f8f107f854717471ef23c902faede2c07b7a15fc047c543845",
+      "size": 34762061
+     },
+     {
+      "name": "illinois.coverage.geojson",
+      "sha256": "c97cddc567c0b6ecb6bd4b5db5f446afa7430039a395aee68ed305593a825a99",
+      "size": 7354
+     }
+    ],
+    "name": "illinois.tar.zst",
+    "sha256": "81faec034908926f8d33e4107d38dc43e33e180ad2dfaff227162d726640357b",
+    "size": 173759693
+   },
+   "epoch": "ccc026f59ad78d31",
+   "epoch_started": "2026-12-18T17:58:53Z",
+   "files": {
+    "areas": {
+     "name": "illinois.areas",
+     "sha256": "a5e304bb652edd22ce9da14c7aae02776d14bf571905e5ac4dc7891e2cc2e50e",
+     "size": 107189
+    },
+    "hxb": {
+     "name": "illinois.1m.hxb",
+     "sha256": "ca62301e8c6fb8b05bbc78eeae5304893d1ef40e361d9aa0a15144431da0d0b5",
+     "size": 95890820
+    },
+    "route": {
+     "name": "illinois.route",
+     "sha256": "f5f47b46a178ff2db196d68f1ef016c7a323720bca95febbc82160c3fde74dca",
+     "size": 86524848
+    },
+    "search": {
+     "name": "illinois.search",
+     "sha256": "a787f1130a5a23f8f107f854717471ef23c902faede2c07b7a15fc047c543845",
+     "size": 34762061
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "illinois",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "ccc026f59ad78d31",
+ "region": "illinois",
+ "schema": 1
+}
