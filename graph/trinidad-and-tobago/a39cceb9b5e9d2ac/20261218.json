@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:10:45Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "trinidad-and-tobago.1m.hxb",
+      "sha256": "7585f1d53f03da5e5d5a7a53bd25d3310e360a520b649a79aae81e5a0abcddf1",
+      "size": 5198996
+     },
+     {
+      "name": "trinidad-and-tobago.route",
+      "sha256": "cc1e19365d689887913c1e62128182ed0f9c99d97f4b16faebf30cbff32863e0",
+      "size": 1167704
+     },
+     {
+      "name": "trinidad-and-tobago.areas",
+      "sha256": "58144a7eb2b620f661fa70d7cf9cd0818f1c77ce11b35783386d4f3826a17833",
+      "size": 1645
+     },
+     {
+      "name": "trinidad-and-tobago.search",
+      "sha256": "c34ae490c956f255ccd99af3218d2f501020238eda4527308e60112a190cd19d",
+      "size": 6014151
+     },
+     {
+      "name": "trinidad-and-tobago.coverage.geojson",
+      "sha256": "d62bdde3276dcc91994d59831b6e319f44a368f4772eb0ae163497fcd678a82a",
+      "size": 940
+     }
+    ],
+    "name": "trinidad-and-tobago.tar.zst",
+    "sha256": "68d0ff483131338302c21629de680b823cfb82275d412c02c08a6ff8083b9455",
+    "size": 9425646
+   },
+   "epoch": "a39cceb9b5e9d2ac",
+   "epoch_started": "2026-12-18T18:10:45Z",
+   "files": {
+    "areas": {
+     "name": "trinidad-and-tobago.areas",
+     "sha256": "58144a7eb2b620f661fa70d7cf9cd0818f1c77ce11b35783386d4f3826a17833",
+     "size": 1645
+    },
+    "hxb": {
+     "name": "trinidad-and-tobago.1m.hxb",
+     "sha256": "7585f1d53f03da5e5d5a7a53bd25d3310e360a520b649a79aae81e5a0abcddf1",
+     "size": 5198996
+    },
+    "route": {
+     "name": "trinidad-and-tobago.route",
+     "sha256": "cc1e19365d689887913c1e62128182ed0f9c99d97f4b16faebf30cbff32863e0",
+     "size": 1167704
+    },
+    "search": {
+     "name": "trinidad-and-tobago.search",
+     "sha256": "c34ae490c956f255ccd99af3218d2f501020238eda4527308e60112a190cd19d",
+     "size": 6014151
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "trinidad-and-tobago",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "a39cceb9b5e9d2ac",
+ "region": "trinidad-and-tobago",
+ "schema": 1
+}
