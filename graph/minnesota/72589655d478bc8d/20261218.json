@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:03:03Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "minnesota.1m.hxb",
+      "sha256": "92e294f7d7d9ea20adb46335648758a7c2a0bac8474fdbd958db7b3deae8d4c4",
+      "size": 65976648
+     },
+     {
+      "name": "minnesota.route",
+      "sha256": "0c0af7e625b0c0125bea57f9984621894f4954f75ed4d96ce720313692f8f669",
+      "size": 44463272
+     },
+     {
+      "name": "minnesota.areas",
+      "sha256": "8d1990e0ef497bba30e4589dd582e67a148b97d5d989b6c7e81e51624c9a656b",
+      "size": 124964
+     },
+     {
+      "name": "minnesota.search",
+      "sha256": "e228c91c1494c77f4eaa4aad8fc18e4e1b8f0ff5aca2c83038b59fbb08e196f7",
+      "size": 19151011
+     },
+     {
+      "name": "minnesota.coverage.geojson",
+      "sha256": "1bab447f8f96c4135aca9c6ee92e7b38a35360eb463530f46a44e47bc760475a",
+      "size": 49370
+     }
+    ],
+    "name": "minnesota.tar.zst",
+    "sha256": "7a7ce40e31f607ec71326e4a867e3d381dc3c7d8add4071fbafcd832cd59c591",
+    "size": 107629568
+   },
+   "epoch": "72589655d478bc8d",
+   "epoch_started": "2026-12-18T18:03:03Z",
+   "files": {
+    "areas": {
+     "name": "minnesota.areas",
+     "sha256": "8d1990e0ef497bba30e4589dd582e67a148b97d5d989b6c7e81e51624c9a656b",
+     "size": 124964
+    },
+    "hxb": {
+     "name": "minnesota.1m.hxb",
+     "sha256": "92e294f7d7d9ea20adb46335648758a7c2a0bac8474fdbd958db7b3deae8d4c4",
+     "size": 65976648
+    },
+    "route": {
+     "name": "minnesota.route",
+     "sha256": "0c0af7e625b0c0125bea57f9984621894f4954f75ed4d96ce720313692f8f669",
+     "size": 44463272
+    },
+    "search": {
+     "name": "minnesota.search",
+     "sha256": "e228c91c1494c77f4eaa4aad8fc18e4e1b8f0ff5aca2c83038b59fbb08e196f7",
+     "size": 19151011
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "minnesota",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "72589655d478bc8d",
+ "region": "minnesota",
+ "schema": 1
+}
