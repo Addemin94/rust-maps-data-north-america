@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:09:37Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "vermont.1m.hxb",
+      "sha256": "83544c49eedbf1c1fb93dda43f9e63d420b659084538cfdb1237796c7ff715c5",
+      "size": 12043415
+     },
+     {
+      "name": "vermont.route",
+      "sha256": "3666eeb07a00c08ff76f0e5dcd341352cdff9d02b006b8cfc8cc55a2b1d253ed",
+      "size": 4155744
+     },
+     {
+      "name": "vermont.areas",
+      "sha256": "c5ba45057ae3b8de663687c6819b6e54c7b1601819bbdfee8021d71ecc1a9eaa",
+      "size": 18638
+     },
+     {
+      "name": "vermont.search",
+      "sha256": "4bdb48e0882691c9f14f76fbe33ae8fc46d777a7bedeb4c62dd9f212fe87bbd0",
+      "size": 7426223
+     },
+     {
+      "name": "vermont.coverage.geojson",
+      "sha256": "370776459ff219a021b1acdff49daaecd2d66d9bed91925e10d89302d1e310e3",
+      "size": 49321
+     }
+    ],
+    "name": "vermont.tar.zst",
+    "sha256": "72bb05cea73a3ef3ea76a69197acf5c7f8526f01f0e5ccdec3c8f8e7ad0fb2d4",
+    "size": 19596278
+   },
+   "epoch": "a163d65d28884700",
+   "epoch_started": "2026-12-18T18:09:37Z",
+   "files": {
+    "areas": {
+     "name": "vermont.areas",
+     "sha256": "c5ba45057ae3b8de663687c6819b6e54c7b1601819bbdfee8021d71ecc1a9eaa",
+     "size": 18638
+    },
+    "hxb": {
+     "name": "vermont.1m.hxb",
+     "sha256": "83544c49eedbf1c1fb93dda43f9e63d420b659084538cfdb1237796c7ff715c5",
+     "size": 12043415
+    },
+    "route": {
+     "name": "vermont.route",
+     "sha256": "3666eeb07a00c08ff76f0e5dcd341352cdff9d02b006b8cfc8cc55a2b1d253ed",
+     "size": 4155744
+    },
+    "search": {
+     "name": "vermont.search",
+     "sha256": "4bdb48e0882691c9f14f76fbe33ae8fc46d777a7bedeb4c62dd9f212fe87bbd0",
+     "size": 7426223
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "vermont",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "a163d65d28884700",
+ "region": "vermont",
+ "schema": 1
+}
