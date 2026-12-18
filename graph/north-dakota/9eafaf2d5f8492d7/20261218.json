@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:07:18Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "north-dakota.1m.hxb",
+      "sha256": "f5409cce02da61a58d6fe0fda4caf344a5bdf9cce04fbc95e7b6e4701f1c7b85",
+      "size": 20276495
+     },
+     {
+      "name": "north-dakota.route",
+      "sha256": "605a2f69d77eb4543a05b05e7d1f790796c1f9b1a6e985635579b53e19f2d75c",
+      "size": 12755688
+     },
+     {
+      "name": "north-dakota.areas",
+      "sha256": "d12c18c345b12d2643400ca9bbd96c1e55626d24548f5349741ba727bf0d4165",
+      "size": 39818
+     },
+     {
+      "name": "north-dakota.search",
+      "sha256": "e7197e7229024d8378a6e29857b7eca00f3bd90e6288f130c712439a1c8fba59",
+      "size": 3138814
+     },
+     {
+      "name": "north-dakota.coverage.geojson",
+      "sha256": "fb241004f3e9844b898ff8c970d4ea0ae3823d2bf73e109d6e2391940900b03d",
+      "size": 49815
+     }
+    ],
+    "name": "north-dakota.tar.zst",
+    "sha256": "355ac00672911f154edc6ac526082bfaaee803679eb28f29747aeeb4699fd297",
+    "size": 30469325
+   },
+   "epoch": "9eafaf2d5f8492d7",
+   "epoch_started": "2026-12-18T18:07:18Z",
+   "files": {
+    "areas": {
+     "name": "north-dakota.areas",
+     "sha256": "d12c18c345b12d2643400ca9bbd96c1e55626d24548f5349741ba727bf0d4165",
+     "size": 39818
+    },
+    "hxb": {
+     "name": "north-dakota.1m.hxb",
+     "sha256": "f5409cce02da61a58d6fe0fda4caf344a5bdf9cce04fbc95e7b6e4701f1c7b85",
+     "size": 20276495
+    },
+    "route": {
+     "name": "north-dakota.route",
+     "sha256": "605a2f69d77eb4543a05b05e7d1f790796c1f9b1a6e985635579b53e19f2d75c",
+     "size": 12755688
+    },
+    "search": {
+     "name": "north-dakota.search",
+     "sha256": "e7197e7229024d8378a6e29857b7eca00f3bd90e6288f130c712439a1c8fba59",
+     "size": 3138814
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "north-dakota",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "9eafaf2d5f8492d7",
+ "region": "north-dakota",
+ "schema": 1
+}
