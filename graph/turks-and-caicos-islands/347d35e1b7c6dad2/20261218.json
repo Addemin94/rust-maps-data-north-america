@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:11:43Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "turks-and-caicos-islands.1m.hxb",
+      "sha256": "81b78a006346936d80bc1f0e51ece4039c245ebcad69c0f8219e7ee08e700ffd",
+      "size": 389185
+     },
+     {
+      "name": "turks-and-caicos-islands.route",
+      "sha256": "3f2fb0dd82585da94b7f46905888b9532d7fa0f02e0e9a524e2142f1d50844bb",
+      "size": 99384
+     },
+     {
+      "name": "turks-and-caicos-islands.areas",
+      "sha256": "4f491c167afee654df2fb0785a00da5cf5f46555d7cc9d193652439b35e260ef",
+      "size": 713
+     },
+     {
+      "name": "turks-and-caicos-islands.search",
+      "sha256": "9b183a0ba1b1b9c2ffb234d82601bfda5900f668c208d5be9ab5c89590bd950b",
+      "size": 104122
+     },
+     {
+      "name": "turks-and-caicos-islands.coverage.geojson",
+      "sha256": "317117b1c8df456f346969235aec78039b49f3a4b6041ab999551ed56f804f19",
+      "size": 1169
+     }
+    ],
+    "name": "turks-and-caicos-islands.tar.zst",
+    "sha256": "47d13c5fb0165ddc49dc92f4e22496aab818bdf6296b18171b42a2dfe841136b",
+    "size": 520268
+   },
+   "epoch": "347d35e1b7c6dad2",
+   "epoch_started": "2026-12-18T18:11:43Z",
+   "files": {
+    "areas": {
+     "name": "turks-and-caicos-islands.areas",
+     "sha256": "4f491c167afee654df2fb0785a00da5cf5f46555d7cc9d193652439b35e260ef",
+     "size": 713
+    },
+    "hxb": {
+     "name": "turks-and-caicos-islands.1m.hxb",
+     "sha256": "81b78a006346936d80bc1f0e51ece4039c245ebcad69c0f8219e7ee08e700ffd",
+     "size": 389185
+    },
+    "route": {
+     "name": "turks-and-caicos-islands.route",
+     "sha256": "3f2fb0dd82585da94b7f46905888b9532d7fa0f02e0e9a524e2142f1d50844bb",
+     "size": 99384
+    },
+    "search": {
+     "name": "turks-and-caicos-islands.search",
+     "sha256": "9b183a0ba1b1b9c2ffb234d82601bfda5900f668c208d5be9ab5c89590bd950b",
+     "size": 104122
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "turks-and-caicos-islands",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "347d35e1b7c6dad2",
+ "region": "turks-and-caicos-islands",
+ "schema": 1
+}
