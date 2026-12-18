@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:03:12Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "arizona.1m.hxb",
+      "sha256": "b2dd16b23a9ef44b921b11fb3b5612a158a77dd51020ff9045507f2cac3fd74e",
+      "size": 81618615
+     },
+     {
+      "name": "arizona.route",
+      "sha256": "6d3ce5b083c161d599017831dcc1a45fa951a4eb824d979555a4eef52a76f7eb",
+      "size": 42293576
+     },
+     {
+      "name": "arizona.areas",
+      "sha256": "b57a2f43f6a6bdb66ca13d0d9dfd3c3eed414eaf656a5c2e25bf6d98dff5fa77",
+      "size": 16241
+     },
+     {
+      "name": "arizona.search",
+      "sha256": "76afb1a530d9c502b8ad79d7d96ebf09849f7d599164132faba5f7ede37e93fb",
+      "size": 35093563
+     },
+     {
+      "name": "arizona.coverage.geojson",
+      "sha256": "e745e34ef753c0445453895b871d57eb099e5433623d0df99c7badd7cc52ff11",
+      "size": 51876
+     }
+    ],
+    "name": "arizona.tar.zst",
+    "sha256": "7e170c8a59ad50950ae9648f218b530d83cbe07e7533b9c0157105a4a14fc833",
+    "size": 128711500
+   },
+   "epoch": "51450da4ca31c040",
+   "epoch_started": "2026-12-18T18:03:12Z",
+   "files": {
+    "areas": {
+     "name": "arizona.areas",
+     "sha256": "b57a2f43f6a6bdb66ca13d0d9dfd3c3eed414eaf656a5c2e25bf6d98dff5fa77",
+     "size": 16241
+    },
+    "hxb": {
+     "name": "arizona.1m.hxb",
+     "sha256": "b2dd16b23a9ef44b921b11fb3b5612a158a77dd51020ff9045507f2cac3fd74e",
+     "size": 81618615
+    },
+    "route": {
+     "name": "arizona.route",
+     "sha256": "6d3ce5b083c161d599017831dcc1a45fa951a4eb824d979555a4eef52a76f7eb",
+     "size": 42293576
+    },
+    "search": {
+     "name": "arizona.search",
+     "sha256": "76afb1a530d9c502b8ad79d7d96ebf09849f7d599164132faba5f7ede37e93fb",
+     "size": 35093563
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "arizona",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "51450da4ca31c040",
+ "region": "arizona",
+ "schema": 1
+}
