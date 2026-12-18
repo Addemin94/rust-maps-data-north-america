@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:11:20Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "saint-martin.1m.hxb",
+      "sha256": "4975ec7791421f5713cc02f93acc66f904fafc169032fc6911af1261e5532ae9",
+      "size": 522690
+     },
+     {
+      "name": "saint-martin.route",
+      "sha256": "be9adb98ed29ab31bba6ce774039948cd442c00ba9da4e70129522f8de10d7de",
+      "size": 71328
+     },
+     {
+      "name": "saint-martin.areas",
+      "sha256": "953f72055f9ee12cf3811011af81a88a9003739a914ab25c4093d1090a81655b",
+      "size": 645
+     },
+     {
+      "name": "saint-martin.search",
+      "sha256": "3852fa26b810dca447104270bf8b362c4719ac012de6feb9a261331f6fe0db7d",
+      "size": 168296
+     },
+     {
+      "name": "saint-martin.coverage.geojson",
+      "sha256": "4de032d9bbf8ca56d602938297461c1db62ad317bf2300eab580150fc05b9c0d",
+      "size": 1267
+     }
+    ],
+    "name": "saint-martin.tar.zst",
+    "sha256": "0dc02b7a662c447bc2be2f57b6489533dc95511d701a70699043e2a0263e84ba",
+    "size": 658614
+   },
+   "epoch": "2232226122502ae0",
+   "epoch_started": "2026-12-18T18:11:20Z",
+   "files": {
+    "areas": {
+     "name": "saint-martin.areas",
+     "sha256": "953f72055f9ee12cf3811011af81a88a9003739a914ab25c4093d1090a81655b",
+     "size": 645
+    },
+    "hxb": {
+     "name": "saint-martin.1m.hxb",
+     "sha256": "4975ec7791421f5713cc02f93acc66f904fafc169032fc6911af1261e5532ae9",
+     "size": 522690
+    },
+    "route": {
+     "name": "saint-martin.route",
+     "sha256": "be9adb98ed29ab31bba6ce774039948cd442c00ba9da4e70129522f8de10d7de",
+     "size": 71328
+    },
+    "search": {
+     "name": "saint-martin.search",
+     "sha256": "3852fa26b810dca447104270bf8b362c4719ac012de6feb9a261331f6fe0db7d",
+     "size": 168296
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "saint-martin",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "2232226122502ae0",
+ "region": "saint-martin",
+ "schema": 1
+}
