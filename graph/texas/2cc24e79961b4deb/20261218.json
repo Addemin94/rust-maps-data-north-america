@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T17:55:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "texas.1m.hxb",
+      "sha256": "4bb335005e866626dc694a98f509bc284c4bd9421731f74dc60d5ca76df9c230",
+      "size": 187353413
+     },
+     {
+      "name": "texas.route",
+      "sha256": "469a2badeb1ac607576a2b2b25374016179dba7d8ec8ebcc916841eafe6d6ce7",
+      "size": 148542952
+     },
+     {
+      "name": "texas.areas",
+      "sha256": "0ba3826ff87cb3c59a92251b6b745b7fb9c2192e36d50f9f66bb88e30b0a70e0",
+      "size": 92437
+     },
+     {
+      "name": "texas.search",
+      "sha256": "0598729892932536b5b68c4415b90fb12759592809006b63d1b76a2c42531c8c",
+      "size": 76648242
+     },
+     {
+      "name": "texas.coverage.geojson",
+      "sha256": "9210170c9575dd48f5bb31727e3c84db2c595bd9903038c92a399737fbeb819d",
+      "size": 5344
+     }
+    ],
+    "name": "texas.tar.zst",
+    "sha256": "4987128674f60e427f474a7c1556174bf45a19798389aca13e17c49bfb2ee0f2",
+    "size": 319414194
+   },
+   "epoch": "2cc24e79961b4deb",
+   "epoch_started": "2026-12-18T17:55:31Z",
+   "files": {
+    "areas": {
+     "name": "texas.areas",
+     "sha256": "0ba3826ff87cb3c59a92251b6b745b7fb9c2192e36d50f9f66bb88e30b0a70e0",
+     "size": 92437
+    },
+    "hxb": {
+     "name": "texas.1m.hxb",
+     "sha256": "4bb335005e866626dc694a98f509bc284c4bd9421731f74dc60d5ca76df9c230",
+     "size": 187353413
+    },
+    "route": {
+     "name": "texas.route",
+     "sha256": "469a2badeb1ac607576a2b2b25374016179dba7d8ec8ebcc916841eafe6d6ce7",
+     "size": 148542952
+    },
+    "search": {
+     "name": "texas.search",
+     "sha256": "0598729892932536b5b68c4415b90fb12759592809006b63d1b76a2c42531c8c",
+     "size": 76648242
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "texas",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "2cc24e79961b4deb",
+ "region": "texas",
+ "schema": 1
+}
