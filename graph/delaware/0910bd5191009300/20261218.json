@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:10:12Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "delaware.1m.hxb",
+      "sha256": "2a8fb16d23e9887df05039cb7e5c6ddb2de658dc0bab00ac870897a7787a92ab",
+      "size": 6317642
+     },
+     {
+      "name": "delaware.route",
+      "sha256": "41793d0858a1c365e287bda4ace065a59d1eb8e3f5f16d161c77d6406b84fc85",
+      "size": 3603960
+     },
+     {
+      "name": "delaware.areas",
+      "sha256": "b206ee6653e90e2a442c1f962eca0169ec45800ea842cac806a0416bfb68734d",
+      "size": 3144
+     },
+     {
+      "name": "delaware.search",
+      "sha256": "4a322baf80dfbb220fbe59a025377e03495ee5905b528999fb8dc5735ed5a23a",
+      "size": 3157321
+     },
+     {
+      "name": "delaware.coverage.geojson",
+      "sha256": "51abf53a55edf0a727d58ef93a078b6ca9e50dd77121344bde9b28eb829d3cb0",
+      "size": 23919
+     }
+    ],
+    "name": "delaware.tar.zst",
+    "sha256": "94ff13e50d7e3fcaab5536901448cf4c3327930ed573159a9e284f2e44626eb9",
+    "size": 10324047
+   },
+   "epoch": "0910bd5191009300",
+   "epoch_started": "2026-12-18T18:10:12Z",
+   "files": {
+    "areas": {
+     "name": "delaware.areas",
+     "sha256": "b206ee6653e90e2a442c1f962eca0169ec45800ea842cac806a0416bfb68734d",
+     "size": 3144
+    },
+    "hxb": {
+     "name": "delaware.1m.hxb",
+     "sha256": "2a8fb16d23e9887df05039cb7e5c6ddb2de658dc0bab00ac870897a7787a92ab",
+     "size": 6317642
+    },
+    "route": {
+     "name": "delaware.route",
+     "sha256": "41793d0858a1c365e287bda4ace065a59d1eb8e3f5f16d161c77d6406b84fc85",
+     "size": 3603960
+    },
+    "search": {
+     "name": "delaware.search",
+     "sha256": "4a322baf80dfbb220fbe59a025377e03495ee5905b528999fb8dc5735ed5a23a",
+     "size": 3157321
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "delaware",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "0910bd5191009300",
+ "region": "delaware",
+ "schema": 1
+}
