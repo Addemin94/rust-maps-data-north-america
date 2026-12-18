@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:05:36Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "south-carolina.1m.hxb",
+      "sha256": "bf9ae217fe4953163bb9af46d9692729843d62fb9248526f9967baeaaf0cfdd9",
+      "size": 43308829
+     },
+     {
+      "name": "south-carolina.route",
+      "sha256": "388ad201a8dec883b9614a95fb0d0cf14d028ebaffa10b88382002c4f0de4ee3",
+      "size": 25122392
+     },
+     {
+      "name": "south-carolina.areas",
+      "sha256": "671ef75be524b889c120c5f9e627a01d3cba22cc8d284c496ea90e5e58bf745c",
+      "size": 24755
+     },
+     {
+      "name": "south-carolina.search",
+      "sha256": "2ad2a04544bc9d5b66e8b98fb6f04f4e46e676d4e78b2098037e04aedc1c5ccf",
+      "size": 19917706
+     },
+     {
+      "name": "south-carolina.coverage.geojson",
+      "sha256": "c2ff7b1ad33c97e61a5b8e6e50d81f4756a7e5a24f77f10ba7e2afc027c807d2",
+      "size": 49604
+     }
+    ],
+    "name": "south-carolina.tar.zst",
+    "sha256": "fe8a8fda0e48afc9ae37c489b67a9e3e4b1c26097073ec1c66319eda0abe21ff",
+    "size": 68500532
+   },
+   "epoch": "ad23f997b85deb27",
+   "epoch_started": "2026-12-18T18:05:36Z",
+   "files": {
+    "areas": {
+     "name": "south-carolina.areas",
+     "sha256": "671ef75be524b889c120c5f9e627a01d3cba22cc8d284c496ea90e5e58bf745c",
+     "size": 24755
+    },
+    "hxb": {
+     "name": "south-carolina.1m.hxb",
+     "sha256": "bf9ae217fe4953163bb9af46d9692729843d62fb9248526f9967baeaaf0cfdd9",
+     "size": 43308829
+    },
+    "route": {
+     "name": "south-carolina.route",
+     "sha256": "388ad201a8dec883b9614a95fb0d0cf14d028ebaffa10b88382002c4f0de4ee3",
+     "size": 25122392
+    },
+    "search": {
+     "name": "south-carolina.search",
+     "sha256": "2ad2a04544bc9d5b66e8b98fb6f04f4e46e676d4e78b2098037e04aedc1c5ccf",
+     "size": 19917706
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "south-carolina",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "ad23f997b85deb27",
+ "region": "south-carolina",
+ "schema": 1
+}
