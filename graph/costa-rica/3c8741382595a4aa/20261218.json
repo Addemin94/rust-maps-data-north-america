@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:09:36Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "costa-rica.1m.hxb",
+      "sha256": "08e1e65c7faffd0dc37dfb9a045fee99d1e9280b03929a755db34904684aa304",
+      "size": 11456866
+     },
+     {
+      "name": "costa-rica.route",
+      "sha256": "1f972a0ec047ee4523d956366ee9ba1be13c08b04ff59649174cff7f59a7befd",
+      "size": 4098792
+     },
+     {
+      "name": "costa-rica.areas",
+      "sha256": "6eaae47ce131cc44903cbe02bcbbc3f9663d01224405c2052ffdf3ae3df78238",
+      "size": 78986
+     },
+     {
+      "name": "costa-rica.search",
+      "sha256": "35d535445a207d27783f1891ba5e41784cf548bf24808c5d1031d34106188341",
+      "size": 7483476
+     },
+     {
+      "name": "costa-rica.coverage.geojson",
+      "sha256": "c7c0f57b7c26ec3eec13e3365e8efd8732e9e0f61c4cd38dc4fe81311ef4a316",
+      "size": 4453
+     }
+    ],
+    "name": "costa-rica.tar.zst",
+    "sha256": "c670531cf4e6cae807433b2c2488c9a086a8169442494a4f1c4bfb670143849b",
+    "size": 18084620
+   },
+   "epoch": "3c8741382595a4aa",
+   "epoch_started": "2026-12-18T18:09:36Z",
+   "files": {
+    "areas": {
+     "name": "costa-rica.areas",
+     "sha256": "6eaae47ce131cc44903cbe02bcbbc3f9663d01224405c2052ffdf3ae3df78238",
+     "size": 78986
+    },
+    "hxb": {
+     "name": "costa-rica.1m.hxb",
+     "sha256": "08e1e65c7faffd0dc37dfb9a045fee99d1e9280b03929a755db34904684aa304",
+     "size": 11456866
+    },
+    "route": {
+     "name": "costa-rica.route",
+     "sha256": "1f972a0ec047ee4523d956366ee9ba1be13c08b04ff59649174cff7f59a7befd",
+     "size": 4098792
+    },
+    "search": {
+     "name": "costa-rica.search",
+     "sha256": "35d535445a207d27783f1891ba5e41784cf548bf24808c5d1031d34106188341",
+     "size": 7483476
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "costa-rica",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "3c8741382595a4aa",
+ "region": "costa-rica",
+ "schema": 1
+}
