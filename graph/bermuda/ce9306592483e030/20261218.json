@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:11:24Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "bermuda.1m.hxb",
+      "sha256": "1db80e3d740584d83b878ec3e65db1fde698778df1816bc9370daad88b19daa6",
+      "size": 583636
+     },
+     {
+      "name": "bermuda.route",
+      "sha256": "01b40e81838100ed3623cf391080ada5827ec2934c47261d22b860e43b6ad865",
+      "size": 141376
+     },
+     {
+      "name": "bermuda.areas",
+      "sha256": "4ae1e6b59e3f51639e1da40133397e6a994028c35d038760a2db2d1258fd36f2",
+      "size": 1327
+     },
+     {
+      "name": "bermuda.search",
+      "sha256": "cca2d50a51f2eead27f024cbaad99d47c50c4182b01899acdc1dd2a3dec1ecae",
+      "size": 317217
+     },
+     {
+      "name": "bermuda.coverage.geojson",
+      "sha256": "a6e850a3b74fb0f60046b1ee92cddfd2844ea935e256e48835a48cc26f0c6203",
+      "size": 1408
+     }
+    ],
+    "name": "bermuda.tar.zst",
+    "sha256": "ddfb888014fb1c959f1804bf8858c07ad9a51f7fb408f6c0d08747adca7b728b",
+    "size": 861789
+   },
+   "epoch": "ce9306592483e030",
+   "epoch_started": "2026-12-18T18:11:24Z",
+   "files": {
+    "areas": {
+     "name": "bermuda.areas",
+     "sha256": "4ae1e6b59e3f51639e1da40133397e6a994028c35d038760a2db2d1258fd36f2",
+     "size": 1327
+    },
+    "hxb": {
+     "name": "bermuda.1m.hxb",
+     "sha256": "1db80e3d740584d83b878ec3e65db1fde698778df1816bc9370daad88b19daa6",
+     "size": 583636
+    },
+    "route": {
+     "name": "bermuda.route",
+     "sha256": "01b40e81838100ed3623cf391080ada5827ec2934c47261d22b860e43b6ad865",
+     "size": 141376
+    },
+    "search": {
+     "name": "bermuda.search",
+     "sha256": "cca2d50a51f2eead27f024cbaad99d47c50c4182b01899acdc1dd2a3dec1ecae",
+     "size": 317217
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "bermuda",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "ce9306592483e030",
+ "region": "bermuda",
+ "schema": 1
+}
