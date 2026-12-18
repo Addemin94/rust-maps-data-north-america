@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:04:34Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "manitoba.1m.hxb",
+      "sha256": "2c5b525b12b284451b325773e641ecafa4b4bc1b69d2529f619743d7fc90d6bd",
+      "size": 47853565
+     },
+     {
+      "name": "manitoba.route",
+      "sha256": "62adcb456ee0760d033be38bb765f0110ef94981ef85b37f2c918a1d39276901",
+      "size": 8227912
+     },
+     {
+      "name": "manitoba.areas",
+      "sha256": "ebb870219e7000fc27c9f7eb7c79e037a33d28924a0665c68da462cfcfca81cc",
+      "size": 30467
+     },
+     {
+      "name": "manitoba.search",
+      "sha256": "e8dc3d07a28394dca0b85a4191cd582694d07e80f071bd7274cd46bfeda39d76",
+      "size": 5888970
+     },
+     {
+      "name": "manitoba.coverage.geojson",
+      "sha256": "c261fb14044463d05969bf3437dc989dcb4c0f18389b3b03ebef599fb3d2de76",
+      "size": 1537
+     }
+    ],
+    "name": "manitoba.tar.zst",
+    "sha256": "57b5ecc556545eee9beae04f8c52b0838a3d23c11eb64ba3d43d76b2e50e1ff4",
+    "size": 57025616
+   },
+   "epoch": "0f13e454c342c20e",
+   "epoch_started": "2026-12-18T18:04:34Z",
+   "files": {
+    "areas": {
+     "name": "manitoba.areas",
+     "sha256": "ebb870219e7000fc27c9f7eb7c79e037a33d28924a0665c68da462cfcfca81cc",
+     "size": 30467
+    },
+    "hxb": {
+     "name": "manitoba.1m.hxb",
+     "sha256": "2c5b525b12b284451b325773e641ecafa4b4bc1b69d2529f619743d7fc90d6bd",
+     "size": 47853565
+    },
+    "route": {
+     "name": "manitoba.route",
+     "sha256": "62adcb456ee0760d033be38bb765f0110ef94981ef85b37f2c918a1d39276901",
+     "size": 8227912
+    },
+    "search": {
+     "name": "manitoba.search",
+     "sha256": "e8dc3d07a28394dca0b85a4191cd582694d07e80f071bd7274cd46bfeda39d76",
+     "size": 5888970
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "manitoba",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "0f13e454c342c20e",
+ "region": "manitoba",
+ "schema": 1
+}
