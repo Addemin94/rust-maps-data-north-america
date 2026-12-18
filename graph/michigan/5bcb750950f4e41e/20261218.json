@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:01:33Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "michigan.1m.hxb",
+      "sha256": "427c6a283c0afe339c7180773323b7c9ebe83c16200d1e9f1547535227ef0712",
+      "size": 83071080
+     },
+     {
+      "name": "michigan.route",
+      "sha256": "8b57c500f77b42aa315b1a40574fa92e5980230ef0a185949898d626af64ecf9",
+      "size": 80108488
+     },
+     {
+      "name": "michigan.areas",
+      "sha256": "a5f88591dbad89b8476ac037c7161d7e34571cf89197f62f23d16a5380ada220",
+      "size": 118278
+     },
+     {
+      "name": "michigan.search",
+      "sha256": "f02c9494dbd908397434eac55a7045a76308fa547096d197266db6694b1ef101",
+      "size": 26989003
+     },
+     {
+      "name": "michigan.coverage.geojson",
+      "sha256": "ed1d306bf240833fc45e614233f5d670da8434d137f900147286b84230915354",
+      "size": 5503
+     }
+    ],
+    "name": "michigan.tar.zst",
+    "sha256": "fb6ff126b64370ed982190bc85cabd8a25f2883dcd783c847d672187ffc6f43a",
+    "size": 149454205
+   },
+   "epoch": "5bcb750950f4e41e",
+   "epoch_started": "2026-12-18T18:01:33Z",
+   "files": {
+    "areas": {
+     "name": "michigan.areas",
+     "sha256": "a5f88591dbad89b8476ac037c7161d7e34571cf89197f62f23d16a5380ada220",
+     "size": 118278
+    },
+    "hxb": {
+     "name": "michigan.1m.hxb",
+     "sha256": "427c6a283c0afe339c7180773323b7c9ebe83c16200d1e9f1547535227ef0712",
+     "size": 83071080
+    },
+    "route": {
+     "name": "michigan.route",
+     "sha256": "8b57c500f77b42aa315b1a40574fa92e5980230ef0a185949898d626af64ecf9",
+     "size": 80108488
+    },
+    "search": {
+     "name": "michigan.search",
+     "sha256": "f02c9494dbd908397434eac55a7045a76308fa547096d197266db6694b1ef101",
+     "size": 26989003
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "michigan",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "5bcb750950f4e41e",
+ "region": "michigan",
+ "schema": 1
+}
