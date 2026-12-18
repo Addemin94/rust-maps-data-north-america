@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:11:40Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "saint-pierre-and-miquelon.1m.hxb",
+      "sha256": "090370f463d01d032b2bfaf7b4448a1c7e019f1a75f92214fccbb194bfa34c8e",
+      "size": 505961
+     },
+     {
+      "name": "saint-pierre-and-miquelon.route",
+      "sha256": "0f09f77aaebf8b2b58cd5b7f67e986711315b30af257f131719e8803c2cc42d0",
+      "size": 42760
+     },
+     {
+      "name": "saint-pierre-and-miquelon.areas",
+      "sha256": "740d35f6db87532d513c45df48f272bb4fd0f079c5706f73aaa96a2930dd4fb9",
+      "size": 576
+     },
+     {
+      "name": "saint-pierre-and-miquelon.search",
+      "sha256": "c6eb9c49d13bcf76eb68cb0d474b2bb276d57fb3ee7d8d3becb5443d294c7d33",
+      "size": 100288
+     },
+     {
+      "name": "saint-pierre-and-miquelon.coverage.geojson",
+      "sha256": "152ee28f867acac5dc24e7cb564a340687b5d999025acd2568ab642af7bf6a1f",
+      "size": 1427
+     }
+    ],
+    "name": "saint-pierre-and-miquelon.tar.zst",
+    "sha256": "2d2455ae2c5ed8372a798cc3280e7899c48f8950bc01adc21eca9d8f2aa93254",
+    "size": 582727
+   },
+   "epoch": "85dd589c57906304",
+   "epoch_started": "2026-12-18T18:11:40Z",
+   "files": {
+    "areas": {
+     "name": "saint-pierre-and-miquelon.areas",
+     "sha256": "740d35f6db87532d513c45df48f272bb4fd0f079c5706f73aaa96a2930dd4fb9",
+     "size": 576
+    },
+    "hxb": {
+     "name": "saint-pierre-and-miquelon.1m.hxb",
+     "sha256": "090370f463d01d032b2bfaf7b4448a1c7e019f1a75f92214fccbb194bfa34c8e",
+     "size": 505961
+    },
+    "route": {
+     "name": "saint-pierre-and-miquelon.route",
+     "sha256": "0f09f77aaebf8b2b58cd5b7f67e986711315b30af257f131719e8803c2cc42d0",
+     "size": 42760
+    },
+    "search": {
+     "name": "saint-pierre-and-miquelon.search",
+     "sha256": "c6eb9c49d13bcf76eb68cb0d474b2bb276d57fb3ee7d8d3becb5443d294c7d33",
+     "size": 100288
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "saint-pierre-and-miquelon",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "85dd589c57906304",
+ "region": "saint-pierre-and-miquelon",
+ "schema": 1
+}
