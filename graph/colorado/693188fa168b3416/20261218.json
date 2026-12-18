@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T17:58:17Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "colorado.1m.hxb",
+      "sha256": "9cc24cd7cc3fa6dbdd52979344d62c920d2da6cff6ba26a9c4e6b26b6a34c113",
+      "size": 89415795
+     },
+     {
+      "name": "colorado.route",
+      "sha256": "14668914303d97bbc644e5a2636f1f49243af855d90bdaac458bcb622e69861f",
+      "size": 46525272
+     },
+     {
+      "name": "colorado.areas",
+      "sha256": "b8da4bfc204a122571facb6129be16bf4fceb861bb6aeec1c1c7b3beace4bfb3",
+      "size": 24036
+     },
+     {
+      "name": "colorado.search",
+      "sha256": "13d63c84619e552f243c0863ba29ae5b1573225d84aafef9845cecf3a40d0e53",
+      "size": 27837417
+     },
+     {
+      "name": "colorado.coverage.geojson",
+      "sha256": "3c252bca6ae6c39f13d1d9b79625891eb559e42b32301df52573b72b19887330",
+      "size": 771
+     }
+    ],
+    "name": "colorado.tar.zst",
+    "sha256": "6e469fa4c2e3acf8c0e4efc187047b67786cc957daf363d02487d76cb90029cc",
+    "size": 136063250
+   },
+   "epoch": "693188fa168b3416",
+   "epoch_started": "2026-12-18T17:58:17Z",
+   "files": {
+    "areas": {
+     "name": "colorado.areas",
+     "sha256": "b8da4bfc204a122571facb6129be16bf4fceb861bb6aeec1c1c7b3beace4bfb3",
+     "size": 24036
+    },
+    "hxb": {
+     "name": "colorado.1m.hxb",
+     "sha256": "9cc24cd7cc3fa6dbdd52979344d62c920d2da6cff6ba26a9c4e6b26b6a34c113",
+     "size": 89415795
+    },
+    "route": {
+     "name": "colorado.route",
+     "sha256": "14668914303d97bbc644e5a2636f1f49243af855d90bdaac458bcb622e69861f",
+     "size": 46525272
+    },
+    "search": {
+     "name": "colorado.search",
+     "sha256": "13d63c84619e552f243c0863ba29ae5b1573225d84aafef9845cecf3a40d0e53",
+     "size": 27837417
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "colorado",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "693188fa168b3416",
+ "region": "colorado",
+ "schema": 1
+}
