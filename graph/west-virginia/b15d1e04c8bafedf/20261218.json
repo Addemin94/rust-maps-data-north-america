@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:07:50Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "west-virginia.1m.hxb",
+      "sha256": "ebfddd5594de759b6518766678e9e8b883916f58c1510aca5e41901a64871e99",
+      "size": 28641782
+     },
+     {
+      "name": "west-virginia.route",
+      "sha256": "92f0713194ca48638267e924629e43947cb0bd468b57af1a6944362e7d810f0c",
+      "size": 7833544
+     },
+     {
+      "name": "west-virginia.areas",
+      "sha256": "6e6ed2457d3649a8bd233c18c37795ee41d27b279c842671d854a61227f1977e",
+      "size": 17603
+     },
+     {
+      "name": "west-virginia.search",
+      "sha256": "8b7d1f7154ebfdcceebdd449bdbe5fa90124831d7fc0acba2b02efdce10c1923",
+      "size": 7281388
+     },
+     {
+      "name": "west-virginia.coverage.geojson",
+      "sha256": "643d1d60a715e09b7bc3e1de9abd980dd543fcd97ff6e10cfa0715dede4fcf46",
+      "size": 49170
+     }
+    ],
+    "name": "west-virginia.tar.zst",
+    "sha256": "a7a7e30b3410732daee635b5b61616701d0a57631b23cc9df44f1ef8a12ab09a",
+    "size": 37703682
+   },
+   "epoch": "b15d1e04c8bafedf",
+   "epoch_started": "2026-12-18T18:07:50Z",
+   "files": {
+    "areas": {
+     "name": "west-virginia.areas",
+     "sha256": "6e6ed2457d3649a8bd233c18c37795ee41d27b279c842671d854a61227f1977e",
+     "size": 17603
+    },
+    "hxb": {
+     "name": "west-virginia.1m.hxb",
+     "sha256": "ebfddd5594de759b6518766678e9e8b883916f58c1510aca5e41901a64871e99",
+     "size": 28641782
+    },
+    "route": {
+     "name": "west-virginia.route",
+     "sha256": "92f0713194ca48638267e924629e43947cb0bd468b57af1a6944362e7d810f0c",
+     "size": 7833544
+    },
+    "search": {
+     "name": "west-virginia.search",
+     "sha256": "8b7d1f7154ebfdcceebdd449bdbe5fa90124831d7fc0acba2b02efdce10c1923",
+     "size": 7281388
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "west-virginia",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "b15d1e04c8bafedf",
+ "region": "west-virginia",
+ "schema": 1
+}
