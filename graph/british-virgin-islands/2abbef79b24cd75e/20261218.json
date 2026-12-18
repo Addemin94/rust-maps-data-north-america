@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:11:44Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "british-virgin-islands.1m.hxb",
+      "sha256": "f3355041a21301ef8611a8d7190c158f641fe8cee422275f8d8e85d74a99a422",
+      "size": 340614
+     },
+     {
+      "name": "british-virgin-islands.route",
+      "sha256": "f79bbe0768fead02b979922224d5ebee7279589eb6d88d66c442d4266a112716",
+      "size": 58960
+     },
+     {
+      "name": "british-virgin-islands.areas",
+      "sha256": "8b22315d85b9995890a7bfd8f4291a093ce4b6abbbad07a0cf84324d4bf69a60",
+      "size": 702
+     },
+     {
+      "name": "british-virgin-islands.search",
+      "sha256": "69a47a825deebe5aa8a1007718409707656877fbdeb6a9b45007a68e05235bb4",
+      "size": 87256
+     },
+     {
+      "name": "british-virgin-islands.coverage.geojson",
+      "sha256": "0d899f18a7a91cd94af3a9da49a359e9af3d3ed769791f416732fd7b329f25b6",
+      "size": 2055
+     }
+    ],
+    "name": "british-virgin-islands.tar.zst",
+    "sha256": "be2dfa62d5e5f7b76f9332aafb9e847655330f6e9521bfadf4ef9c61a2996207",
+    "size": 427522
+   },
+   "epoch": "2abbef79b24cd75e",
+   "epoch_started": "2026-12-18T18:11:44Z",
+   "files": {
+    "areas": {
+     "name": "british-virgin-islands.areas",
+     "sha256": "8b22315d85b9995890a7bfd8f4291a093ce4b6abbbad07a0cf84324d4bf69a60",
+     "size": 702
+    },
+    "hxb": {
+     "name": "british-virgin-islands.1m.hxb",
+     "sha256": "f3355041a21301ef8611a8d7190c158f641fe8cee422275f8d8e85d74a99a422",
+     "size": 340614
+    },
+    "route": {
+     "name": "british-virgin-islands.route",
+     "sha256": "f79bbe0768fead02b979922224d5ebee7279589eb6d88d66c442d4266a112716",
+     "size": 58960
+    },
+    "search": {
+     "name": "british-virgin-islands.search",
+     "sha256": "69a47a825deebe5aa8a1007718409707656877fbdeb6a9b45007a68e05235bb4",
+     "size": 87256
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "british-virgin-islands",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "2abbef79b24cd75e",
+ "region": "british-virgin-islands",
+ "schema": 1
+}
