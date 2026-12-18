@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:11:15Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "united-states-virgin-islands.1m.hxb",
+      "sha256": "64c29147b7d2984a4b60f0450d48235504b702d8702fde5c9a90b0d547a084b0",
+      "size": 877620
+     },
+     {
+      "name": "united-states-virgin-islands.route",
+      "sha256": "280925cecb0f7d194de18a6347d21b1839aae5e16a99db8df0a35ff2d17027ee",
+      "size": 243568
+     },
+     {
+      "name": "united-states-virgin-islands.areas",
+      "sha256": "1523fa48c5a12ad6b5b5b381cf88d98b4fc88733ade28a1755c7beea36215b79",
+      "size": 527
+     },
+     {
+      "name": "united-states-virgin-islands.search",
+      "sha256": "79623b1b77e942d08132e8502791e84fd3cb9757f6752b49210367f128b37375",
+      "size": 285041
+     },
+     {
+      "name": "united-states-virgin-islands.coverage.geojson",
+      "sha256": "014ad03f663c470ef4b50b7388382b6a504f18b53af80efb2638dfccaecf33db",
+      "size": 3185
+     }
+    ],
+    "name": "united-states-virgin-islands.tar.zst",
+    "sha256": "c14f1dfd24d315369204eb7e8a288e9de6c82a559a958105c9fefd7e379cd18f",
+    "size": 1184012
+   },
+   "epoch": "a3b88f9edc770fe4",
+   "epoch_started": "2026-12-18T18:11:15Z",
+   "files": {
+    "areas": {
+     "name": "united-states-virgin-islands.areas",
+     "sha256": "1523fa48c5a12ad6b5b5b381cf88d98b4fc88733ade28a1755c7beea36215b79",
+     "size": 527
+    },
+    "hxb": {
+     "name": "united-states-virgin-islands.1m.hxb",
+     "sha256": "64c29147b7d2984a4b60f0450d48235504b702d8702fde5c9a90b0d547a084b0",
+     "size": 877620
+    },
+    "route": {
+     "name": "united-states-virgin-islands.route",
+     "sha256": "280925cecb0f7d194de18a6347d21b1839aae5e16a99db8df0a35ff2d17027ee",
+     "size": 243568
+    },
+    "search": {
+     "name": "united-states-virgin-islands.search",
+     "sha256": "79623b1b77e942d08132e8502791e84fd3cb9757f6752b49210367f128b37375",
+     "size": 285041
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "united-states-virgin-islands",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "a3b88f9edc770fe4",
+ "region": "united-states-virgin-islands",
+ "schema": 1
+}
