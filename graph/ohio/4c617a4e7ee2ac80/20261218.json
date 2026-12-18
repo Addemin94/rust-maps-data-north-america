@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:01:15Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "ohio.1m.hxb",
+      "sha256": "8b238cabe1b4f21273f1cf1c019a98d027a662358f5f44adc9d58fa4b4a96e60",
+      "size": 86982899
+     },
+     {
+      "name": "ohio.route",
+      "sha256": "da6386f5f5ec41029cce1b5e8f101cedd852bff960319df5f18a48f78689d87f",
+      "size": 73639096
+     },
+     {
+      "name": "ohio.areas",
+      "sha256": "1d84409c843fd521fb50127b7f79684dc7aaf85190f5eb2116cddcbbaa7d542c",
+      "size": 150770
+     },
+     {
+      "name": "ohio.search",
+      "sha256": "35abf36daadf5091759a10da88b83d64d650394ea72dc697cb362b0bfbdcb8de",
+      "size": 31606503
+     },
+     {
+      "name": "ohio.coverage.geojson",
+      "sha256": "cee8c33a4ae7007225e7b551e0c3196678e622ffae03264b05864cfda89fb51e",
+      "size": 49482
+     }
+    ],
+    "name": "ohio.tar.zst",
+    "sha256": "d2d1441f466949e78c9e3985f235ae4bbf594385eaf092fc01627e8fa5c6dcf2",
+    "size": 152193790
+   },
+   "epoch": "4c617a4e7ee2ac80",
+   "epoch_started": "2026-12-18T18:01:15Z",
+   "files": {
+    "areas": {
+     "name": "ohio.areas",
+     "sha256": "1d84409c843fd521fb50127b7f79684dc7aaf85190f5eb2116cddcbbaa7d542c",
+     "size": 150770
+    },
+    "hxb": {
+     "name": "ohio.1m.hxb",
+     "sha256": "8b238cabe1b4f21273f1cf1c019a98d027a662358f5f44adc9d58fa4b4a96e60",
+     "size": 86982899
+    },
+    "route": {
+     "name": "ohio.route",
+     "sha256": "da6386f5f5ec41029cce1b5e8f101cedd852bff960319df5f18a48f78689d87f",
+     "size": 73639096
+    },
+    "search": {
+     "name": "ohio.search",
+     "sha256": "35abf36daadf5091759a10da88b83d64d650394ea72dc697cb362b0bfbdcb8de",
+     "size": 31606503
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "ohio",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "4c617a4e7ee2ac80",
+ "region": "ohio",
+ "schema": 1
+}
