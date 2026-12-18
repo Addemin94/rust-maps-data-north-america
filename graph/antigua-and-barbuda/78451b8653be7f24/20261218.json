@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:11:14Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "antigua-and-barbuda.1m.hxb",
+      "sha256": "fc1cd6a2ef1edd09fb838324fe8d881194be88828b3215b0570e3cec36ccc403",
+      "size": 735761
+     },
+     {
+      "name": "antigua-and-barbuda.route",
+      "sha256": "4430ddd6a50047a95d545188e06cca551608bbd9670fbb07b57845e88affdc7c",
+      "size": 230080
+     },
+     {
+      "name": "antigua-and-barbuda.areas",
+      "sha256": "729262ffb20b8b5dfd3c1282f0f1cfe483a8069720682803e51bdad7dc4251c8",
+      "size": 1418
+     },
+     {
+      "name": "antigua-and-barbuda.search",
+      "sha256": "a5a0ecc8f20036c7efffc664a32910e61c6b8e3bfdc4c87e66042548e79fa0b4",
+      "size": 171020
+     },
+     {
+      "name": "antigua-and-barbuda.coverage.geojson",
+      "sha256": "ced2f9f05f93efc35ad1910add71773477feb4ca1bbb530660fdfb1c4d8f0c36",
+      "size": 1406
+     }
+    ],
+    "name": "antigua-and-barbuda.tar.zst",
+    "sha256": "eaf5daf604cb91b971b9e4ff14f1e5685955b5d3f9e45f3f29ac0c7f89ea0366",
+    "size": 1001843
+   },
+   "epoch": "78451b8653be7f24",
+   "epoch_started": "2026-12-18T18:11:14Z",
+   "files": {
+    "areas": {
+     "name": "antigua-and-barbuda.areas",
+     "sha256": "729262ffb20b8b5dfd3c1282f0f1cfe483a8069720682803e51bdad7dc4251c8",
+     "size": 1418
+    },
+    "hxb": {
+     "name": "antigua-and-barbuda.1m.hxb",
+     "sha256": "fc1cd6a2ef1edd09fb838324fe8d881194be88828b3215b0570e3cec36ccc403",
+     "size": 735761
+    },
+    "route": {
+     "name": "antigua-and-barbuda.route",
+     "sha256": "4430ddd6a50047a95d545188e06cca551608bbd9670fbb07b57845e88affdc7c",
+     "size": 230080
+    },
+    "search": {
+     "name": "antigua-and-barbuda.search",
+     "sha256": "a5a0ecc8f20036c7efffc664a32910e61c6b8e3bfdc4c87e66042548e79fa0b4",
+     "size": 171020
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "antigua-and-barbuda",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "78451b8653be7f24",
+ "region": "antigua-and-barbuda",
+ "schema": 1
+}
