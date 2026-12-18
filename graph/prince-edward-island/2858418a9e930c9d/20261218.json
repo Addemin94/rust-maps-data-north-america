@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:10:40Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "prince-edward-island.1m.hxb",
+      "sha256": "2fd343c47f5af53a491c41b9d4fdcdcd78fa7aa4e480340dcc68db6e0efe0efd",
+      "size": 4260401
+     },
+     {
+      "name": "prince-edward-island.route",
+      "sha256": "793d9d3bed4e3aa3b4173b389dcce2e89d4497a4e395604d1fd1e4f7097dc01e",
+      "size": 963432
+     },
+     {
+      "name": "prince-edward-island.areas",
+      "sha256": "81e18351db7623b2734aef020eebeff7376c21000fa97df203275dd4d97d8aef",
+      "size": 30504
+     },
+     {
+      "name": "prince-edward-island.search",
+      "sha256": "89d79bd66a424d00bcc9a990e8d1866eb99f8f7b5b655624e3d027a4d2989b3a",
+      "size": 1612851
+     },
+     {
+      "name": "prince-edward-island.coverage.geojson",
+      "sha256": "c71281ad1fc599b7791370cd41aa8200a2b7f7bd9001629124e0027ca143c86e",
+      "size": 885
+     }
+    ],
+    "name": "prince-edward-island.tar.zst",
+    "sha256": "b6eea353a125acc646d3036824aa56ec21a86d43bcf618eadbbc67322c040610",
+    "size": 5929827
+   },
+   "epoch": "2858418a9e930c9d",
+   "epoch_started": "2026-12-18T18:10:40Z",
+   "files": {
+    "areas": {
+     "name": "prince-edward-island.areas",
+     "sha256": "81e18351db7623b2734aef020eebeff7376c21000fa97df203275dd4d97d8aef",
+     "size": 30504
+    },
+    "hxb": {
+     "name": "prince-edward-island.1m.hxb",
+     "sha256": "2fd343c47f5af53a491c41b9d4fdcdcd78fa7aa4e480340dcc68db6e0efe0efd",
+     "size": 4260401
+    },
+    "route": {
+     "name": "prince-edward-island.route",
+     "sha256": "793d9d3bed4e3aa3b4173b389dcce2e89d4497a4e395604d1fd1e4f7097dc01e",
+     "size": 963432
+    },
+    "search": {
+     "name": "prince-edward-island.search",
+     "sha256": "89d79bd66a424d00bcc9a990e8d1866eb99f8f7b5b655624e3d027a4d2989b3a",
+     "size": 1612851
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "prince-edward-island",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "2858418a9e930c9d",
+ "region": "prince-edward-island",
+ "schema": 1
+}
