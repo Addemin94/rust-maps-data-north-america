@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:07:27Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "kansas.1m.hxb",
+      "sha256": "0fc512dbe8d773f55ae49ed57699dbe5068004b2612e87f39852295b0b8fff6a",
+      "size": 32358622
+     },
+     {
+      "name": "kansas.route",
+      "sha256": "40e779c363c15e0992a3daf139f361e85b14798d39a003f62a45055d2d7edc0b",
+      "size": 30496176
+     },
+     {
+      "name": "kansas.areas",
+      "sha256": "66c5925ff15ddf6417adda52c9e616c7533a44fba1b00c32f59768509c962497",
+      "size": 34826
+     },
+     {
+      "name": "kansas.search",
+      "sha256": "8a5cf59e7ca63efa8ef6ef252a53305e94985b86c041a1e8eadf37753e06a7ed",
+      "size": 10494505
+     },
+     {
+      "name": "kansas.coverage.geojson",
+      "sha256": "d8546c0fbacd9b98affd1527f4fee7d9db8cefeb01c1780b4438a2f41f85ac06",
+      "size": 48248
+     }
+    ],
+    "name": "kansas.tar.zst",
+    "sha256": "2accc4cff0caec37f0b7e7d6d6ee9da7deaa5357b9e284410a6215775ceb265c",
+    "size": 59646514
+   },
+   "epoch": "11bb9d578d705258",
+   "epoch_started": "2026-12-18T18:07:27Z",
+   "files": {
+    "areas": {
+     "name": "kansas.areas",
+     "sha256": "66c5925ff15ddf6417adda52c9e616c7533a44fba1b00c32f59768509c962497",
+     "size": 34826
+    },
+    "hxb": {
+     "name": "kansas.1m.hxb",
+     "sha256": "0fc512dbe8d773f55ae49ed57699dbe5068004b2612e87f39852295b0b8fff6a",
+     "size": 32358622
+    },
+    "route": {
+     "name": "kansas.route",
+     "sha256": "40e779c363c15e0992a3daf139f361e85b14798d39a003f62a45055d2d7edc0b",
+     "size": 30496176
+    },
+    "search": {
+     "name": "kansas.search",
+     "sha256": "8a5cf59e7ca63efa8ef6ef252a53305e94985b86c041a1e8eadf37753e06a7ed",
+     "size": 10494505
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "kansas",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "11bb9d578d705258",
+ "region": "kansas",
+ "schema": 1
+}
