@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:06:13Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "new-mexico.1m.hxb",
+      "sha256": "5db022eb020bdf9d10238789f424a46e15ab142e973d13769b0058a44c108f9f",
+      "size": 36071770
+     },
+     {
+      "name": "new-mexico.route",
+      "sha256": "d8cc1f1115c79ac94703cf9e53e33c2a50419b8a8d0cff9410a417309fc48d62",
+      "size": 18661304
+     },
+     {
+      "name": "new-mexico.areas",
+      "sha256": "0b15d0630e218478a9ed5b6ae50d02fb25bfcfd79d89d2f518c4ca3138777137",
+      "size": 9720
+     },
+     {
+      "name": "new-mexico.search",
+      "sha256": "35d275dcafcd203c9a67458b7cc2de52f533241d88993aa1d559ae246261ed45",
+      "size": 9051768
+     },
+     {
+      "name": "new-mexico.coverage.geojson",
+      "sha256": "fff950383255b672bb3646250e8ad7037a92473b86a45baa3465744446356a51",
+      "size": 34441
+     }
+    ],
+    "name": "new-mexico.tar.zst",
+    "sha256": "64fb3656b38a86e9a315c8eb3fefb6c7e54a5a68bc95d3c2224a649ec74079ab",
+    "size": 52200782
+   },
+   "epoch": "e648d947e3ce7abc",
+   "epoch_started": "2026-12-18T18:06:13Z",
+   "files": {
+    "areas": {
+     "name": "new-mexico.areas",
+     "sha256": "0b15d0630e218478a9ed5b6ae50d02fb25bfcfd79d89d2f518c4ca3138777137",
+     "size": 9720
+    },
+    "hxb": {
+     "name": "new-mexico.1m.hxb",
+     "sha256": "5db022eb020bdf9d10238789f424a46e15ab142e973d13769b0058a44c108f9f",
+     "size": 36071770
+    },
+    "route": {
+     "name": "new-mexico.route",
+     "sha256": "d8cc1f1115c79ac94703cf9e53e33c2a50419b8a8d0cff9410a417309fc48d62",
+     "size": 18661304
+    },
+    "search": {
+     "name": "new-mexico.search",
+     "sha256": "35d275dcafcd203c9a67458b7cc2de52f533241d88993aa1d559ae246261ed45",
+     "size": 9051768
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "new-mexico",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "e648d947e3ce7abc",
+ "region": "new-mexico",
+ "schema": 1
+}
