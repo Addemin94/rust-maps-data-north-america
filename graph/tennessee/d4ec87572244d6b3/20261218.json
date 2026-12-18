@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:04:54Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "tennessee.1m.hxb",
+      "sha256": "938ab3b5ddf2ff1dd63f4537ef63232507ea31906503449116818ee62fa0a675",
+      "size": 49716615
+     },
+     {
+      "name": "tennessee.route",
+      "sha256": "26463e2d405cea48f74dddf8bcb750dc70fa27f234b233eda2198c2a92e265cf",
+      "size": 33543944
+     },
+     {
+      "name": "tennessee.areas",
+      "sha256": "73cc108a52b1fa271eafeef58da988953b524386f485ef250d1443c2c562efd9",
+      "size": 26872
+     },
+     {
+      "name": "tennessee.search",
+      "sha256": "84a574f35eb160132d1a531bc09b32fecf9f08b68b938114b75eca84c3e7b187",
+      "size": 18835625
+     },
+     {
+      "name": "tennessee.coverage.geojson",
+      "sha256": "88427b957d7febe246c3f3fd0c79e7cfe52870819000a7487959ee95a85e18ba",
+      "size": 48600
+     }
+    ],
+    "name": "tennessee.tar.zst",
+    "sha256": "979abc37fd3652ee810457513481950925010ae1ea2367107dfee3218ac53f54",
+    "size": 80731702
+   },
+   "epoch": "d4ec87572244d6b3",
+   "epoch_started": "2026-12-18T18:04:54Z",
+   "files": {
+    "areas": {
+     "name": "tennessee.areas",
+     "sha256": "73cc108a52b1fa271eafeef58da988953b524386f485ef250d1443c2c562efd9",
+     "size": 26872
+    },
+    "hxb": {
+     "name": "tennessee.1m.hxb",
+     "sha256": "938ab3b5ddf2ff1dd63f4537ef63232507ea31906503449116818ee62fa0a675",
+     "size": 49716615
+    },
+    "route": {
+     "name": "tennessee.route",
+     "sha256": "26463e2d405cea48f74dddf8bcb750dc70fa27f234b233eda2198c2a92e265cf",
+     "size": 33543944
+    },
+    "search": {
+     "name": "tennessee.search",
+     "sha256": "84a574f35eb160132d1a531bc09b32fecf9f08b68b938114b75eca84c3e7b187",
+     "size": 18835625
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "tennessee",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "d4ec87572244d6b3",
+ "region": "tennessee",
+ "schema": 1
+}
