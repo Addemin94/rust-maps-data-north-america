@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:08:25Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "mississippi.1m.hxb",
+      "sha256": "c839c99ac8643fd0147d2465d8d716420a9f42b06269cfdddc06c046a5029ecd",
+      "size": 20337094
+     },
+     {
+      "name": "mississippi.route",
+      "sha256": "981f6cd8262856615f63892f68523a3d91adcaeeb65700fcfb7f1d299583b872",
+      "size": 13189448
+     },
+     {
+      "name": "mississippi.areas",
+      "sha256": "3922b7c70409c9027f385bd708d805dced9d416c3d343bf8c9b77747206b89f6",
+      "size": 19206
+     },
+     {
+      "name": "mississippi.search",
+      "sha256": "d44f3e976b36669b301a992955c17268e4dd361258b6410ceded00bc40c89ba6",
+      "size": 10085437
+     },
+     {
+      "name": "mississippi.coverage.geojson",
+      "sha256": "f034a8cca65a0b93f30dc27e68c7beeda52db1ba120cef6adf1f2c6b6548776a",
+      "size": 49077
+     }
+    ],
+    "name": "mississippi.tar.zst",
+    "sha256": "dba45c86542d3e390ea8b5b436d0a2b233f0269b7bf2668e2afa18e8e69dcdf1",
+    "size": 33425762
+   },
+   "epoch": "b663f71f5ba2797c",
+   "epoch_started": "2026-12-18T18:08:25Z",
+   "files": {
+    "areas": {
+     "name": "mississippi.areas",
+     "sha256": "3922b7c70409c9027f385bd708d805dced9d416c3d343bf8c9b77747206b89f6",
+     "size": 19206
+    },
+    "hxb": {
+     "name": "mississippi.1m.hxb",
+     "sha256": "c839c99ac8643fd0147d2465d8d716420a9f42b06269cfdddc06c046a5029ecd",
+     "size": 20337094
+    },
+    "route": {
+     "name": "mississippi.route",
+     "sha256": "981f6cd8262856615f63892f68523a3d91adcaeeb65700fcfb7f1d299583b872",
+     "size": 13189448
+    },
+    "search": {
+     "name": "mississippi.search",
+     "sha256": "d44f3e976b36669b301a992955c17268e4dd361258b6410ceded00bc40c89ba6",
+     "size": 10085437
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "mississippi",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "b663f71f5ba2797c",
+ "region": "mississippi",
+ "schema": 1
+}
