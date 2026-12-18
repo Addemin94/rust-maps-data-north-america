@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:09:58Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "panama.1m.hxb",
+      "sha256": "c594d58a89923372d324baf6c95a27cc101cc440272025b8ca6e3dae0561516d",
+      "size": 10475515
+     },
+     {
+      "name": "panama.route",
+      "sha256": "a7e810f6d21626a7bf046733c89a6b580d927e5ec4939b9939d158bcd37148aa",
+      "size": 3108192
+     },
+     {
+      "name": "panama.areas",
+      "sha256": "09a8b8695b441bcf458c78223f2ca95711e21cdb6646c61878764e37e86d6f8a",
+      "size": 75190
+     },
+     {
+      "name": "panama.search",
+      "sha256": "6f4d56509cf9646d046865023091be5a6cceed2284488f5ebe0a5134f910fcf2",
+      "size": 2909232
+     },
+     {
+      "name": "panama.coverage.geojson",
+      "sha256": "580bd9efc5dbd663bee4ee6ca500565e9ee11461085a09717bc3c4711f53f086",
+      "size": 3771
+     }
+    ],
+    "name": "panama.tar.zst",
+    "sha256": "4b047ea2eaea70e616064b53424e1d7705d9fd10d4d9cf685ca9be1eb02bd4c9",
+    "size": 13939991
+   },
+   "epoch": "7f87adb039861d55",
+   "epoch_started": "2026-12-18T18:09:58Z",
+   "files": {
+    "areas": {
+     "name": "panama.areas",
+     "sha256": "09a8b8695b441bcf458c78223f2ca95711e21cdb6646c61878764e37e86d6f8a",
+     "size": 75190
+    },
+    "hxb": {
+     "name": "panama.1m.hxb",
+     "sha256": "c594d58a89923372d324baf6c95a27cc101cc440272025b8ca6e3dae0561516d",
+     "size": 10475515
+    },
+    "route": {
+     "name": "panama.route",
+     "sha256": "a7e810f6d21626a7bf046733c89a6b580d927e5ec4939b9939d158bcd37148aa",
+     "size": 3108192
+    },
+    "search": {
+     "name": "panama.search",
+     "sha256": "6f4d56509cf9646d046865023091be5a6cceed2284488f5ebe0a5134f910fcf2",
+     "size": 2909232
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "panama",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "7f87adb039861d55",
+ "region": "panama",
+ "schema": 1
+}
