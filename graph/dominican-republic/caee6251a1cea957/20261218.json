@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:10:08Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "dominican-republic.1m.hxb",
+      "sha256": "82aa44eecdbd6e335f224754fb5360e8cb15b587caa6356296212e83b3eda907",
+      "size": 8177674
+     },
+     {
+      "name": "dominican-republic.route",
+      "sha256": "356e552f657d07111eff8c3d626436a33da5fc3cc93d224a6f9fc784867f1e49",
+      "size": 6285832
+     },
+     {
+      "name": "dominican-republic.areas",
+      "sha256": "ea1bf5444ca7d105569b2776ba583bcfc8bb289e2db9c748ded14e0caa3d0c78",
+      "size": 14104
+     },
+     {
+      "name": "dominican-republic.search",
+      "sha256": "17995c30379d76594fcd2e80e213aebbb443f2521c5373e1047515ef737fb124",
+      "size": 4912821
+     },
+     {
+      "name": "dominican-republic.coverage.geojson",
+      "sha256": "622927a18538c4aedf435d64adfe5136163f8a1142665559022527ae6ef176d2",
+      "size": 3299
+     }
+    ],
+    "name": "dominican-republic.tar.zst",
+    "sha256": "e29707a84c50410b4422440b64d2dbafaa199e865e8a04be098e9850e9051776",
+    "size": 14851545
+   },
+   "epoch": "caee6251a1cea957",
+   "epoch_started": "2026-12-18T18:10:08Z",
+   "files": {
+    "areas": {
+     "name": "dominican-republic.areas",
+     "sha256": "ea1bf5444ca7d105569b2776ba583bcfc8bb289e2db9c748ded14e0caa3d0c78",
+     "size": 14104
+    },
+    "hxb": {
+     "name": "dominican-republic.1m.hxb",
+     "sha256": "82aa44eecdbd6e335f224754fb5360e8cb15b587caa6356296212e83b3eda907",
+     "size": 8177674
+    },
+    "route": {
+     "name": "dominican-republic.route",
+     "sha256": "356e552f657d07111eff8c3d626436a33da5fc3cc93d224a6f9fc784867f1e49",
+     "size": 6285832
+    },
+    "search": {
+     "name": "dominican-republic.search",
+     "sha256": "17995c30379d76594fcd2e80e213aebbb443f2521c5373e1047515ef737fb124",
+     "size": 4912821
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "dominican-republic",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "caee6251a1cea957",
+ "region": "dominican-republic",
+ "schema": 1
+}
