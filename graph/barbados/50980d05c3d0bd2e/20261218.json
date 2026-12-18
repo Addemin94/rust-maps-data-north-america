@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:10:43Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "barbados.1m.hxb",
+      "sha256": "bf4a5166b6e5918b604756e42532ff99f79cdd72ba37da129dbf595f43a7beed",
+      "size": 1894313
+     },
+     {
+      "name": "barbados.route",
+      "sha256": "39e22aceb6182da577e559b18099d1ebe486a4ca126f76c2dc249d49ff6d25ef",
+      "size": 530576
+     },
+     {
+      "name": "barbados.areas",
+      "sha256": "86ff55d53241e7f103dd8129948e2d4f1d7499d89ce8f61e4fed022bda452f08",
+      "size": 24913
+     },
+     {
+      "name": "barbados.search",
+      "sha256": "56d401766abdcbab72111232cf05c88e78b7cc63023a6af819f690de31a3008e",
+      "size": 596253
+     },
+     {
+      "name": "barbados.coverage.geojson",
+      "sha256": "581fd427bb80c50aae34eabce035ce4552872fb6569b1d708e316c0d8e10c56b",
+      "size": 1538
+     }
+    ],
+    "name": "barbados.tar.zst",
+    "sha256": "d83bf512dca785818eff8a4b196820301d8dc9e23b7f6b7cd101a2fa4178ff16",
+    "size": 2619239
+   },
+   "epoch": "50980d05c3d0bd2e",
+   "epoch_started": "2026-12-18T18:10:43Z",
+   "files": {
+    "areas": {
+     "name": "barbados.areas",
+     "sha256": "86ff55d53241e7f103dd8129948e2d4f1d7499d89ce8f61e4fed022bda452f08",
+     "size": 24913
+    },
+    "hxb": {
+     "name": "barbados.1m.hxb",
+     "sha256": "bf4a5166b6e5918b604756e42532ff99f79cdd72ba37da129dbf595f43a7beed",
+     "size": 1894313
+    },
+    "route": {
+     "name": "barbados.route",
+     "sha256": "39e22aceb6182da577e559b18099d1ebe486a4ca126f76c2dc249d49ff6d25ef",
+     "size": 530576
+    },
+    "search": {
+     "name": "barbados.search",
+     "sha256": "56d401766abdcbab72111232cf05c88e78b7cc63023a6af819f690de31a3008e",
+     "size": 596253
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "barbados",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "50980d05c3d0bd2e",
+ "region": "barbados",
+ "schema": 1
+}
