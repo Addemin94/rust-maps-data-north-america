@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:06:47Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "nevada.1m.hxb",
+      "sha256": "f6d8b96b667387e6db6e977bc7f825d824373744045618dd2920eb0bdfe9aaed",
+      "size": 31936421
+     },
+     {
+      "name": "nevada.route",
+      "sha256": "e7af2d002f8b6dfe103b2604b3b0fa4a1147656520a516aa007438c6c1c1c57d",
+      "size": 17770432
+     },
+     {
+      "name": "nevada.areas",
+      "sha256": "db65556be58347c97172ae638d6d33898396c89404b873923eb432fcf19c4807",
+      "size": 8426
+     },
+     {
+      "name": "nevada.search",
+      "sha256": "924deec9ccb75aac0f8a243af215aeb9953deeb2ab94a49f740557796b2f21d3",
+      "size": 9975473
+     },
+     {
+      "name": "nevada.coverage.geojson",
+      "sha256": "264940cef6591fa8f8f4347d72c992556fcd064480fca5949ed41cf833dcafa5",
+      "size": 44727
+     }
+    ],
+    "name": "nevada.tar.zst",
+    "sha256": "c7ba317fe677a355f219d94b70c7913b4ce1661f27d3747ae1069571d0dab666",
+    "size": 47695268
+   },
+   "epoch": "797defbf60680728",
+   "epoch_started": "2026-12-18T18:06:47Z",
+   "files": {
+    "areas": {
+     "name": "nevada.areas",
+     "sha256": "db65556be58347c97172ae638d6d33898396c89404b873923eb432fcf19c4807",
+     "size": 8426
+    },
+    "hxb": {
+     "name": "nevada.1m.hxb",
+     "sha256": "f6d8b96b667387e6db6e977bc7f825d824373744045618dd2920eb0bdfe9aaed",
+     "size": 31936421
+    },
+    "route": {
+     "name": "nevada.route",
+     "sha256": "e7af2d002f8b6dfe103b2604b3b0fa4a1147656520a516aa007438c6c1c1c57d",
+     "size": 17770432
+    },
+    "search": {
+     "name": "nevada.search",
+     "sha256": "924deec9ccb75aac0f8a243af215aeb9953deeb2ab94a49f740557796b2f21d3",
+     "size": 9975473
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "nevada",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "797defbf60680728",
+ "region": "nevada",
+ "schema": 1
+}
