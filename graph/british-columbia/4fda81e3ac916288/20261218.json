@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T17:54:38Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "british-columbia.1m.hxb",
+      "sha256": "9749ddd886081da3ddc8554e75aa222d3b039fea9c283390ab99d3cebedc6dd3",
+      "size": 191379508
+     },
+     {
+      "name": "british-columbia.route",
+      "sha256": "f8305de5a9d595966bce8932744b5cee4914fad7a99645e8ee6220f92d9da80f",
+      "size": 29006840
+     },
+     {
+      "name": "british-columbia.areas",
+      "sha256": "b0a7ec9adb442a63a903bccd10ba3b24a77eebd1cad2b73d993d8d16ae3ebf09",
+      "size": 60537
+     },
+     {
+      "name": "british-columbia.search",
+      "sha256": "87ad739fff97080c1cb6ece6518dad3c2de37c8184d7dc1edc4981d3c40fed30",
+      "size": 25913389
+     },
+     {
+      "name": "british-columbia.coverage.geojson",
+      "sha256": "0dd1864b3d02e64b2ae647642a822231a518636fa652f5365a947a44b13003dc",
+      "size": 5386
+     }
+    ],
+    "name": "british-columbia.tar.zst",
+    "sha256": "a660f87d71cee45c1b5df4e57966b3fb1174b597df0daa9ab932f49e0adda30a",
+    "size": 224779368
+   },
+   "epoch": "4fda81e3ac916288",
+   "epoch_started": "2026-12-18T17:54:38Z",
+   "files": {
+    "areas": {
+     "name": "british-columbia.areas",
+     "sha256": "b0a7ec9adb442a63a903bccd10ba3b24a77eebd1cad2b73d993d8d16ae3ebf09",
+     "size": 60537
+    },
+    "hxb": {
+     "name": "british-columbia.1m.hxb",
+     "sha256": "9749ddd886081da3ddc8554e75aa222d3b039fea9c283390ab99d3cebedc6dd3",
+     "size": 191379508
+    },
+    "route": {
+     "name": "british-columbia.route",
+     "sha256": "f8305de5a9d595966bce8932744b5cee4914fad7a99645e8ee6220f92d9da80f",
+     "size": 29006840
+    },
+    "search": {
+     "name": "british-columbia.search",
+     "sha256": "87ad739fff97080c1cb6ece6518dad3c2de37c8184d7dc1edc4981d3c40fed30",
+     "size": 25913389
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "british-columbia",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "4fda81e3ac916288",
+ "region": "british-columbia",
+ "schema": 1
+}
