@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:02:56Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "newfoundland-and-labrador.1m.hxb",
+      "sha256": "021d2fa128451cf9f8919886a8dbb533523e4296091b7af96359b291d6bc4819",
+      "size": 71566711
+     },
+     {
+      "name": "newfoundland-and-labrador.route",
+      "sha256": "0b4a018a2ba11bec1d788c6a58ed4327d4b4988b91ac4778eb8c40761816c78a",
+      "size": 2748432
+     },
+     {
+      "name": "newfoundland-and-labrador.areas",
+      "sha256": "b5d269fe2e959adbf877ab89d09cc4a417d610a4e33f83a3a3e01bb96df2a7ca",
+      "size": 20748
+     },
+     {
+      "name": "newfoundland-and-labrador.search",
+      "sha256": "d3d1b33c18ca56fbd1f22211961436b4cf7f9a9ed20a2397b8e273c422f2afab",
+      "size": 3173974
+     },
+     {
+      "name": "newfoundland-and-labrador.coverage.geojson",
+      "sha256": "da7cd330997d53b539f543e5035793edbeb67609a51c2d253be2e7fbf1742941",
+      "size": 2406
+     }
+    ],
+    "name": "newfoundland-and-labrador.tar.zst",
+    "sha256": "57e88577cf91755e1e26bf2900999fab6e2f6e4c8b7de62b36ad2352ac18b018",
+    "size": 74751108
+   },
+   "epoch": "a0b820bdc81bc879",
+   "epoch_started": "2026-12-18T18:02:56Z",
+   "files": {
+    "areas": {
+     "name": "newfoundland-and-labrador.areas",
+     "sha256": "b5d269fe2e959adbf877ab89d09cc4a417d610a4e33f83a3a3e01bb96df2a7ca",
+     "size": 20748
+    },
+    "hxb": {
+     "name": "newfoundland-and-labrador.1m.hxb",
+     "sha256": "021d2fa128451cf9f8919886a8dbb533523e4296091b7af96359b291d6bc4819",
+     "size": 71566711
+    },
+    "route": {
+     "name": "newfoundland-and-labrador.route",
+     "sha256": "0b4a018a2ba11bec1d788c6a58ed4327d4b4988b91ac4778eb8c40761816c78a",
+     "size": 2748432
+    },
+    "search": {
+     "name": "newfoundland-and-labrador.search",
+     "sha256": "d3d1b33c18ca56fbd1f22211961436b4cf7f9a9ed20a2397b8e273c422f2afab",
+     "size": 3173974
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "newfoundland-and-labrador",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "a0b820bdc81bc879",
+ "region": "newfoundland-and-labrador",
+ "schema": 1
+}
