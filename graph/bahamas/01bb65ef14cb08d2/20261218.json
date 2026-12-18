@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:10:44Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "bahamas.1m.hxb",
+      "sha256": "266ae092ce6496e380de1a711fc61fce5ba095f7ccec88ac7c7ec9bf1d0e12ba",
+      "size": 3577941
+     },
+     {
+      "name": "bahamas.route",
+      "sha256": "aae768fbe143cfeef4acdcda1c82b9eb2bbb18fe8574dadf7c5c59ff719b46e6",
+      "size": 905152
+     },
+     {
+      "name": "bahamas.areas",
+      "sha256": "2b14abefcfc31f4f3fe95d2030a6f3a539d912db07121a5ff01270fb31ca6fdc",
+      "size": 2736
+     },
+     {
+      "name": "bahamas.search",
+      "sha256": "020486f3bd527d3e3c9ad1a7807568cdd00c49d1bc7e75cdbfe0c94d2535fd7b",
+      "size": 724015
+     },
+     {
+      "name": "bahamas.coverage.geojson",
+      "sha256": "636bcd73c170eef36888781e256d7996e0887189a6863ec05d911b207079aa4f",
+      "size": 1534
+     }
+    ],
+    "name": "bahamas.tar.zst",
+    "sha256": "027cfb98501c5ebdb441dc0965e431fea727a992ed84f9926a75aee990af4380",
+    "size": 4611366
+   },
+   "epoch": "01bb65ef14cb08d2",
+   "epoch_started": "2026-12-18T18:10:44Z",
+   "files": {
+    "areas": {
+     "name": "bahamas.areas",
+     "sha256": "2b14abefcfc31f4f3fe95d2030a6f3a539d912db07121a5ff01270fb31ca6fdc",
+     "size": 2736
+    },
+    "hxb": {
+     "name": "bahamas.1m.hxb",
+     "sha256": "266ae092ce6496e380de1a711fc61fce5ba095f7ccec88ac7c7ec9bf1d0e12ba",
+     "size": 3577941
+    },
+    "route": {
+     "name": "bahamas.route",
+     "sha256": "aae768fbe143cfeef4acdcda1c82b9eb2bbb18fe8574dadf7c5c59ff719b46e6",
+     "size": 905152
+    },
+    "search": {
+     "name": "bahamas.search",
+     "sha256": "020486f3bd527d3e3c9ad1a7807568cdd00c49d1bc7e75cdbfe0c94d2535fd7b",
+     "size": 724015
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "bahamas",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "01bb65ef14cb08d2",
+ "region": "bahamas",
+ "schema": 1
+}
