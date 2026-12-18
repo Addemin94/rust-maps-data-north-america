@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:09:28Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "yukon.1m.hxb",
+      "sha256": "6ad2bb1dec3f4639e4644decc875e82fde3363b86b204a2ced5fb79cb3acad41",
+      "size": 11173738
+     },
+     {
+      "name": "yukon.route",
+      "sha256": "f1aa7e02ab53428482c5957b118a8a6b7a123c9b96f168825baf79b51f3cf20b",
+      "size": 350384
+     },
+     {
+      "name": "yukon.areas",
+      "sha256": "4f0498557cc4dba986017bd6e597e92ca1422217f0f8e3a039e4921b73a617e4",
+      "size": 1777
+     },
+     {
+      "name": "yukon.search",
+      "sha256": "1157cf2dca43e2bc7cc02ff265de09cd8f9e4fa8a4181d2f1a14954449f49076",
+      "size": 488882
+     },
+     {
+      "name": "yukon.coverage.geojson",
+      "sha256": "37d3a79e4c08d1be7f690662f0d57fc3fcdac10930908be13474164ce74bbd46",
+      "size": 1008
+     }
+    ],
+    "name": "yukon.tar.zst",
+    "sha256": "8fa22c1e00baa6be5c72f17299a95b2e1ce77afa55450c0718fb007f8bbabcad",
+    "size": 11667822
+   },
+   "epoch": "5e44977a2d44981a",
+   "epoch_started": "2026-12-18T18:09:28Z",
+   "files": {
+    "areas": {
+     "name": "yukon.areas",
+     "sha256": "4f0498557cc4dba986017bd6e597e92ca1422217f0f8e3a039e4921b73a617e4",
+     "size": 1777
+    },
+    "hxb": {
+     "name": "yukon.1m.hxb",
+     "sha256": "6ad2bb1dec3f4639e4644decc875e82fde3363b86b204a2ced5fb79cb3acad41",
+     "size": 11173738
+    },
+    "route": {
+     "name": "yukon.route",
+     "sha256": "f1aa7e02ab53428482c5957b118a8a6b7a123c9b96f168825baf79b51f3cf20b",
+     "size": 350384
+    },
+    "search": {
+     "name": "yukon.search",
+     "sha256": "1157cf2dca43e2bc7cc02ff265de09cd8f9e4fa8a4181d2f1a14954449f49076",
+     "size": 488882
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "yukon",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "5e44977a2d44981a",
+ "region": "yukon",
+ "schema": 1
+}
