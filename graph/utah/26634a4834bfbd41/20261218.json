@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:04:51Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "utah.1m.hxb",
+      "sha256": "29a7d74eef3452c8b5e4fa818f0f23737db6b2d5f522576a468b7c0fa9d0afe4",
+      "size": 44810076
+     },
+     {
+      "name": "utah.route",
+      "sha256": "a93ef1f02b122ab98a464d319c9089d9862311054921936e1feca328d1b8d983",
+      "size": 26164192
+     },
+     {
+      "name": "utah.areas",
+      "sha256": "9ae353b16e549a0860bb0b6c0ffa2ac9a26518c4c8e0e421bc73a1fdc4e4c689",
+      "size": 18391
+     },
+     {
+      "name": "utah.search",
+      "sha256": "098118de265c3bef22af0d975bf09862d8cb7a60605e055f3e47651ede218bd3",
+      "size": 18951513
+     },
+     {
+      "name": "utah.coverage.geojson",
+      "sha256": "08975f2f20154e206cbb46f1f28d30b0276aac58367f512fcf7bfc125fadd54c",
+      "size": 18734
+     }
+    ],
+    "name": "utah.tar.zst",
+    "sha256": "8dd2980e1f910c3f2b40ec515650e73be3c21d0973c595a9745ad745902b9a73",
+    "size": 72680758
+   },
+   "epoch": "26634a4834bfbd41",
+   "epoch_started": "2026-12-18T18:04:51Z",
+   "files": {
+    "areas": {
+     "name": "utah.areas",
+     "sha256": "9ae353b16e549a0860bb0b6c0ffa2ac9a26518c4c8e0e421bc73a1fdc4e4c689",
+     "size": 18391
+    },
+    "hxb": {
+     "name": "utah.1m.hxb",
+     "sha256": "29a7d74eef3452c8b5e4fa818f0f23737db6b2d5f522576a468b7c0fa9d0afe4",
+     "size": 44810076
+    },
+    "route": {
+     "name": "utah.route",
+     "sha256": "a93ef1f02b122ab98a464d319c9089d9862311054921936e1feca328d1b8d983",
+     "size": 26164192
+    },
+    "search": {
+     "name": "utah.search",
+     "sha256": "098118de265c3bef22af0d975bf09862d8cb7a60605e055f3e47651ede218bd3",
+     "size": 18951513
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "utah",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "26634a4834bfbd41",
+ "region": "utah",
+ "schema": 1
+}
