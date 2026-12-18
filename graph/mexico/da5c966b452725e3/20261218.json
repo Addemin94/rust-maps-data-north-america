@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T17:55:29Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "mexico.1m.hxb",
+      "sha256": "8f52171bfaa38c21cf34d75177eed8e0713acd1c0c1317bee48054ec046fdde2",
+      "size": 168154704
+     },
+     {
+      "name": "mexico.route",
+      "sha256": "7d85f2c99cc4d7e69dca6b4ece8212772a4849e3ca92019bea8ab1da523e6429",
+      "size": 156063096
+     },
+     {
+      "name": "mexico.areas",
+      "sha256": "1c648bba99f8a6dbdee6d77013305d7cc94999f157b47026376ce438197db9a0",
+      "size": 409493
+     },
+     {
+      "name": "mexico.search",
+      "sha256": "3418b902900d4b25e18d09985181d3c653f6ca41abc8357364562221602c8413",
+      "size": 113805204
+     },
+     {
+      "name": "mexico.coverage.geojson",
+      "sha256": "48da6062e1673c9ed59ea53ba994539bacdf12ec41a4eb8427f6133b18e54172",
+      "size": 6186
+     }
+    ],
+    "name": "mexico.tar.zst",
+    "sha256": "95272e930cbdd535f114494ba1cc79a0045d79b529f1ca4286415d61bb7da953",
+    "size": 319145118
+   },
+   "epoch": "da5c966b452725e3",
+   "epoch_started": "2026-12-18T17:55:29Z",
+   "files": {
+    "areas": {
+     "name": "mexico.areas",
+     "sha256": "1c648bba99f8a6dbdee6d77013305d7cc94999f157b47026376ce438197db9a0",
+     "size": 409493
+    },
+    "hxb": {
+     "name": "mexico.1m.hxb",
+     "sha256": "8f52171bfaa38c21cf34d75177eed8e0713acd1c0c1317bee48054ec046fdde2",
+     "size": 168154704
+    },
+    "route": {
+     "name": "mexico.route",
+     "sha256": "7d85f2c99cc4d7e69dca6b4ece8212772a4849e3ca92019bea8ab1da523e6429",
+     "size": 156063096
+    },
+    "search": {
+     "name": "mexico.search",
+     "sha256": "3418b902900d4b25e18d09985181d3c653f6ca41abc8357364562221602c8413",
+     "size": 113805204
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "mexico",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "da5c966b452725e3",
+ "region": "mexico",
+ "schema": 1
+}
