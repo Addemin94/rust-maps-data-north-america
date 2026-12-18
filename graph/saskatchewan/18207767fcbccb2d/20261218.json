@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:07:34Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "saskatchewan.1m.hxb",
+      "sha256": "463e416454c20aa6eb429af946eded775b7b2182d5068cc620b5a391ccedc415",
+      "size": 30948817
+     },
+     {
+      "name": "saskatchewan.route",
+      "sha256": "dbd6830399d98b5d742b1f6c2e1e35c9bcc1472c0d1eb9de7467e8f55228a43a",
+      "size": 11439752
+     },
+     {
+      "name": "saskatchewan.areas",
+      "sha256": "0fe92d3d52e789b8db149484f712387469fe709ba0d8f5b2698086a04aaf9822",
+      "size": 59172
+     },
+     {
+      "name": "saskatchewan.search",
+      "sha256": "f736e6ddab20eabd248be96c263ee30a6ccf8f31450b9ead428053d932a237ea",
+      "size": 4775590
+     },
+     {
+      "name": "saskatchewan.coverage.geojson",
+      "sha256": "36e064ac10b2e55997742f8e409fca1b711f7516a55d50ee86b11cd2f5ac6584",
+      "size": 1584
+     }
+    ],
+    "name": "saskatchewan.tar.zst",
+    "sha256": "fa21e17b1cab0a7d509f7033c6c867ffff9149e5ede8bffdb5bf51836ddff00d",
+    "size": 41741356
+   },
+   "epoch": "18207767fcbccb2d",
+   "epoch_started": "2026-12-18T18:07:34Z",
+   "files": {
+    "areas": {
+     "name": "saskatchewan.areas",
+     "sha256": "0fe92d3d52e789b8db149484f712387469fe709ba0d8f5b2698086a04aaf9822",
+     "size": 59172
+    },
+    "hxb": {
+     "name": "saskatchewan.1m.hxb",
+     "sha256": "463e416454c20aa6eb429af946eded775b7b2182d5068cc620b5a391ccedc415",
+     "size": 30948817
+    },
+    "route": {
+     "name": "saskatchewan.route",
+     "sha256": "dbd6830399d98b5d742b1f6c2e1e35c9bcc1472c0d1eb9de7467e8f55228a43a",
+     "size": 11439752
+    },
+    "search": {
+     "name": "saskatchewan.search",
+     "sha256": "f736e6ddab20eabd248be96c263ee30a6ccf8f31450b9ead428053d932a237ea",
+     "size": 4775590
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "saskatchewan",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "18207767fcbccb2d",
+ "region": "saskatchewan",
+ "schema": 1
+}
