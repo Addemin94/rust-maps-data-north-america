@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:08:44Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "new-hampshire.1m.hxb",
+      "sha256": "0ad397f5564171906611a9348f8811dd09ed41a99bc58e26a85481829a87bff5",
+      "size": 17454814
+     },
+     {
+      "name": "new-hampshire.route",
+      "sha256": "fd1fd19d16596366133013c463c1aac2b0ad2b138b595cb8059df13137812121",
+      "size": 10062616
+     },
+     {
+      "name": "new-hampshire.areas",
+      "sha256": "8790a7d569a66b0f420737131173b817ec16e0347aab1c05a1ce7f5a6b6c9b7d",
+      "size": 19007
+     },
+     {
+      "name": "new-hampshire.search",
+      "sha256": "aba8ef44234c56257dc4a5893349692fe1526c12589b3e4672f9cfb2f71375c9",
+      "size": 6411140
+     },
+     {
+      "name": "new-hampshire.coverage.geojson",
+      "sha256": "9614e5ee255e5207e7ef120b9713349869555c9a128686f7116d5381b33d2d87",
+      "size": 49982
+     }
+    ],
+    "name": "new-hampshire.tar.zst",
+    "sha256": "4c21f73d4416bc60783cf47246a57b12c3c53f281b20a04092c7bbe27cc8a378",
+    "size": 27788998
+   },
+   "epoch": "b27e58b67215b148",
+   "epoch_started": "2026-12-18T18:08:44Z",
+   "files": {
+    "areas": {
+     "name": "new-hampshire.areas",
+     "sha256": "8790a7d569a66b0f420737131173b817ec16e0347aab1c05a1ce7f5a6b6c9b7d",
+     "size": 19007
+    },
+    "hxb": {
+     "name": "new-hampshire.1m.hxb",
+     "sha256": "0ad397f5564171906611a9348f8811dd09ed41a99bc58e26a85481829a87bff5",
+     "size": 17454814
+    },
+    "route": {
+     "name": "new-hampshire.route",
+     "sha256": "fd1fd19d16596366133013c463c1aac2b0ad2b138b595cb8059df13137812121",
+     "size": 10062616
+    },
+    "search": {
+     "name": "new-hampshire.search",
+     "sha256": "aba8ef44234c56257dc4a5893349692fe1526c12589b3e4672f9cfb2f71375c9",
+     "size": 6411140
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "new-hampshire",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "b27e58b67215b148",
+ "region": "new-hampshire",
+ "schema": 1
+}
