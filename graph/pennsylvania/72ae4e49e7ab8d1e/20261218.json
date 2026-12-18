@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1700Z",
+   "built": "2026-12-18T18:01:16Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "pennsylvania.1m.hxb",
+      "sha256": "c41929ddb7f4f9d4b5b27043c2cb04239f65988505bb83ab247c853506847d02",
+      "size": 88163447
+     },
+     {
+      "name": "pennsylvania.route",
+      "sha256": "1b38b6f0b374178b638f423bef6d5f751bace02be8949ba51dd743f85246e451",
+      "size": 62287248
+     },
+     {
+      "name": "pennsylvania.areas",
+      "sha256": "edfab99ad01ef6e0c280e3775da3f9b2367c489635dbd2ea589bc409b6cf8fb4",
+      "size": 182208
+     },
+     {
+      "name": "pennsylvania.search",
+      "sha256": "af16a5ad174e7d7b86cfa98910a94c8dff19ce2bb6b1f5020a04d8b991b01aca",
+      "size": 42393086
+     },
+     {
+      "name": "pennsylvania.coverage.geojson",
+      "sha256": "87f35771ef03321344f4464dd8c1082ee61741aaf6daf4471141096fcb3acb2c",
+      "size": 49294
+     }
+    ],
+    "name": "pennsylvania.tar.zst",
+    "sha256": "1971f61a2e45a91499de073db1d58dfbbd9537e4a0c829563f12ea97f0d55f52",
+    "size": 150799522
+   },
+   "epoch": "72ae4e49e7ab8d1e",
+   "epoch_started": "2026-12-18T18:01:16Z",
+   "files": {
+    "areas": {
+     "name": "pennsylvania.areas",
+     "sha256": "edfab99ad01ef6e0c280e3775da3f9b2367c489635dbd2ea589bc409b6cf8fb4",
+     "size": 182208
+    },
+    "hxb": {
+     "name": "pennsylvania.1m.hxb",
+     "sha256": "c41929ddb7f4f9d4b5b27043c2cb04239f65988505bb83ab247c853506847d02",
+     "size": 88163447
+    },
+    "route": {
+     "name": "pennsylvania.route",
+     "sha256": "1b38b6f0b374178b638f423bef6d5f751bace02be8949ba51dd743f85246e451",
+     "size": 62287248
+    },
+    "search": {
+     "name": "pennsylvania.search",
+     "sha256": "af16a5ad174e7d7b86cfa98910a94c8dff19ce2bb6b1f5020a04d8b991b01aca",
+     "size": 42393086
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "pennsylvania",
+   "release": "data-2026-12-18-r50353664430",
+   "sequenceNumber": 125050,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T17:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "72ae4e49e7ab8d1e",
+ "region": "pennsylvania",
+ "schema": 1
+}
