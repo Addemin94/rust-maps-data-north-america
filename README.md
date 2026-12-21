@@ -1,6 +1,6 @@
 # rust-maps-data-north-america
 
-Prebuilt map data of **North America, Central America and the Caribbean** for **rust-maps**, a
+Prebuilt map data of **North America, Central America, the Caribbean and Greenland** for **rust-maps**, a
 compact OpenStreetMap backend (reverse and forward geocoding, routing, road snapping, map
 matching) meant to serve a whole region, and one day the planet, from a Raspberry Pi.
 
