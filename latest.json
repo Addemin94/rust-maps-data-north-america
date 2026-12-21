@@ -16452,6 +16452,183 @@
         }
       }
     },
+    "us-georgia": {
+      "release": "data-2026-12-21-r50871675782",
+      "timestamp": "2026-12-21T18:00:00Z",
+      "sequenceNumber": 125123,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "6a4d872836eaae4a185f06da013a83caceedb65a",
+      "built": "2026-12-21T18:45:32Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "us-georgia.1m.hxb",
+          "size": 85865664,
+          "sha256": "4e5a3c79c248fcab25ec2bd2e80a3c4ee8445fc58f00c2339eb85114073169ea",
+          "logical_sha256": "3c2a392115e5fd73b7236a3720e7ea7b07d769f8c28373cdaa2f02419274e968",
+          "patches": []
+        },
+        "route": {
+          "name": "us-georgia.route",
+          "size": 48847024,
+          "sha256": "49f9c503549de4171cc077b596c645c8fb538bf150231bc168ee637f587332f1"
+        },
+        "areas": {
+          "name": "us-georgia.areas",
+          "size": 41291,
+          "sha256": "7d05dc616357532e2a81a3b29a25af5e886f8edb3583a65dbf4279f102fd61c6"
+        },
+        "search": {
+          "name": "us-georgia.search",
+          "size": 29794023,
+          "sha256": "9e591c7da6e0e1a59ff2a427fea926303764c382d57b3234ecb2b9aac4f3d8a1"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-21-r50871675782/us-georgia.manifest.json",
+      "bundle": {
+        "name": "us-georgia.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-21-r50871675782/us-georgia.tar.zst",
+        "size": 132573324,
+        "sha256": "a8a5b7c37e24e801553de4b6ac20c540fcef50b5039f9d84a9aa9c0830cd67bd",
+        "members": [
+          {
+            "name": "us-georgia.1m.hxb",
+            "size": 85865664,
+            "sha256": "4e5a3c79c248fcab25ec2bd2e80a3c4ee8445fc58f00c2339eb85114073169ea"
+          },
+          {
+            "name": "us-georgia.route",
+            "size": 48847024,
+            "sha256": "49f9c503549de4171cc077b596c645c8fb538bf150231bc168ee637f587332f1"
+          },
+          {
+            "name": "us-georgia.areas",
+            "size": 41291,
+            "sha256": "7d05dc616357532e2a81a3b29a25af5e886f8edb3583a65dbf4279f102fd61c6"
+          },
+          {
+            "name": "us-georgia.search",
+            "size": 29794023,
+            "sha256": "9e591c7da6e0e1a59ff2a427fea926303764c382d57b3234ecb2b9aac4f3d8a1"
+          },
+          {
+            "name": "us-georgia.coverage.geojson",
+            "size": 7289,
+            "sha256": "3127241049f9b289a1493ead0abdcd198813feb08a2ca022091467255737de7d"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-6a4d872",
+        "version": "0.1.0-6a4d872",
+        "commit": "6a4d872836eaae4a185f06da013a83caceedb65a"
+      },
+      "source": {
+        "name": "openstreetmap.fr-parent",
+        "url": "https://download.openstreetmap.fr/extracts/north-america-latest.osm.pbf",
+        "sha256": "f8c537125cea55d25510baef0af57137362a5e7593298a8aa68294401787d4a6",
+        "size": 408886077,
+        "timestamp": "2026-12-21T18:00:00Z"
+      },
+      "coverage": {
+        "name": "us-georgia.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-21-r50871675782/us-georgia.coverage.geojson",
+        "size": 7289,
+        "sha256": "3127241049f9b289a1493ead0abdcd198813feb08a2ca022091467255737de7d",
+        "bbox": [
+          -85.6068,
+          30.35365,
+          -80.74313,
+          35.00356
+        ],
+        "source": "openstreetmap.fr-parent"
+      },
+      "head": {
+        "build": "20261221T1800Z",
+        "release": "data-2026-12-21-r50871675782",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-21T18:00:00Z",
+        "sequenceNumber": 125123,
+        "built": "2026-12-21T18:45:32Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "ab3f3a240d55700e",
+        "epoch_started": "2026-12-21T18:45:32Z",
+        "files": {
+          "hxb": {
+            "name": "us-georgia.1m.hxb",
+            "size": 85865664,
+            "sha256": "4e5a3c79c248fcab25ec2bd2e80a3c4ee8445fc58f00c2339eb85114073169ea",
+            "logical_sha256": "3c2a392115e5fd73b7236a3720e7ea7b07d769f8c28373cdaa2f02419274e968",
+            "patches": []
+          },
+          "route": {
+            "name": "us-georgia.route",
+            "size": 48847024,
+            "sha256": "49f9c503549de4171cc077b596c645c8fb538bf150231bc168ee637f587332f1",
+            "patches": []
+          },
+          "areas": {
+            "name": "us-georgia.areas",
+            "size": 41291,
+            "sha256": "7d05dc616357532e2a81a3b29a25af5e886f8edb3583a65dbf4279f102fd61c6",
+            "patches": []
+          },
+          "search": {
+            "name": "us-georgia.search",
+            "size": 29794023,
+            "sha256": "9e591c7da6e0e1a59ff2a427fea926303764c382d57b3234ecb2b9aac4f3d8a1",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/us-georgia/ab3f3a240d55700e",
+          "days": [
+            "20261221"
+          ]
+        },
+        "bundle": {
+          "name": "us-georgia.tar.zst",
+          "size": 132573324,
+          "sha256": "a8a5b7c37e24e801553de4b6ac20c540fcef50b5039f9d84a9aa9c0830cd67bd",
+          "members": [
+            {
+              "name": "us-georgia.1m.hxb",
+              "size": 85865664,
+              "sha256": "4e5a3c79c248fcab25ec2bd2e80a3c4ee8445fc58f00c2339eb85114073169ea"
+            },
+            {
+              "name": "us-georgia.route",
+              "size": 48847024,
+              "sha256": "49f9c503549de4171cc077b596c645c8fb538bf150231bc168ee637f587332f1"
+            },
+            {
+              "name": "us-georgia.areas",
+              "size": 41291,
+              "sha256": "7d05dc616357532e2a81a3b29a25af5e886f8edb3583a65dbf4279f102fd61c6"
+            },
+            {
+              "name": "us-georgia.search",
+              "size": 29794023,
+              "sha256": "9e591c7da6e0e1a59ff2a427fea926303764c382d57b3234ecb2b9aac4f3d8a1"
+            },
+            {
+              "name": "us-georgia.coverage.geojson",
+              "size": 7289,
+              "sha256": "3127241049f9b289a1493ead0abdcd198813feb08a2ca022091467255737de7d"
+            }
+          ]
+        }
+      }
+    },
     "utah": {
       "release": "data-2026-12-18-r50353664430",
       "timestamp": "2026-12-18T17:00:00Z",
@@ -17853,5 +18030,5 @@
       }
     }
   },
-  "updated": "2026-12-21T15:48:16Z"
+  "updated": "2026-12-21T18:46:21Z"
 }
