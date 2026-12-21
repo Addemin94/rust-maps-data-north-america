@@ -4902,6 +4902,181 @@
         }
       }
     },
+    "greenland": {
+      "release": "data-2026-12-21-r50837738243",
+      "timestamp": "2026-12-21T15:00:00Z",
+      "sequenceNumber": 125120,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "eb37f4b903cb445341ed3b8549b564347bea6605",
+      "built": "2026-12-21T15:47:47Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "greenland.1m.hxb",
+          "size": 7760130,
+          "sha256": "77e872bf1075bbfe4d1a53cb4f2cef032a2abe83edb67d0dee4e984d0ec21e62",
+          "patches": []
+        },
+        "route": {
+          "name": "greenland.route",
+          "size": 208000,
+          "sha256": "2e38f2ccd85890063fb055fc2af46ac695557dd2132083b42d934979874d33ce"
+        },
+        "areas": {
+          "name": "greenland.areas",
+          "size": 582,
+          "sha256": "2478ee39e7f792e102890e274551bc353ae3c7f2722e021ff891618bcfb28cd1"
+        },
+        "search": {
+          "name": "greenland.search",
+          "size": 1321880,
+          "sha256": "ae003d13d783a6d25b78a02426d3618df2755e3a173fae764615ee0c804a449c"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-21-r50837738243/greenland.manifest.json",
+      "bundle": {
+        "name": "greenland.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-21-r50837738243/greenland.tar.zst",
+        "size": 8614081,
+        "sha256": "ce6a764c8019195d01d35698585e670c24cdf1437bf914b491cfb90d67043e63",
+        "members": [
+          {
+            "name": "greenland.1m.hxb",
+            "size": 7760130,
+            "sha256": "77e872bf1075bbfe4d1a53cb4f2cef032a2abe83edb67d0dee4e984d0ec21e62"
+          },
+          {
+            "name": "greenland.route",
+            "size": 208000,
+            "sha256": "2e38f2ccd85890063fb055fc2af46ac695557dd2132083b42d934979874d33ce"
+          },
+          {
+            "name": "greenland.areas",
+            "size": 582,
+            "sha256": "2478ee39e7f792e102890e274551bc353ae3c7f2722e021ff891618bcfb28cd1"
+          },
+          {
+            "name": "greenland.search",
+            "size": 1321880,
+            "sha256": "ae003d13d783a6d25b78a02426d3618df2755e3a173fae764615ee0c804a449c"
+          },
+          {
+            "name": "greenland.coverage.geojson",
+            "size": 48834,
+            "sha256": "c8ec50d148671721cff514559f6969e12f64406b0f7da8d3b6416b5385bb7678"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-eb37f4b",
+        "version": "0.1.0-eb37f4b",
+        "commit": "eb37f4b903cb445341ed3b8549b564347bea6605"
+      },
+      "source": {
+        "name": "openstreetmap.fr-parent",
+        "url": "https://download.openstreetmap.fr/extracts/north-america-latest.osm.pbf",
+        "sha256": "d573c1a0b44488aeeb2f05456f595baec99963a2d029a600698626ccf8dbf979",
+        "size": 29899976,
+        "timestamp": "2026-12-21T15:00:00Z"
+      },
+      "coverage": {
+        "name": "greenland.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-21-r50837738243/greenland.coverage.geojson",
+        "size": 48834,
+        "sha256": "c8ec50d148671721cff514559f6969e12f64406b0f7da8d3b6416b5385bb7678",
+        "bbox": [
+          -74.1250416,
+          59.515387,
+          -10.0288759,
+          83.875172
+        ],
+        "source": "openstreetmap.fr-parent"
+      },
+      "head": {
+        "build": "20261221T1500Z",
+        "release": "data-2026-12-21-r50837738243",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-21T15:00:00Z",
+        "sequenceNumber": 125120,
+        "built": "2026-12-21T15:47:47Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "298def99b93ca05d",
+        "epoch_started": "2026-12-21T15:47:47Z",
+        "files": {
+          "hxb": {
+            "name": "greenland.1m.hxb",
+            "size": 7760130,
+            "sha256": "77e872bf1075bbfe4d1a53cb4f2cef032a2abe83edb67d0dee4e984d0ec21e62",
+            "patches": []
+          },
+          "route": {
+            "name": "greenland.route",
+            "size": 208000,
+            "sha256": "2e38f2ccd85890063fb055fc2af46ac695557dd2132083b42d934979874d33ce",
+            "patches": []
+          },
+          "areas": {
+            "name": "greenland.areas",
+            "size": 582,
+            "sha256": "2478ee39e7f792e102890e274551bc353ae3c7f2722e021ff891618bcfb28cd1",
+            "patches": []
+          },
+          "search": {
+            "name": "greenland.search",
+            "size": 1321880,
+            "sha256": "ae003d13d783a6d25b78a02426d3618df2755e3a173fae764615ee0c804a449c",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/greenland/298def99b93ca05d",
+          "days": [
+            "20261221"
+          ]
+        },
+        "bundle": {
+          "name": "greenland.tar.zst",
+          "size": 8614081,
+          "sha256": "ce6a764c8019195d01d35698585e670c24cdf1437bf914b491cfb90d67043e63",
+          "members": [
+            {
+              "name": "greenland.1m.hxb",
+              "size": 7760130,
+              "sha256": "77e872bf1075bbfe4d1a53cb4f2cef032a2abe83edb67d0dee4e984d0ec21e62"
+            },
+            {
+              "name": "greenland.route",
+              "size": 208000,
+              "sha256": "2e38f2ccd85890063fb055fc2af46ac695557dd2132083b42d934979874d33ce"
+            },
+            {
+              "name": "greenland.areas",
+              "size": 582,
+              "sha256": "2478ee39e7f792e102890e274551bc353ae3c7f2722e021ff891618bcfb28cd1"
+            },
+            {
+              "name": "greenland.search",
+              "size": 1321880,
+              "sha256": "ae003d13d783a6d25b78a02426d3618df2755e3a173fae764615ee0c804a449c"
+            },
+            {
+              "name": "greenland.coverage.geojson",
+              "size": 48834,
+              "sha256": "c8ec50d148671721cff514559f6969e12f64406b0f7da8d3b6416b5385bb7678"
+            }
+          ]
+        }
+      }
+    },
     "grenada": {
       "release": "data-2026-12-18-r50353664430",
       "timestamp": "2026-12-18T17:00:00Z",
@@ -17678,5 +17853,5 @@
       }
     }
   },
-  "updated": "2026-12-18T18:16:52Z"
+  "updated": "2026-12-21T15:48:16Z"
 }
