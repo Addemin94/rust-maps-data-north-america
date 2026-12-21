@@ -336,17 +336,6 @@
       "size_mb": 683
     },
     {
-      "id": "georgia",
-      "osmfr_parent": "north-america",
-      "poly": "pipeline/polys/georgia.geojson",
-      "sources": [
-        "openstreetmap.fr-parent"
-      ],
-      "enabled": true,
-      "tolerance": 1,
-      "size_mb": 374
-    },
-    {
       "id": "greenland",
       "osmfr_parent": "north-america",
       "poly": "pipeline/polys/greenland.geojson",
@@ -1090,6 +1079,17 @@
       ],
       "enabled": true,
       "tolerance": 1
+    },
+    {
+      "id": "us-georgia",
+      "osmfr_parent": "north-america",
+      "poly": "pipeline/polys/us-georgia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1,
+      "size_mb": 374
     },
     {
       "id": "utah",
