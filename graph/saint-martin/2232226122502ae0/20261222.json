@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T07:56:55Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "saint-martin.1m.hxb",
+      "sha256": "498dd28e4e3b4834a8cd714971669ff2d34c347af9c24a265fcc88bc3b124e38",
+      "size": 522687
+     },
+     {
+      "name": "saint-martin.route",
+      "sha256": "d931178ef778bafafc8f8d14b2f515aec4ac1aa3d61960960cb7ede08c7fadbe",
+      "size": 71328
+     },
+     {
+      "name": "saint-martin.areas",
+      "sha256": "82aa01c4ed6cdfda26d26e29181347426b43b6a67e3b776a75e80003252225fa",
+      "size": 645
+     },
+     {
+      "name": "saint-martin.search",
+      "sha256": "a3f45f0ae9a3e625744f29140b062b6f02a2f6a96b522fc7747c95f4ef0b79b1",
+      "size": 168296
+     },
+     {
+      "name": "saint-martin.coverage.geojson",
+      "sha256": "4de032d9bbf8ca56d602938297461c1db62ad317bf2300eab580150fc05b9c0d",
+      "size": 1267
+     }
+    ],
+    "name": "saint-martin.tar.zst",
+    "sha256": "bb807568a4e87d6d78a12542de28a4bd945e586208777bfd4b38a0ff42daf085",
+    "size": 659242
+   },
+   "epoch": "2232226122502ae0",
+   "epoch_started": "2026-12-18T18:11:20Z",
+   "files": {
+    "areas": {
+     "name": "saint-martin.areas",
+     "sha256": "82aa01c4ed6cdfda26d26e29181347426b43b6a67e3b776a75e80003252225fa",
+     "size": 645
+    },
+    "hxb": {
+     "logical_sha256": "9c193d7d8bd5eb289a7f9aebb9b17c8116aed6d2bc5e88878901eb65ae7e3f5f",
+     "name": "saint-martin.1m.hxb",
+     "sha256": "498dd28e4e3b4834a8cd714971669ff2d34c347af9c24a265fcc88bc3b124e38",
+     "size": 522687
+    },
+    "route": {
+     "name": "saint-martin.route",
+     "sha256": "d931178ef778bafafc8f8d14b2f515aec4ac1aa3d61960960cb7ede08c7fadbe",
+     "size": 71328
+    },
+    "search": {
+     "name": "saint-martin.search",
+     "sha256": "a3f45f0ae9a3e625744f29140b062b6f02a2f6a96b522fc7747c95f4ef0b79b1",
+     "size": 168296
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "953f72055f9ee12cf3811011af81a88a9003739a914ab25c4093d1090a81655b",
+      "from": "20261218T1700Z",
+      "name": "saint-martin.areas.from-953f72055f9e.patch",
+      "sha256": "e1e1457ef078f2e5148e13b780a0060fb4d52f86b0bbc767c9e737740a8268e8",
+      "size": 120
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "4975ec7791421f5713cc02f93acc66f904fafc169032fc6911af1261e5532ae9",
+      "from": "20261218T1700Z",
+      "name": "saint-martin.1m.from-4975ec779142.patch",
+      "sha256": "853b39cb5e84184d734c354e4cf5d49814535d08bbced9e2da2504393ad0816b",
+      "size": 4593
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "be9adb98ed29ab31bba6ce774039948cd442c00ba9da4e70129522f8de10d7de",
+      "from": "20261218T1700Z",
+      "name": "saint-martin.route.from-be9adb98ed29.patch",
+      "sha256": "5a578083897e5262510ed626fc1634b7f38537e86814a6b7af64ca924c20c739",
+      "size": 1461
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "3852fa26b810dca447104270bf8b362c4719ac012de6feb9a261331f6fe0db7d",
+      "from": "20261218T1700Z",
+      "name": "saint-martin.search.from-3852fa26b810.patch",
+      "sha256": "22d8a0a62c3abf01fafa3ddf88b7e1f53d64dcfb6d50980dc129eddcb34c7944",
+      "size": 597
+     }
+    ]
+   },
+   "region": "saint-martin",
+   "release": "data-2026-12-22-r50996402892",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "2232226122502ae0",
+ "region": "saint-martin",
+ "schema": 1
+}
