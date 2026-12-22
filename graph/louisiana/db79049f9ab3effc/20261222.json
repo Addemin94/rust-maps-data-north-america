@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T07:35:25Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "louisiana.1m.hxb",
+      "sha256": "fd0fd91b31af316aa907e85406ade14188423bd2792dbcf9b8fb13bec8ad8181",
+      "size": 33237415
+     },
+     {
+      "name": "louisiana.route",
+      "sha256": "0129923e422a1c7a14f75884dfd9b424f5a33511fc4163debb3c6c1e7cf7e73e",
+      "size": 16588552
+     },
+     {
+      "name": "louisiana.areas",
+      "sha256": "9d4fb7854564a5fa3f4e9505bb2d3b1378ce859023c9ec5e9c899567c7bce604",
+      "size": 19975
+     },
+     {
+      "name": "louisiana.search",
+      "sha256": "7d206f422e289b660a37129707046e2aee590fa409fe9fe546bdcbf356949391",
+      "size": 14456036
+     },
+     {
+      "name": "louisiana.coverage.geojson",
+      "sha256": "e3c9ac53abfbcbd23dabfee99de45890b764e0ae1efeb74ada3175d9fc5b4b7e",
+      "size": 49762
+     }
+    ],
+    "name": "louisiana.tar.zst",
+    "sha256": "99abdf28ddb7836b0ed08f2588f9a3c8e7af64d73fcccec8ba0a16a0503284b7",
+    "size": 52215050
+   },
+   "epoch": "db79049f9ab3effc",
+   "epoch_started": "2026-12-18T18:06:23Z",
+   "files": {
+    "areas": {
+     "name": "louisiana.areas",
+     "sha256": "9d4fb7854564a5fa3f4e9505bb2d3b1378ce859023c9ec5e9c899567c7bce604",
+     "size": 19975
+    },
+    "hxb": {
+     "logical_sha256": "eaaf647fe8b9dfddb9320d402856cb354affdc4b2d4a111c719eb0c54e552691",
+     "name": "louisiana.1m.hxb",
+     "sha256": "fd0fd91b31af316aa907e85406ade14188423bd2792dbcf9b8fb13bec8ad8181",
+     "size": 33237415
+    },
+    "route": {
+     "name": "louisiana.route",
+     "sha256": "0129923e422a1c7a14f75884dfd9b424f5a33511fc4163debb3c6c1e7cf7e73e",
+     "size": 16588552
+    },
+    "search": {
+     "name": "louisiana.search",
+     "sha256": "7d206f422e289b660a37129707046e2aee590fa409fe9fe546bdcbf356949391",
+     "size": 14456036
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f0ec5abcd1805c1c6eccf9951a05d5fe0d2419beda87035a059b00ebab9aca60",
+      "from": "20261218T1700Z",
+      "name": "louisiana.areas.from-f0ec5abcd180.patch",
+      "sha256": "63456420e22701f8bb1da50c8961be747cfb105f56c77acc18e80cd61877e7c7",
+      "size": 222
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f16410de45d24d3e1fb17270eb84749bf22a59d1977ac35ae9977302c4e4ae1c",
+      "from": "20261218T1700Z",
+      "name": "louisiana.1m.from-f16410de45d2.patch",
+      "sha256": "8a7f7731db6a19783e97ce86835d53133ccf326aa1de25cda53a2a734f9e4e48",
+      "size": 3544144
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "bb5e8f79fdafa3871c204fc317ca78405e3f5315be024f7cd05bd92b5fa8de92",
+      "from": "20261218T1700Z",
+      "name": "louisiana.route.from-bb5e8f79fdaf.patch",
+      "sha256": "9a640752e7dd39328713faac69ea315462445c695d0b56b82b7a29a8409c4f8c",
+      "size": 223952
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "01a347422a1a0832431dfab00a08c3ce0439c991e0b2103281f97b546a781ab6",
+      "from": "20261218T1700Z",
+      "name": "louisiana.search.from-01a347422a1a.patch",
+      "sha256": "fb0bbe2fde1a3e51c1d6e3fbbc95d741fc7ee7c57a0c798d5ac7ff7df11570e1",
+      "size": 7477
+     }
+    ]
+   },
+   "region": "louisiana",
+   "release": "data-2026-12-22-r50996402892",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "db79049f9ab3effc",
+ "region": "louisiana",
+ "schema": 1
+}
