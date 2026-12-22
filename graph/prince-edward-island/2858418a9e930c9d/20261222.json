@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T07:52:25Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "prince-edward-island.1m.hxb",
+      "sha256": "212550499621a1117fe6d86719715759a93e0c3bda2442820478d15c4fa5b79e",
+      "size": 4261719
+     },
+     {
+      "name": "prince-edward-island.route",
+      "sha256": "28143229075007d0b88a7e5bd85457b21a8c9f321390e472a70d6d63985824d6",
+      "size": 963432
+     },
+     {
+      "name": "prince-edward-island.areas",
+      "sha256": "40be8b3dcd6f9dd999d5bdb605e521347b94276ae03ff17576d3cb2da567cee6",
+      "size": 30504
+     },
+     {
+      "name": "prince-edward-island.search",
+      "sha256": "0cdbca389a5d8058038576a994b85ee6bf18ebecddc44b0add14356c6fb9cc50",
+      "size": 1613711
+     },
+     {
+      "name": "prince-edward-island.coverage.geojson",
+      "sha256": "c71281ad1fc599b7791370cd41aa8200a2b7f7bd9001629124e0027ca143c86e",
+      "size": 885
+     }
+    ],
+    "name": "prince-edward-island.tar.zst",
+    "sha256": "793259ee9bf5ba1390e0c63406af16f616478247bbdd59a8d20353fbda99f25b",
+    "size": 5932027
+   },
+   "epoch": "2858418a9e930c9d",
+   "epoch_started": "2026-12-18T18:10:40Z",
+   "files": {
+    "areas": {
+     "name": "prince-edward-island.areas",
+     "sha256": "40be8b3dcd6f9dd999d5bdb605e521347b94276ae03ff17576d3cb2da567cee6",
+     "size": 30504
+    },
+    "hxb": {
+     "logical_sha256": "d5c56ac5108217e4c39bee38582fe7a2a058b601326630cc79b31976d0b377c1",
+     "name": "prince-edward-island.1m.hxb",
+     "sha256": "212550499621a1117fe6d86719715759a93e0c3bda2442820478d15c4fa5b79e",
+     "size": 4261719
+    },
+    "route": {
+     "name": "prince-edward-island.route",
+     "sha256": "28143229075007d0b88a7e5bd85457b21a8c9f321390e472a70d6d63985824d6",
+     "size": 963432
+    },
+    "search": {
+     "name": "prince-edward-island.search",
+     "sha256": "0cdbca389a5d8058038576a994b85ee6bf18ebecddc44b0add14356c6fb9cc50",
+     "size": 1613711
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "81e18351db7623b2734aef020eebeff7376c21000fa97df203275dd4d97d8aef",
+      "from": "20261218T1700Z",
+      "name": "prince-edward-island.areas.from-81e18351db76.patch",
+      "sha256": "9eafdef419c092949ceb9fde8e5b7d3b53d40e2052544ba9c799c6ad2d88e96e",
+      "size": 122
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "2fd343c47f5af53a491c41b9d4fdcdcd78fa7aa4e480340dcc68db6e0efe0efd",
+      "from": "20261218T1700Z",
+      "name": "prince-edward-island.1m.from-2fd343c47f5a.patch",
+      "sha256": "f6a367673a84d8ef281c2e78a2064b77d37cdaa2dde40e6d24df47ae3b23a07b",
+      "size": 153507
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "793d9d3bed4e3aa3b4173b389dcce2e89d4497a4e395604d1fd1e4f7097dc01e",
+      "from": "20261218T1700Z",
+      "name": "prince-edward-island.route.from-793d9d3bed4e.patch",
+      "sha256": "643318055d38387d1989a5a37c77a2d733a3060d75da66c1a6aaefaaf822cfa0",
+      "size": 1726
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "89d79bd66a424d00bcc9a990e8d1866eb99f8f7b5b655624e3d027a4d2989b3a",
+      "from": "20261218T1700Z",
+      "name": "prince-edward-island.search.from-89d79bd66a42.patch",
+      "sha256": "47c1f41a99a3734bb7e46c991d0eff25e59593a00cb1e5e1e2dedbf8edb44279",
+      "size": 1134
+     }
+    ]
+   },
+   "region": "prince-edward-island",
+   "release": "data-2026-12-22-r50996402892",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "2858418a9e930c9d",
+ "region": "prince-edward-island",
+ "schema": 1
+}
