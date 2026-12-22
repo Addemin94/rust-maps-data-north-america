@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T1000Z",
+   "built": "2026-12-22T10:39:11Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "indiana.1m.hxb",
+      "sha256": "c23b60fa530cc08a615c675eb1e988ac20d31fb84f0ce577050224c652c2d076",
+      "size": 53908368
+     },
+     {
+      "name": "indiana.route",
+      "sha256": "d2aed0cc5d482182590d300b6a762f41f62dc56bc193ea4175e8209f11f2c317",
+      "size": 47723072
+     },
+     {
+      "name": "indiana.areas",
+      "sha256": "e736382df4b984bde225f0bf09fa91d8762c12e260186c96d14293333da82c18",
+      "size": 42920
+     },
+     {
+      "name": "indiana.search",
+      "sha256": "461294a9bd37f7bca8cbaed2c817878a5f28f2e8c72a268a385939b8108676b1",
+      "size": 22061908
+     },
+     {
+      "name": "indiana.coverage.geojson",
+      "sha256": "107f57b776603734ba6a90c0523d1c47c4ac843e38297cb6ac478049f348b71c",
+      "size": 48721
+     }
+    ],
+    "name": "indiana.tar.zst",
+    "sha256": "87b5d551dfc48d80ab852c6a6bb4e7deb2c8baaeada87fc2a70cc7ba3b2eedb1",
+    "size": 98070148
+   },
+   "epoch": "1f8b57b6674062a9",
+   "epoch_started": "2026-12-18T18:04:57Z",
+   "files": {
+    "areas": {
+     "name": "indiana.areas",
+     "sha256": "e736382df4b984bde225f0bf09fa91d8762c12e260186c96d14293333da82c18",
+     "size": 42920
+    },
+    "hxb": {
+     "logical_sha256": "92abc982dd5209991796ec3df2bfe783092f7642eac64655469643b674f871b6",
+     "name": "indiana.1m.hxb",
+     "sha256": "c23b60fa530cc08a615c675eb1e988ac20d31fb84f0ce577050224c652c2d076",
+     "size": 53908368
+    },
+    "route": {
+     "name": "indiana.route",
+     "sha256": "d2aed0cc5d482182590d300b6a762f41f62dc56bc193ea4175e8209f11f2c317",
+     "size": 47723072
+    },
+    "search": {
+     "name": "indiana.search",
+     "sha256": "461294a9bd37f7bca8cbaed2c817878a5f28f2e8c72a268a385939b8108676b1",
+     "size": 22061908
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "ed0b259f396014e76c735e0d80d2dc935b8fa571d6b0559d7d1b4c27ff1f4456",
+      "from": "20261218T1700Z",
+      "name": "indiana.areas.from-ed0b259f3960.patch",
+      "sha256": "e5844141f94905aa6c914e0a7d2af652de403c99cc36e05dd22eaab7e66206d7",
+      "size": 1561
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "3abec315070796e77f5cf83ff68371c3ae3799d417537a88d745432d946bf0fd",
+      "from": "20261218T1700Z",
+      "name": "indiana.1m.from-3abec3150707.patch",
+      "sha256": "63da33f1c004e3f443f173a6c994fc4a7a1f0ca6b891296b96605c351e112b3a",
+      "size": 4373907
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "f2551fa1949a7f7bab4fe5b6dda685694af8404e85a09199424a4bcd38d56cfa",
+      "from": "20261218T1700Z",
+      "name": "indiana.route.from-f2551fa1949a.patch",
+      "sha256": "8d0162f87b0e4a5013ec3b0211d39dd174c9d05c296e6967a5d41755201af71c",
+      "size": 757025
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "657829b05fd913b2b71dfef8f6934d604b37e643332be89c030a347c4cae1650",
+      "from": "20261218T1700Z",
+      "name": "indiana.search.from-657829b05fd9.patch",
+      "sha256": "7cd71bdd5eecc83474270e3879b96265a86932830a7562edd54d6db50345c73e",
+      "size": 21301
+     }
+    ]
+   },
+   "region": "indiana",
+   "release": "data-2026-12-22-r51035378773",
+   "sequenceNumber": 125139,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T10:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "1f8b57b6674062a9",
+ "region": "indiana",
+ "schema": 1
+}
