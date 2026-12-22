@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T07:10:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "british-columbia.1m.hxb",
+      "sha256": "33265ebd3ee289dc157251db7049deb292057c587f9ba7aabc19996a6b33bec8",
+      "size": 191492887
+     },
+     {
+      "name": "british-columbia.route",
+      "sha256": "d6f6bec4de951d02cbf1dd4cccfaf0f17285c36300f667c56107de1084365065",
+      "size": 29034864
+     },
+     {
+      "name": "british-columbia.areas",
+      "sha256": "eec68f2293cd43c7c170b95e93e5ca7d226dcf246d1f4fa76f49f4a75bd8e4d7",
+      "size": 60537
+     },
+     {
+      "name": "british-columbia.search",
+      "sha256": "27f505d7eace9889d765b27005f9f8b061303213ff2c2c1ffc5806a0a094a8d2",
+      "size": 25919258
+     },
+     {
+      "name": "british-columbia.coverage.geojson",
+      "sha256": "0dd1864b3d02e64b2ae647642a822231a518636fa652f5365a947a44b13003dc",
+      "size": 5386
+     }
+    ],
+    "name": "british-columbia.tar.zst",
+    "sha256": "6c0e5e83fab0c03ea75c0b7272bf92df945e3d697a40b4b1642609a8fab23638",
+    "size": 224895374
+   },
+   "epoch": "4fda81e3ac916288",
+   "epoch_started": "2026-12-18T17:54:38Z",
+   "files": {
+    "areas": {
+     "name": "british-columbia.areas",
+     "sha256": "eec68f2293cd43c7c170b95e93e5ca7d226dcf246d1f4fa76f49f4a75bd8e4d7",
+     "size": 60537
+    },
+    "hxb": {
+     "logical_sha256": "41f382b29aa70885a158d44720511c8d88c3a59a15a9f80814a534b7c70eca64",
+     "name": "british-columbia.1m.hxb",
+     "sha256": "33265ebd3ee289dc157251db7049deb292057c587f9ba7aabc19996a6b33bec8",
+     "size": 191492887
+    },
+    "route": {
+     "name": "british-columbia.route",
+     "sha256": "d6f6bec4de951d02cbf1dd4cccfaf0f17285c36300f667c56107de1084365065",
+     "size": 29034864
+    },
+    "search": {
+     "name": "british-columbia.search",
+     "sha256": "27f505d7eace9889d765b27005f9f8b061303213ff2c2c1ffc5806a0a094a8d2",
+     "size": 25919258
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "b0a7ec9adb442a63a903bccd10ba3b24a77eebd1cad2b73d993d8d16ae3ebf09",
+      "from": "20261218T1700Z",
+      "name": "british-columbia.areas.from-b0a7ec9adb44.patch",
+      "sha256": "9c85132eb18dfe7e864a7a5ea2c76aef99bf51c3a69a886bbe72121f562bd884",
+      "size": 351
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "9749ddd886081da3ddc8554e75aa222d3b039fea9c283390ab99d3cebedc6dd3",
+      "from": "20261218T1700Z",
+      "name": "british-columbia.1m.from-9749ddd88608.patch",
+      "sha256": "180a4217009672213506a61b5e00bcc6dd1dc3b4ec739dfe08659343f43ec4bf",
+      "size": 7243517
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "f8305de5a9d595966bce8932744b5cee4914fad7a99645e8ee6220f92d9da80f",
+      "from": "20261218T1700Z",
+      "name": "british-columbia.route.from-f8305de5a9d5.patch",
+      "sha256": "417e90aa648a0f5dd542bb64c101a48d2e29c0890902d607c70ebd605ce3437b",
+      "size": 911336
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "87ad739fff97080c1cb6ece6518dad3c2de37c8184d7dc1edc4981d3c40fed30",
+      "from": "20261218T1700Z",
+      "name": "british-columbia.search.from-87ad739fff97.patch",
+      "sha256": "b6049b1a7f430592f8310ebe2b272e5d9b78be4ea469325021fc47c0a71cc527",
+      "size": 10929
+     }
+    ]
+   },
+   "region": "british-columbia",
+   "release": "data-2026-12-22-r50996402892",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "4fda81e3ac916288",
+ "region": "british-columbia",
+ "schema": 1
+}
