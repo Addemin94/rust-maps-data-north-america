@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T07:59:16Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "saint-pierre-and-miquelon.1m.hxb",
+      "sha256": "ceaf28305d1563970d1c574388ea9cba0e39c6fd7dd692c4a07624e2bb684fb6",
+      "size": 506040
+     },
+     {
+      "name": "saint-pierre-and-miquelon.route",
+      "sha256": "814bec72a837e054f1835f363e93e1a50366e4abaf0e07d99fb22524272155bb",
+      "size": 42760
+     },
+     {
+      "name": "saint-pierre-and-miquelon.areas",
+      "sha256": "6ccd880f7cafd21117bdd4616779ff71ba45e665336f2450e070249e87732f75",
+      "size": 576
+     },
+     {
+      "name": "saint-pierre-and-miquelon.search",
+      "sha256": "fcf8b866f50c5b5e5244cd52a91ca8d8a73b9176aa4508ebbbcfe9ddd45368bb",
+      "size": 100288
+     },
+     {
+      "name": "saint-pierre-and-miquelon.coverage.geojson",
+      "sha256": "152ee28f867acac5dc24e7cb564a340687b5d999025acd2568ab642af7bf6a1f",
+      "size": 1427
+     }
+    ],
+    "name": "saint-pierre-and-miquelon.tar.zst",
+    "sha256": "de4838c4e59528fef2a6bf7ea76b5ae435e95616ecbd006cb7abbe841e066040",
+    "size": 582776
+   },
+   "epoch": "85dd589c57906304",
+   "epoch_started": "2026-12-18T18:11:40Z",
+   "files": {
+    "areas": {
+     "name": "saint-pierre-and-miquelon.areas",
+     "sha256": "6ccd880f7cafd21117bdd4616779ff71ba45e665336f2450e070249e87732f75",
+     "size": 576
+    },
+    "hxb": {
+     "logical_sha256": "b74b91306fa6b9db934ee122447a4931b43128d7cc7076ab74611b7e1a989a01",
+     "name": "saint-pierre-and-miquelon.1m.hxb",
+     "sha256": "ceaf28305d1563970d1c574388ea9cba0e39c6fd7dd692c4a07624e2bb684fb6",
+     "size": 506040
+    },
+    "route": {
+     "name": "saint-pierre-and-miquelon.route",
+     "sha256": "814bec72a837e054f1835f363e93e1a50366e4abaf0e07d99fb22524272155bb",
+     "size": 42760
+    },
+    "search": {
+     "name": "saint-pierre-and-miquelon.search",
+     "sha256": "fcf8b866f50c5b5e5244cd52a91ca8d8a73b9176aa4508ebbbcfe9ddd45368bb",
+     "size": 100288
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "740d35f6db87532d513c45df48f272bb4fd0f079c5706f73aaa96a2930dd4fb9",
+      "from": "20261218T1700Z",
+      "name": "saint-pierre-and-miquelon.areas.from-740d35f6db87.patch",
+      "sha256": "be3e85701445bf596496acc55fd68f5ca76635d2c66990cdb91b3157375502b4",
+      "size": 120
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "090370f463d01d032b2bfaf7b4448a1c7e019f1a75f92214fccbb194bfa34c8e",
+      "from": "20261218T1700Z",
+      "name": "saint-pierre-and-miquelon.1m.from-090370f463d0.patch",
+      "sha256": "0f25f8d427c6266c749cfd1edc23b4db1a953982b038b93d966f924f6b3cc85c",
+      "size": 55845
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "0f09f77aaebf8b2b58cd5b7f67e986711315b30af257f131719e8803c2cc42d0",
+      "from": "20261218T1700Z",
+      "name": "saint-pierre-and-miquelon.route.from-0f09f77aaebf.patch",
+      "sha256": "bebfd0a86900da5a13ae5e594d3ca0ea24468e8b17ca2924b9604a71af0d6eca",
+      "size": 1469
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "c6eb9c49d13bcf76eb68cb0d474b2bb276d57fb3ee7d8d3becb5443d294c7d33",
+      "from": "20261218T1700Z",
+      "name": "saint-pierre-and-miquelon.search.from-c6eb9c49d13b.patch",
+      "sha256": "ba7d5db541842839e17d70ef499bbbd5c610210fbeb8c019c0145d585bc14f4a",
+      "size": 589
+     }
+    ]
+   },
+   "region": "saint-pierre-and-miquelon",
+   "release": "data-2026-12-22-r50996402892",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "85dd589c57906304",
+ "region": "saint-pierre-and-miquelon",
+ "schema": 1
+}
