@@ -8715,13 +8715,13 @@
       }
     },
     "indiana": {
-      "release": "data-2026-12-18-r50353664430",
-      "timestamp": "2026-12-18T17:00:00Z",
-      "sequenceNumber": 125050,
+      "release": "data-2026-12-22-r51035378773",
+      "timestamp": "2026-12-22T10:00:00Z",
+      "sequenceNumber": 125139,
       "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
       "tolerance_m": 1,
-      "code_sha": "17a0288333ed856ec05ea424edbec05cb44f7428",
-      "built": "2026-12-18T18:04:57Z",
+      "code_sha": "ddfb7b01e52114318f791e9dd8aa7e5d23986c67",
+      "built": "2026-12-22T10:39:11Z",
       "formats": {
         "hxb": 5,
         "route": 8,
@@ -8733,52 +8733,89 @@
       "files": {
         "hxb": {
           "name": "indiana.1m.hxb",
-          "size": 53817187,
-          "sha256": "3abec315070796e77f5cf83ff68371c3ae3799d417537a88d745432d946bf0fd",
-          "patches": []
+          "size": 53908368,
+          "sha256": "c23b60fa530cc08a615c675eb1e988ac20d31fb84f0ce577050224c652c2d076",
+          "logical_sha256": "92abc982dd5209991796ec3df2bfe783092f7642eac64655469643b674f871b6",
+          "patches": [
+            {
+              "name": "indiana.1m.from-3abec3150707.patch",
+              "url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-22-r51035378773/indiana.1m.from-3abec3150707.patch",
+              "size": 4373907,
+              "sha256": "63da33f1c004e3f443f173a6c994fc4a7a1f0ca6b891296b96605c351e112b3a",
+              "base_sha256": "3abec315070796e77f5cf83ff68371c3ae3799d417537a88d745432d946bf0fd",
+              "epoch": "1f8b57b6674062a9"
+            }
+          ]
         },
         "route": {
           "name": "indiana.route",
-          "size": 47470960,
-          "sha256": "f2551fa1949a7f7bab4fe5b6dda685694af8404e85a09199424a4bcd38d56cfa"
+          "size": 47723072,
+          "sha256": "d2aed0cc5d482182590d300b6a762f41f62dc56bc193ea4175e8209f11f2c317",
+          "patches": [
+            {
+              "name": "indiana.route.from-f2551fa1949a.patch",
+              "url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-22-r51035378773/indiana.route.from-f2551fa1949a.patch",
+              "size": 757025,
+              "sha256": "8d0162f87b0e4a5013ec3b0211d39dd174c9d05c296e6967a5d41755201af71c",
+              "base_sha256": "f2551fa1949a7f7bab4fe5b6dda685694af8404e85a09199424a4bcd38d56cfa"
+            }
+          ]
         },
         "areas": {
           "name": "indiana.areas",
-          "size": 42657,
-          "sha256": "ed0b259f396014e76c735e0d80d2dc935b8fa571d6b0559d7d1b4c27ff1f4456"
+          "size": 42920,
+          "sha256": "e736382df4b984bde225f0bf09fa91d8762c12e260186c96d14293333da82c18",
+          "patches": [
+            {
+              "name": "indiana.areas.from-ed0b259f3960.patch",
+              "url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-22-r51035378773/indiana.areas.from-ed0b259f3960.patch",
+              "size": 1561,
+              "sha256": "e5844141f94905aa6c914e0a7d2af652de403c99cc36e05dd22eaab7e66206d7",
+              "base_sha256": "ed0b259f396014e76c735e0d80d2dc935b8fa571d6b0559d7d1b4c27ff1f4456"
+            }
+          ]
         },
         "search": {
           "name": "indiana.search",
-          "size": 22041854,
-          "sha256": "657829b05fd913b2b71dfef8f6934d604b37e643332be89c030a347c4cae1650"
+          "size": 22061908,
+          "sha256": "461294a9bd37f7bca8cbaed2c817878a5f28f2e8c72a268a385939b8108676b1",
+          "patches": [
+            {
+              "name": "indiana.search.from-657829b05fd9.patch",
+              "url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-22-r51035378773/indiana.search.from-657829b05fd9.patch",
+              "size": 21301,
+              "sha256": "7cd71bdd5eecc83474270e3879b96265a86932830a7562edd54d6db50345c73e",
+              "base_sha256": "657829b05fd913b2b71dfef8f6934d604b37e643332be89c030a347c4cae1650"
+            }
+          ]
         }
       },
-      "manifest_url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-18-r50353664430/indiana.manifest.json",
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-22-r51035378773/indiana.manifest.json",
       "bundle": {
         "name": "indiana.tar.zst",
-        "url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-18-r50353664430/indiana.tar.zst",
-        "size": 97798874,
-        "sha256": "d3694284b62685bfc98f412d491da5a0ebf9dd156e8509957e9656244ebdba9f",
+        "url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-22-r51035378773/indiana.tar.zst",
+        "size": 98070148,
+        "sha256": "87b5d551dfc48d80ab852c6a6bb4e7deb2c8baaeada87fc2a70cc7ba3b2eedb1",
         "members": [
           {
             "name": "indiana.1m.hxb",
-            "size": 53817187,
-            "sha256": "3abec315070796e77f5cf83ff68371c3ae3799d417537a88d745432d946bf0fd"
+            "size": 53908368,
+            "sha256": "c23b60fa530cc08a615c675eb1e988ac20d31fb84f0ce577050224c652c2d076"
           },
           {
             "name": "indiana.route",
-            "size": 47470960,
-            "sha256": "f2551fa1949a7f7bab4fe5b6dda685694af8404e85a09199424a4bcd38d56cfa"
+            "size": 47723072,
+            "sha256": "d2aed0cc5d482182590d300b6a762f41f62dc56bc193ea4175e8209f11f2c317"
           },
           {
             "name": "indiana.areas",
-            "size": 42657,
-            "sha256": "ed0b259f396014e76c735e0d80d2dc935b8fa571d6b0559d7d1b4c27ff1f4456"
+            "size": 42920,
+            "sha256": "e736382df4b984bde225f0bf09fa91d8762c12e260186c96d14293333da82c18"
           },
           {
             "name": "indiana.search",
-            "size": 22041854,
-            "sha256": "657829b05fd913b2b71dfef8f6934d604b37e643332be89c030a347c4cae1650"
+            "size": 22061908,
+            "sha256": "461294a9bd37f7bca8cbaed2c817878a5f28f2e8c72a268a385939b8108676b1"
           },
           {
             "name": "indiana.coverage.geojson",
@@ -8788,20 +8825,20 @@
         ]
       },
       "binaries": {
-        "tag": "bin-0.1.0-17a0288",
-        "version": "0.1.0-17a0288",
-        "commit": "17a0288333ed856ec05ea424edbec05cb44f7428"
+        "tag": "bin-0.1.0-ddfb7b0",
+        "version": "0.1.0-ddfb7b0",
+        "commit": "ddfb7b01e52114318f791e9dd8aa7e5d23986c67"
       },
       "source": {
         "name": "openstreetmap.fr-parent",
         "url": "https://download.openstreetmap.fr/extracts/north-america-latest.osm.pbf",
-        "sha256": "4ac51ff5a68f66e01e212d029c5f5d39fb490ba8006b9cc0de7b6e57c5f168b9",
-        "size": 241284161,
-        "timestamp": "2026-12-18T17:00:00Z"
+        "sha256": "9220cc1c800f221542059c40e41afb250ea6932e2aaf289339dc02275f19978f",
+        "size": 241283316,
+        "timestamp": "2026-12-22T10:00:00Z"
       },
       "coverage": {
         "name": "indiana.coverage.geojson",
-        "url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-18-r50353664430/indiana.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-north-america/releases/download/data-2026-12-22-r51035378773/indiana.coverage.geojson",
         "size": 48721,
         "sha256": "107f57b776603734ba6a90c0523d1c47c4ac843e38297cb6ac478049f348b71c",
         "bbox": [
@@ -8813,72 +8850,102 @@
         "source": "openstreetmap.fr-parent"
       },
       "head": {
-        "build": "20261218T1700Z",
-        "release": "data-2026-12-18-r50353664430",
+        "build": "20261222T1000Z",
+        "release": "data-2026-12-22-r51035378773",
         "full": true,
         "level": 1,
-        "timestamp": "2026-12-18T17:00:00Z",
-        "sequenceNumber": 125050,
-        "built": "2026-12-18T18:04:57Z",
+        "timestamp": "2026-12-22T10:00:00Z",
+        "sequenceNumber": 125139,
+        "built": "2026-12-22T10:39:11Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "1f8b57b6674062a9",
         "epoch_started": "2026-12-18T18:04:57Z",
         "files": {
           "hxb": {
             "name": "indiana.1m.hxb",
-            "size": 53817187,
-            "sha256": "3abec315070796e77f5cf83ff68371c3ae3799d417537a88d745432d946bf0fd",
-            "patches": []
+            "size": 53908368,
+            "sha256": "c23b60fa530cc08a615c675eb1e988ac20d31fb84f0ce577050224c652c2d076",
+            "logical_sha256": "92abc982dd5209991796ec3df2bfe783092f7642eac64655469643b674f871b6",
+            "patches": [
+              {
+                "name": "indiana.1m.from-3abec3150707.patch",
+                "size": 4373907,
+                "sha256": "63da33f1c004e3f443f173a6c994fc4a7a1f0ca6b891296b96605c351e112b3a",
+                "base_sha256": "3abec315070796e77f5cf83ff68371c3ae3799d417537a88d745432d946bf0fd"
+              }
+            ]
           },
           "route": {
             "name": "indiana.route",
-            "size": 47470960,
-            "sha256": "f2551fa1949a7f7bab4fe5b6dda685694af8404e85a09199424a4bcd38d56cfa",
-            "patches": []
+            "size": 47723072,
+            "sha256": "d2aed0cc5d482182590d300b6a762f41f62dc56bc193ea4175e8209f11f2c317",
+            "patches": [
+              {
+                "name": "indiana.route.from-f2551fa1949a.patch",
+                "size": 757025,
+                "sha256": "8d0162f87b0e4a5013ec3b0211d39dd174c9d05c296e6967a5d41755201af71c",
+                "base_sha256": "f2551fa1949a7f7bab4fe5b6dda685694af8404e85a09199424a4bcd38d56cfa"
+              }
+            ]
           },
           "areas": {
             "name": "indiana.areas",
-            "size": 42657,
-            "sha256": "ed0b259f396014e76c735e0d80d2dc935b8fa571d6b0559d7d1b4c27ff1f4456",
-            "patches": []
+            "size": 42920,
+            "sha256": "e736382df4b984bde225f0bf09fa91d8762c12e260186c96d14293333da82c18",
+            "patches": [
+              {
+                "name": "indiana.areas.from-ed0b259f3960.patch",
+                "size": 1561,
+                "sha256": "e5844141f94905aa6c914e0a7d2af652de403c99cc36e05dd22eaab7e66206d7",
+                "base_sha256": "ed0b259f396014e76c735e0d80d2dc935b8fa571d6b0559d7d1b4c27ff1f4456"
+              }
+            ]
           },
           "search": {
             "name": "indiana.search",
-            "size": 22041854,
-            "sha256": "657829b05fd913b2b71dfef8f6934d604b37e643332be89c030a347c4cae1650",
-            "patches": []
+            "size": 22061908,
+            "sha256": "461294a9bd37f7bca8cbaed2c817878a5f28f2e8c72a268a385939b8108676b1",
+            "patches": [
+              {
+                "name": "indiana.search.from-657829b05fd9.patch",
+                "size": 21301,
+                "sha256": "7cd71bdd5eecc83474270e3879b96265a86932830a7562edd54d6db50345c73e",
+                "base_sha256": "657829b05fd913b2b71dfef8f6934d604b37e643332be89c030a347c4cae1650"
+              }
+            ]
           }
         },
         "graph": {
           "path": "graph/indiana/1f8b57b6674062a9",
           "days": [
-            "20261218"
+            "20261218",
+            "20261222"
           ]
         },
         "bundle": {
           "name": "indiana.tar.zst",
-          "size": 97798874,
-          "sha256": "d3694284b62685bfc98f412d491da5a0ebf9dd156e8509957e9656244ebdba9f",
+          "size": 98070148,
+          "sha256": "87b5d551dfc48d80ab852c6a6bb4e7deb2c8baaeada87fc2a70cc7ba3b2eedb1",
           "members": [
             {
               "name": "indiana.1m.hxb",
-              "size": 53817187,
-              "sha256": "3abec315070796e77f5cf83ff68371c3ae3799d417537a88d745432d946bf0fd"
+              "size": 53908368,
+              "sha256": "c23b60fa530cc08a615c675eb1e988ac20d31fb84f0ce577050224c652c2d076"
             },
             {
               "name": "indiana.route",
-              "size": 47470960,
-              "sha256": "f2551fa1949a7f7bab4fe5b6dda685694af8404e85a09199424a4bcd38d56cfa"
+              "size": 47723072,
+              "sha256": "d2aed0cc5d482182590d300b6a762f41f62dc56bc193ea4175e8209f11f2c317"
             },
             {
               "name": "indiana.areas",
-              "size": 42657,
-              "sha256": "ed0b259f396014e76c735e0d80d2dc935b8fa571d6b0559d7d1b4c27ff1f4456"
+              "size": 42920,
+              "sha256": "e736382df4b984bde225f0bf09fa91d8762c12e260186c96d14293333da82c18"
             },
             {
               "name": "indiana.search",
-              "size": 22041854,
-              "sha256": "657829b05fd913b2b71dfef8f6934d604b37e643332be89c030a347c4cae1650"
+              "size": 22061908,
+              "sha256": "461294a9bd37f7bca8cbaed2c817878a5f28f2e8c72a268a385939b8108676b1"
             },
             {
               "name": "indiana.coverage.geojson",
@@ -24620,5 +24687,5 @@
       }
     }
   },
-  "updated": "2026-12-22T08:04:58Z"
+  "updated": "2026-12-22T10:39:57Z"
 }
