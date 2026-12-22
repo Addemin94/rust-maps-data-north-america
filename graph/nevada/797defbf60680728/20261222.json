@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T07:35:54Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "nevada.1m.hxb",
+      "sha256": "617c57ff8c0cb9b47b2ac97c3290feedf672ddf92e660f1a4bb65c7e41307586",
+      "size": 31979154
+     },
+     {
+      "name": "nevada.route",
+      "sha256": "7e8ff4ab028faf9abe7524956272a06e831faee512eaae62552e45f77357060d",
+      "size": 17841432
+     },
+     {
+      "name": "nevada.areas",
+      "sha256": "0ea2df0d6404666b4e1b9b782534ad1d9f6c1756ed7187ce52c0858624bc8d96",
+      "size": 8426
+     },
+     {
+      "name": "nevada.search",
+      "sha256": "6e9a863cce572d7395d192c3881d4cc6dec084b34072996d5250f6bbc28d6be1",
+      "size": 9980869
+     },
+     {
+      "name": "nevada.coverage.geojson",
+      "sha256": "264940cef6591fa8f8f4347d72c992556fcd064480fca5949ed41cf833dcafa5",
+      "size": 44727
+     }
+    ],
+    "name": "nevada.tar.zst",
+    "sha256": "b03161fe760f7ac9611b53a632942de471c646b22e5fbd261bb7e6f695d54928",
+    "size": 47723261
+   },
+   "epoch": "797defbf60680728",
+   "epoch_started": "2026-12-18T18:06:47Z",
+   "files": {
+    "areas": {
+     "name": "nevada.areas",
+     "sha256": "0ea2df0d6404666b4e1b9b782534ad1d9f6c1756ed7187ce52c0858624bc8d96",
+     "size": 8426
+    },
+    "hxb": {
+     "logical_sha256": "4205d3930a5dc739b2241493660146be80b72acfecb0c8408ba34f8c40d677e5",
+     "name": "nevada.1m.hxb",
+     "sha256": "617c57ff8c0cb9b47b2ac97c3290feedf672ddf92e660f1a4bb65c7e41307586",
+     "size": 31979154
+    },
+    "route": {
+     "name": "nevada.route",
+     "sha256": "7e8ff4ab028faf9abe7524956272a06e831faee512eaae62552e45f77357060d",
+     "size": 17841432
+    },
+    "search": {
+     "name": "nevada.search",
+     "sha256": "6e9a863cce572d7395d192c3881d4cc6dec084b34072996d5250f6bbc28d6be1",
+     "size": 9980869
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "db65556be58347c97172ae638d6d33898396c89404b873923eb432fcf19c4807",
+      "from": "20261218T1700Z",
+      "name": "nevada.areas.from-db65556be583.patch",
+      "sha256": "f3d76d86c9443d8fab1a730a43f178eaf4d0fd34ff4f092f520a060da69a3cfa",
+      "size": 198
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f6d8b96b667387e6db6e977bc7f825d824373744045618dd2920eb0bdfe9aaed",
+      "from": "20261218T1700Z",
+      "name": "nevada.1m.from-f6d8b96b6673.patch",
+      "sha256": "ab19c72d9b429f7e74827fbe5e86e3622f780654de4d0ed59cbe542243c45fca",
+      "size": 6836108
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "e7af2d002f8b6dfe103b2604b3b0fa4a1147656520a516aa007438c6c1c1c57d",
+      "from": "20261218T1700Z",
+      "name": "nevada.route.from-e7af2d002f8b.patch",
+      "sha256": "d7b7e0a9dbf106bf763c377cade732ed85e6dd2159a1e927b01deca115eec68b",
+      "size": 92608
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "924deec9ccb75aac0f8a243af215aeb9953deeb2ab94a49f740557796b2f21d3",
+      "from": "20261218T1700Z",
+      "name": "nevada.search.from-924deec9ccb7.patch",
+      "sha256": "31f757442d3ebc9c55e2989837dd8cb2b9a05046f37ed5e07484efbf35bed5f0",
+      "size": 6732
+     }
+    ]
+   },
+   "region": "nevada",
+   "release": "data-2026-12-22-r50996402892",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "797defbf60680728",
+ "region": "nevada",
+ "schema": 1
+}
