@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T07:38:57Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "saskatchewan.1m.hxb",
+      "sha256": "f164188cdf5abc6195b3ecf9795771f1defc507a07c57f90267fe9f56f5c6f14",
+      "size": 30985585
+     },
+     {
+      "name": "saskatchewan.route",
+      "sha256": "60fe288ba817c0efd14336f6c8cc8a3444e8c5e0d53ae7e150975979f44d7591",
+      "size": 11473576
+     },
+     {
+      "name": "saskatchewan.areas",
+      "sha256": "d350eb1fbd21fc23025b2ad0c3907ddf81cbeb1525fc2cc4e91d87c8b37ec384",
+      "size": 59173
+     },
+     {
+      "name": "saskatchewan.search",
+      "sha256": "21c12914f7ffca3d497a1b40eb3315448a21043f07ac7fe87e92c083cb2a8fd4",
+      "size": 4780003
+     },
+     {
+      "name": "saskatchewan.coverage.geojson",
+      "sha256": "36e064ac10b2e55997742f8e409fca1b711f7516a55d50ee86b11cd2f5ac6584",
+      "size": 1584
+     }
+    ],
+    "name": "saskatchewan.tar.zst",
+    "sha256": "3ee35cf9f41ea03c90a48b7571512420c067650c9fbe8c9e6b88643a906c2aa4",
+    "size": 41809281
+   },
+   "epoch": "18207767fcbccb2d",
+   "epoch_started": "2026-12-18T18:07:34Z",
+   "files": {
+    "areas": {
+     "name": "saskatchewan.areas",
+     "sha256": "d350eb1fbd21fc23025b2ad0c3907ddf81cbeb1525fc2cc4e91d87c8b37ec384",
+     "size": 59173
+    },
+    "hxb": {
+     "logical_sha256": "61b768f014a6ac4564d979dfb345d1d2d7032cd71cf3fdd3cab629b6b2c8ef1c",
+     "name": "saskatchewan.1m.hxb",
+     "sha256": "f164188cdf5abc6195b3ecf9795771f1defc507a07c57f90267fe9f56f5c6f14",
+     "size": 30985585
+    },
+    "route": {
+     "name": "saskatchewan.route",
+     "sha256": "60fe288ba817c0efd14336f6c8cc8a3444e8c5e0d53ae7e150975979f44d7591",
+     "size": 11473576
+    },
+    "search": {
+     "name": "saskatchewan.search",
+     "sha256": "21c12914f7ffca3d497a1b40eb3315448a21043f07ac7fe87e92c083cb2a8fd4",
+     "size": 4780003
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "0fe92d3d52e789b8db149484f712387469fe709ba0d8f5b2698086a04aaf9822",
+      "from": "20261218T1700Z",
+      "name": "saskatchewan.areas.from-0fe92d3d52e7.patch",
+      "sha256": "4dee07880c1cdef59922dea192c965e480aa08b807d6a5482f115ef1c16b528b",
+      "size": 1441
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "463e416454c20aa6eb429af946eded775b7b2182d5068cc620b5a391ccedc415",
+      "from": "20261218T1700Z",
+      "name": "saskatchewan.1m.from-463e416454c2.patch",
+      "sha256": "d82cac2596494db9fb0efbc1c0a632e4b995017dad77c1a9434fefc13c8bd58c",
+      "size": 1928125
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "dbd6830399d98b5d742b1f6c2e1e35c9bcc1472c0d1eb9de7467e8f55228a43a",
+      "from": "20261218T1700Z",
+      "name": "saskatchewan.route.from-dbd6830399d9.patch",
+      "sha256": "bb8e6af16fbdd1f944acbcf596fbd0b6a6a55dbe0b464f16b4c0a355909d9648",
+      "size": 138493
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "f736e6ddab20eabd248be96c263ee30a6ccf8f31450b9ead428053d932a237ea",
+      "from": "20261218T1700Z",
+      "name": "saskatchewan.search.from-f736e6ddab20.patch",
+      "sha256": "3242f5e328046f3461ec255decb4f8a314b8d784fde79289c906c47e777400c2",
+      "size": 6566
+     }
+    ]
+   },
+   "region": "saskatchewan",
+   "release": "data-2026-12-22-r50996402892",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "18207767fcbccb2d",
+ "region": "saskatchewan",
+ "schema": 1
+}
