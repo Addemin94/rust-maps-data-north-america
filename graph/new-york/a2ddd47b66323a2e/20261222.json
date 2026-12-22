@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T07:17:23Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "new-york.1m.hxb",
+      "sha256": "1d0c8109f3a54937eac686758ec20d4406d2affb00dd29962087d35c463a13ef",
+      "size": 153354560
+     },
+     {
+      "name": "new-york.route",
+      "sha256": "3ed54e834d8d566ebd51998668e9f14f6ed7b5f8b5a0301f10326f0d6485ecf6",
+      "size": 72345328
+     },
+     {
+      "name": "new-york.areas",
+      "sha256": "0924c2283926890fe36d123eb4c02c8acd0ef446573082a5ab12bb188c77e45e",
+      "size": 110343
+     },
+     {
+      "name": "new-york.search",
+      "sha256": "f10eac88d2a3af41a4811459bf91ef2437becb36a4d81104d45d870b1e0995d7",
+      "size": 98816731
+     },
+     {
+      "name": "new-york.coverage.geojson",
+      "sha256": "a8d95862484c719a2b1549c2579960c0dc4ba98d4770574ed9238604d23645e7",
+      "size": 5306
+     }
+    ],
+    "name": "new-york.tar.zst",
+    "sha256": "98c40d22c0ffe4091d508ba85b71efbc29c5b886f6f8e6c8d66d3d5439452f38",
+    "size": 260113685
+   },
+   "epoch": "a2ddd47b66323a2e",
+   "epoch_started": "2026-12-18T17:58:51Z",
+   "files": {
+    "areas": {
+     "name": "new-york.areas",
+     "sha256": "0924c2283926890fe36d123eb4c02c8acd0ef446573082a5ab12bb188c77e45e",
+     "size": 110343
+    },
+    "hxb": {
+     "logical_sha256": "dcb8dd4a3c0e71c8386e9a3883429b070e91ebb07690376f0eda241fa2b7c3d8",
+     "name": "new-york.1m.hxb",
+     "sha256": "1d0c8109f3a54937eac686758ec20d4406d2affb00dd29962087d35c463a13ef",
+     "size": 153354560
+    },
+    "route": {
+     "name": "new-york.route",
+     "sha256": "3ed54e834d8d566ebd51998668e9f14f6ed7b5f8b5a0301f10326f0d6485ecf6",
+     "size": 72345328
+    },
+    "search": {
+     "name": "new-york.search",
+     "sha256": "f10eac88d2a3af41a4811459bf91ef2437becb36a4d81104d45d870b1e0995d7",
+     "size": 98816731
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "9bad6346075829b906487ef9e7e15b6214973ea22e3827456178a183489eb9f4",
+      "from": "20261218T1700Z",
+      "name": "new-york.areas.from-9bad63460758.patch",
+      "sha256": "8699d7298830e060acba592cc3c8a097fdcfa4f76da6b134edc5977a037869af",
+      "size": 1356
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "6fb1ed082b9c2e98d6a3aef6fcf185f9c9cec3bdbc492ad89b24294fcde06aff",
+      "from": "20261218T1700Z",
+      "name": "new-york.1m.from-6fb1ed082b9c.patch",
+      "sha256": "98fde2da5e7bc0b48963eceac5ec4aec1f17e9af5069980c5df57d1b2ec8fdf0",
+      "size": 12808287
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "de178e390fd3574dd6668b5597a55bde1d8b23435f5baada78eade64a01df30f",
+      "from": "20261218T1700Z",
+      "name": "new-york.route.from-de178e390fd3.patch",
+      "sha256": "6bb957daa9715d886d6bea38d6d06e8677a565cdd9a6c32594e46c342e7b455f",
+      "size": 1283272
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "df2ca1f7dc9cbd808d7a04be59b6ba8989a070348af2ef1f9a893d0b5c2fa5b2",
+      "from": "20261218T1700Z",
+      "name": "new-york.search.from-df2ca1f7dc9c.patch",
+      "sha256": "fe496eb8cb94243456bf54b35eabb082f5ba172baec81b3913703b9cc70ffd12",
+      "size": 27561
+     }
+    ]
+   },
+   "region": "new-york",
+   "release": "data-2026-12-22-r50996402892",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "a2ddd47b66323a2e",
+ "region": "new-york",
+ "schema": 1
+}
