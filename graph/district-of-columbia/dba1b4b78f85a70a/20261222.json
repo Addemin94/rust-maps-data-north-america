@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T07:51:34Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "district-of-columbia.1m.hxb",
+      "sha256": "b069438f4b80f07802535e7a4b1f06a73e3d717e6047b4a28a9b3435ac6508b1",
+      "size": 5793543
+     },
+     {
+      "name": "district-of-columbia.route",
+      "sha256": "6652cc8b06e9faad658ab2e25ef629e40cbb10c5ef051f1104ee4e87970e3f72",
+      "size": 4773976
+     },
+     {
+      "name": "district-of-columbia.areas",
+      "sha256": "19bd4feeb3d443be8fc446ecfe6c63d7636c3100db478f07ac691bcc84eb1af7",
+      "size": 861
+     },
+     {
+      "name": "district-of-columbia.search",
+      "sha256": "2b3eb9249ca77c26a70ac66d89bf396d2bb97c3cc8e1fc05aef825eebe6a7cd5",
+      "size": 2894154
+     },
+     {
+      "name": "district-of-columbia.coverage.geojson",
+      "sha256": "cdd0a34aad1ef08dc465c859638eaacf676c1e886315ff3ace5b9bee993e23cd",
+      "size": 16469
+     }
+    ],
+    "name": "district-of-columbia.tar.zst",
+    "sha256": "cfa27e474008f9aab6f8d5f3a7f594c8518b06cc7c208d9de5796824aaa5b1e1",
+    "size": 10740150
+   },
+   "epoch": "dba1b4b78f85a70a",
+   "epoch_started": "2026-12-18T18:10:21Z",
+   "files": {
+    "areas": {
+     "name": "district-of-columbia.areas",
+     "sha256": "19bd4feeb3d443be8fc446ecfe6c63d7636c3100db478f07ac691bcc84eb1af7",
+     "size": 861
+    },
+    "hxb": {
+     "logical_sha256": "4eae7326b0abdcd71190e2cdc13dec55e9934df8079b0e8dd80d332440ad0e17",
+     "name": "district-of-columbia.1m.hxb",
+     "sha256": "b069438f4b80f07802535e7a4b1f06a73e3d717e6047b4a28a9b3435ac6508b1",
+     "size": 5793543
+    },
+    "route": {
+     "name": "district-of-columbia.route",
+     "sha256": "6652cc8b06e9faad658ab2e25ef629e40cbb10c5ef051f1104ee4e87970e3f72",
+     "size": 4773976
+    },
+    "search": {
+     "name": "district-of-columbia.search",
+     "sha256": "2b3eb9249ca77c26a70ac66d89bf396d2bb97c3cc8e1fc05aef825eebe6a7cd5",
+     "size": 2894154
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "1416c248e10931a9d75d1662bd5939ac5ede7760bdc523e96377a04f0a8bb8ca",
+      "from": "20261218T1700Z",
+      "name": "district-of-columbia.areas.from-1416c248e109.patch",
+      "sha256": "b29b399d6ad847c33d7eeffa96ab424fc5a90a88c97fc6c7c6b6072c641d644f",
+      "size": 184
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "5bbd9e94cb27b7ad87a1f0bc809ef14a4be9eb4e925aa722f39d5f9b244827d2",
+      "from": "20261218T1700Z",
+      "name": "district-of-columbia.1m.from-5bbd9e94cb27.patch",
+      "sha256": "68edd6cb013b2bc5a967c95a0f443504949e8c56bd4898b76c5cbe85f4f18bf7",
+      "size": 2100308
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "aa0601f0ac7ba9c2ef35330bbdc67d984522158e150ff04061288e722dce1033",
+      "from": "20261218T1700Z",
+      "name": "district-of-columbia.route.from-aa0601f0ac7b.patch",
+      "sha256": "94d2f8a6fce06004c4f906d64b664a6f9062723015b95232cc6a7ae03ee1e75d",
+      "size": 95356
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "83e346b706dc841017c7a2e54f35c8a3d2053d25b2f2d6034caf4bb32b6e2101",
+      "from": "20261218T1700Z",
+      "name": "district-of-columbia.search.from-83e346b706dc.patch",
+      "sha256": "b24c78e683fdb8ab161c0c223ca8928126ad09a67384ecfbc16cbdbeb0c5603c",
+      "size": 3718
+     }
+    ]
+   },
+   "region": "district-of-columbia",
+   "release": "data-2026-12-22-r50996402892",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "dba1b4b78f85a70a",
+ "region": "district-of-columbia",
+ "schema": 1
+}
