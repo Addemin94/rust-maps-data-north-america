@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T07:59:37Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "turks-and-caicos-islands.1m.hxb",
+      "sha256": "d81f78af906ca6b5a6037c6ce2a5714f8665b8424709cad367ef2e75833d4ddb",
+      "size": 389322
+     },
+     {
+      "name": "turks-and-caicos-islands.route",
+      "sha256": "6728a06e3d5d3b186fb07430a432f6cceb8a668e47a70d3a38e3fc79bcf5c236",
+      "size": 99384
+     },
+     {
+      "name": "turks-and-caicos-islands.areas",
+      "sha256": "3d3c15a18fe5230f0214ac80c6d491a7552582950e27f9c218933adf2446944d",
+      "size": 713
+     },
+     {
+      "name": "turks-and-caicos-islands.search",
+      "sha256": "5a874c6b16fb72f603ace011a51ea8cf9c152cd84f4462e7aeca84c33d86cb13",
+      "size": 104122
+     },
+     {
+      "name": "turks-and-caicos-islands.coverage.geojson",
+      "sha256": "317117b1c8df456f346969235aec78039b49f3a4b6041ab999551ed56f804f19",
+      "size": 1169
+     }
+    ],
+    "name": "turks-and-caicos-islands.tar.zst",
+    "sha256": "a9dc32d10fb0cdb1447773e653facf805316f5cebd2934c65d38858946a32a36",
+    "size": 518751
+   },
+   "epoch": "347d35e1b7c6dad2",
+   "epoch_started": "2026-12-18T18:11:43Z",
+   "files": {
+    "areas": {
+     "name": "turks-and-caicos-islands.areas",
+     "sha256": "3d3c15a18fe5230f0214ac80c6d491a7552582950e27f9c218933adf2446944d",
+     "size": 713
+    },
+    "hxb": {
+     "logical_sha256": "3cffcd1784075ad6da2c4d667762fe5082fd5ac8324418f82385ad3b304132c1",
+     "name": "turks-and-caicos-islands.1m.hxb",
+     "sha256": "d81f78af906ca6b5a6037c6ce2a5714f8665b8424709cad367ef2e75833d4ddb",
+     "size": 389322
+    },
+    "route": {
+     "name": "turks-and-caicos-islands.route",
+     "sha256": "6728a06e3d5d3b186fb07430a432f6cceb8a668e47a70d3a38e3fc79bcf5c236",
+     "size": 99384
+    },
+    "search": {
+     "name": "turks-and-caicos-islands.search",
+     "sha256": "5a874c6b16fb72f603ace011a51ea8cf9c152cd84f4462e7aeca84c33d86cb13",
+     "size": 104122
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "4f491c167afee654df2fb0785a00da5cf5f46555d7cc9d193652439b35e260ef",
+      "from": "20261218T1700Z",
+      "name": "turks-and-caicos-islands.areas.from-4f491c167afe.patch",
+      "sha256": "b0c23e014a5cd166665b20ce57e66cdcf7e5fc780183684e6635679db90bd6b4",
+      "size": 120
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "81b78a006346936d80bc1f0e51ece4039c245ebcad69c0f8219e7ee08e700ffd",
+      "from": "20261218T1700Z",
+      "name": "turks-and-caicos-islands.1m.from-81b78a006346.patch",
+      "sha256": "a1f24f830486e70ef3e04b0567d9657cf5a3016ffdf58fc39616297bd1c2d199",
+      "size": 49858
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "3f2fb0dd82585da94b7f46905888b9532d7fa0f02e0e9a524e2142f1d50844bb",
+      "from": "20261218T1700Z",
+      "name": "turks-and-caicos-islands.route.from-3f2fb0dd8258.patch",
+      "sha256": "7d080b625397d5ba43158afb2e8a72089ee2ea1fc3c56a574037fc50cadd4590",
+      "size": 1522
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "9b183a0ba1b1b9c2ffb234d82601bfda5900f668c208d5be9ab5c89590bd950b",
+      "from": "20261218T1700Z",
+      "name": "turks-and-caicos-islands.search.from-9b183a0ba1b1.patch",
+      "sha256": "20c473328b6e434f46e4ff56193bf80163fa8dfab60b073310efce72a43e611f",
+      "size": 593
+     }
+    ]
+   },
+   "region": "turks-and-caicos-islands",
+   "release": "data-2026-12-22-r50996402892",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "347d35e1b7c6dad2",
+ "region": "turks-and-caicos-islands",
+ "schema": 1
+}
