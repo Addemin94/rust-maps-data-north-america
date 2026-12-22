@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T07:43:18Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "puerto-rico.1m.hxb",
+      "sha256": "a7c2af4a7651c12d5cbd37f7e2a5d026ac08e129615e25a059ceff3979f8913e",
+      "size": 18585835
+     },
+     {
+      "name": "puerto-rico.route",
+      "sha256": "3eb39849c029b9edf12c78e8be4a1354845890c3973fee418700ff119a64cb48",
+      "size": 4952840
+     },
+     {
+      "name": "puerto-rico.areas",
+      "sha256": "e0eb8d97d9f87da42edaec84510ed4156994f174362276ab61b2d19a1ecd6fb3",
+      "size": 61877
+     },
+     {
+      "name": "puerto-rico.search",
+      "sha256": "3406ce969d71aa0253979d626c923220409cd900658c3a8ad7ed24aa9a4cd8d9",
+      "size": 6712120
+     },
+     {
+      "name": "puerto-rico.coverage.geojson",
+      "sha256": "14736cd165b099a0c5613134b86dec39d482eeddc2d48e0adfc9a2934a0fb281",
+      "size": 2267
+     }
+    ],
+    "name": "puerto-rico.tar.zst",
+    "sha256": "011936ff631e34bbf08be01fea0965d385e68d6da119845f7ecf5a20332d72b8",
+    "size": 25197723
+   },
+   "epoch": "13209eb9894b24d4",
+   "epoch_started": "2026-12-18T18:08:46Z",
+   "files": {
+    "areas": {
+     "name": "puerto-rico.areas",
+     "sha256": "e0eb8d97d9f87da42edaec84510ed4156994f174362276ab61b2d19a1ecd6fb3",
+     "size": 61877
+    },
+    "hxb": {
+     "logical_sha256": "bdfbdbf2d34378af317e540ff8aa02b9cd2a433f2b9d8f2c00e2c80ea5282ac9",
+     "name": "puerto-rico.1m.hxb",
+     "sha256": "a7c2af4a7651c12d5cbd37f7e2a5d026ac08e129615e25a059ceff3979f8913e",
+     "size": 18585835
+    },
+    "route": {
+     "name": "puerto-rico.route",
+     "sha256": "3eb39849c029b9edf12c78e8be4a1354845890c3973fee418700ff119a64cb48",
+     "size": 4952840
+    },
+    "search": {
+     "name": "puerto-rico.search",
+     "sha256": "3406ce969d71aa0253979d626c923220409cd900658c3a8ad7ed24aa9a4cd8d9",
+     "size": 6712120
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "acbdd77c20705578758f6e39a6ce337f972c5b6a9c73380b7fd4c9c7f0acdff2",
+      "from": "20261218T1700Z",
+      "name": "puerto-rico.areas.from-acbdd77c2070.patch",
+      "sha256": "495a55d9a8941f0c58c0e8b37c852eb5db709720138187a97b1067c09315b644",
+      "size": 247
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "a5f98b99e40a596a10bd7c5f970a612f88d191375636374ecf8fb96e20302d4d",
+      "from": "20261218T1700Z",
+      "name": "puerto-rico.1m.from-a5f98b99e40a.patch",
+      "sha256": "8ca6b94eed4e2aaf69336445c3ba65380112a83c83043a9ddb9d63f73bb57979",
+      "size": 695790
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "92372d167b0c6cb6e8567bc75977196c86b9f44a5a65a4aae032ec649db8b007",
+      "from": "20261218T1700Z",
+      "name": "puerto-rico.route.from-92372d167b0c.patch",
+      "sha256": "ed76ee9c154e181140e50893685f6a8855db84bbce844c671d105c15d0239b04",
+      "size": 18883
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "ee5c5655506577ae79dd048dfd9a679aed5c6bd7208e98ce0d6d336ced06e1c4",
+      "from": "20261218T1700Z",
+      "name": "puerto-rico.search.from-ee5c56555065.patch",
+      "sha256": "c1650e78a21e8b8c76c9ff3333e95210f6b0f17f298f12a71b7d70c855a10ed1",
+      "size": 3451
+     }
+    ]
+   },
+   "region": "puerto-rico",
+   "release": "data-2026-12-22-r50996402892",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "13209eb9894b24d4",
+ "region": "puerto-rico",
+ "schema": 1
+}
