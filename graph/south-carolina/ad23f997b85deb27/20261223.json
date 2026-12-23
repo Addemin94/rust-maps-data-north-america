@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T0700Z",
+   "built": "2026-12-23T08:11:02Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "south-carolina.1m.hxb",
+      "sha256": "6579ac9e8f6e017732eaaa50e2dd8bcb9d3e4d932caf3e755cbbf04fe4b16dcb",
+      "size": 43439617
+     },
+     {
+      "name": "south-carolina.route",
+      "sha256": "e620549a4707296f256ff0192b15b95676595ec88566580c1d38eef6ba5c4c3c",
+      "size": 25209384
+     },
+     {
+      "name": "south-carolina.areas",
+      "sha256": "62a0d65200f57933d36de3b1e4bfe805a31e9a77e013931c30bdd66a27a417fa",
+      "size": 24749
+     },
+     {
+      "name": "south-carolina.search",
+      "sha256": "33a59acecb86d832b49810eb78f0e32bca9dfa70d5c4c4bc35531d6bb6676d7f",
+      "size": 19925351
+     },
+     {
+      "name": "south-carolina.coverage.geojson",
+      "sha256": "c2ff7b1ad33c97e61a5b8e6e50d81f4756a7e5a24f77f10ba7e2afc027c807d2",
+      "size": 49604
+     }
+    ],
+    "name": "south-carolina.tar.zst",
+    "sha256": "f03d376a25a25e7c5a5e0a08b7afa3bcc65ec86700d9fc9f51b308bf5bfcb1a6",
+    "size": 68691060
+   },
+   "epoch": "ad23f997b85deb27",
+   "epoch_started": "2026-12-18T18:05:36Z",
+   "files": {
+    "areas": {
+     "name": "south-carolina.areas",
+     "sha256": "62a0d65200f57933d36de3b1e4bfe805a31e9a77e013931c30bdd66a27a417fa",
+     "size": 24749
+    },
+    "hxb": {
+     "logical_sha256": "8ed33ff3a291a771282b96e5919e933d9b22469dafa6ea56b29778b602850471",
+     "name": "south-carolina.1m.hxb",
+     "sha256": "6579ac9e8f6e017732eaaa50e2dd8bcb9d3e4d932caf3e755cbbf04fe4b16dcb",
+     "size": 43439617
+    },
+    "route": {
+     "name": "south-carolina.route",
+     "sha256": "e620549a4707296f256ff0192b15b95676595ec88566580c1d38eef6ba5c4c3c",
+     "size": 25209384
+    },
+    "search": {
+     "name": "south-carolina.search",
+     "sha256": "33a59acecb86d832b49810eb78f0e32bca9dfa70d5c4c4bc35531d6bb6676d7f",
+     "size": 19925351
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "3e93599e60810ec2c1e5c5b9ebb4404971f5f3b6990a90cdc5a37fe7c048556d",
+      "from": "20261222T0700Z",
+      "name": "south-carolina.areas.from-3e93599e6081.patch",
+      "sha256": "c1811be882fecc097f2b096001f219fe9149293dd822c1ee5e4405a1f6548107",
+      "size": 204
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "b231fba4488b107d1fd22c0ac3e71659bf7034ae7484ec49a3ed5d398669e2e6",
+      "from": "20261222T0700Z",
+      "name": "south-carolina.1m.from-b231fba4488b.patch",
+      "sha256": "7488a3b8645725e2682ffe5ebcd0760793d617afd1ee9f051b602b4380423ff6",
+      "size": 1645594
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "a1d5ab65c24b85ec15015827433034d41be4802f537130c8045ae3d4f8da8225",
+      "from": "20261222T0700Z",
+      "name": "south-carolina.route.from-a1d5ab65c24b.patch",
+      "sha256": "95ec3301740357d85ca29b39fe58c014c66cc3eb367945c99e3578afa9d8e3d1",
+      "size": 102020
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d9cc6c3219b728529b6abe91ad4c472edbd4efcd40029955328ecf539de47a73",
+      "from": "20261222T0700Z",
+      "name": "south-carolina.search.from-d9cc6c3219b7.patch",
+      "sha256": "d7ec68417e72606b1fe9682db3ce4aeeeed53e66fbfdc5b980f33a850ccee226",
+      "size": 3312
+     }
+    ]
+   },
+   "region": "south-carolina",
+   "release": "data-2026-12-23-r51280324267",
+   "sequenceNumber": 125160,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T07:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "ad23f997b85deb27",
+ "region": "south-carolina",
+ "schema": 1
+}
