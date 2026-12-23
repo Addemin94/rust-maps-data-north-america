@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T0700Z",
+   "built": "2026-12-23T08:15:36Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "new-hampshire.1m.hxb",
+      "sha256": "af5beaf18b0c430d43f9fb3640b7d261fc7d9d055b2a8c1b2b2f49e6bf184eaf",
+      "size": 17476495
+     },
+     {
+      "name": "new-hampshire.route",
+      "sha256": "b12e0f5728b0e6dd07d6655a336f8795c249046b8c347679128cddd915ea66fa",
+      "size": 10114712
+     },
+     {
+      "name": "new-hampshire.areas",
+      "sha256": "4ff1e32a0e316d3cb56d665b7bf79dc3113a95b0d1c53ea0e7e8418761aad32a",
+      "size": 19006
+     },
+     {
+      "name": "new-hampshire.search",
+      "sha256": "d0ab805a96421302c49561be79cca844626f689f80686f013eb60b6d26448760",
+      "size": 6412615
+     },
+     {
+      "name": "new-hampshire.coverage.geojson",
+      "sha256": "9614e5ee255e5207e7ef120b9713349869555c9a128686f7116d5381b33d2d87",
+      "size": 49982
+     }
+    ],
+    "name": "new-hampshire.tar.zst",
+    "sha256": "a7d789fa763157e2b713453d2c7a9cc986e68b8354fcdc5741c93dc21419fa05",
+    "size": 27801519
+   },
+   "epoch": "b27e58b67215b148",
+   "epoch_started": "2026-12-18T18:08:44Z",
+   "files": {
+    "areas": {
+     "name": "new-hampshire.areas",
+     "sha256": "4ff1e32a0e316d3cb56d665b7bf79dc3113a95b0d1c53ea0e7e8418761aad32a",
+     "size": 19006
+    },
+    "hxb": {
+     "logical_sha256": "aea8c9b103c07de9a2c7e696d56080e4d2c87e35bf0affeddd83a7431d95f437",
+     "name": "new-hampshire.1m.hxb",
+     "sha256": "af5beaf18b0c430d43f9fb3640b7d261fc7d9d055b2a8c1b2b2f49e6bf184eaf",
+     "size": 17476495
+    },
+    "route": {
+     "name": "new-hampshire.route",
+     "sha256": "b12e0f5728b0e6dd07d6655a336f8795c249046b8c347679128cddd915ea66fa",
+     "size": 10114712
+    },
+    "search": {
+     "name": "new-hampshire.search",
+     "sha256": "d0ab805a96421302c49561be79cca844626f689f80686f013eb60b6d26448760",
+     "size": 6412615
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f5a02a120e2e58e74eb14c074cdd37af613202491f0bf6c2a48c5608e780755c",
+      "from": "20261222T0700Z",
+      "name": "new-hampshire.areas.from-f5a02a120e2e.patch",
+      "sha256": "dbe9a88191540f3ce11d7a0ce48666afe998f626b9198eff5430fbc1d10c8729",
+      "size": 173
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "17d2fa0e2034e6c1403644e01cefb04c1f646d7554fe07bf41f8d48fe943711b",
+      "from": "20261222T0700Z",
+      "name": "new-hampshire.1m.from-17d2fa0e2034.patch",
+      "sha256": "b57a0c085b144d23d639d70ffb97cd67d6c839b14d3d39b7a900dd29069d359a",
+      "size": 466795
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "62fed8617f5beeb4a02dc5f2e001f02a9b28fe7b7617f76bb7b38967f1b8d922",
+      "from": "20261222T0700Z",
+      "name": "new-hampshire.route.from-62fed8617f5b.patch",
+      "sha256": "9b44620e797d628f12b919d59f028271bbd09e2a942572d18d318dfac75d9e5f",
+      "size": 35606
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "494aee71da9d706802a6eeff50872db84bd371b063dd1fab0533722b82bae73c",
+      "from": "20261222T0700Z",
+      "name": "new-hampshire.search.from-494aee71da9d.patch",
+      "sha256": "58da80b4cd2424d41f725fca7f06ef3b45c4411c3521b167a31bd6972cc88326",
+      "size": 1526
+     }
+    ]
+   },
+   "region": "new-hampshire",
+   "release": "data-2026-12-23-r51280324267",
+   "sequenceNumber": 125160,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T07:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "b27e58b67215b148",
+ "region": "new-hampshire",
+ "schema": 1
+}
