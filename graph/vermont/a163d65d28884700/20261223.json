@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T0700Z",
+   "built": "2026-12-23T08:17:39Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "vermont.1m.hxb",
+      "sha256": "db8deeb779444d960f05af53a89585780d932db1736c72f4f381dbc48868f61d",
+      "size": 12063834
+     },
+     {
+      "name": "vermont.route",
+      "sha256": "da9e5333022e58ae16e7c291abd21bf199d70306c9cf4e046db07b8eec1e3ee0",
+      "size": 4150432
+     },
+     {
+      "name": "vermont.areas",
+      "sha256": "b808ea42904f184bb6a53b0d5c142c073fec8e25f371402239ae32ac5e905019",
+      "size": 18638
+     },
+     {
+      "name": "vermont.search",
+      "sha256": "a304f7751fb3d6134f5f218f9685e9a299dd5e5f2a9220f634cd0e6cb5a43f18",
+      "size": 7427646
+     },
+     {
+      "name": "vermont.coverage.geojson",
+      "sha256": "370776459ff219a021b1acdff49daaecd2d66d9bed91925e10d89302d1e310e3",
+      "size": 49321
+     }
+    ],
+    "name": "vermont.tar.zst",
+    "sha256": "aeb0796adfb95b35e86f8c89fe1fa0e44b06962e464ba835c7e4afb0289c190e",
+    "size": 19637053
+   },
+   "epoch": "a163d65d28884700",
+   "epoch_started": "2026-12-18T18:09:37Z",
+   "files": {
+    "areas": {
+     "name": "vermont.areas",
+     "sha256": "b808ea42904f184bb6a53b0d5c142c073fec8e25f371402239ae32ac5e905019",
+     "size": 18638
+    },
+    "hxb": {
+     "logical_sha256": "afa8c66e2a2c35521fa1828a08139114f039f3851ad7dd493a9fee6a65351e0e",
+     "name": "vermont.1m.hxb",
+     "sha256": "db8deeb779444d960f05af53a89585780d932db1736c72f4f381dbc48868f61d",
+     "size": 12063834
+    },
+    "route": {
+     "name": "vermont.route",
+     "sha256": "da9e5333022e58ae16e7c291abd21bf199d70306c9cf4e046db07b8eec1e3ee0",
+     "size": 4150432
+    },
+    "search": {
+     "name": "vermont.search",
+     "sha256": "a304f7751fb3d6134f5f218f9685e9a299dd5e5f2a9220f634cd0e6cb5a43f18",
+     "size": 7427646
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "0efb03e5165465f97e210cf8fb962fddd26f23f41b72b3e6fcf097c0ca746723",
+      "from": "20261222T0700Z",
+      "name": "vermont.areas.from-0efb03e51654.patch",
+      "sha256": "c7bc331e26dd0af501a313b2a0995492093f3b9914c3c0e93023de950ec52ae6",
+      "size": 181
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "d534f137aaeebb69f7b2921745dbbac9abb65a90fa51b53e218e197bfada7bd6",
+      "from": "20261222T0700Z",
+      "name": "vermont.1m.from-d534f137aaee.patch",
+      "sha256": "8e9cac780cccbc402f18e3e076188a659bc164d6eb99cd9279696986dc96e9af",
+      "size": 643041
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "303c169f490418bd00e24f8e119c06d345aedd1fd2d1ecfb887177c36e04d80d",
+      "from": "20261222T0700Z",
+      "name": "vermont.route.from-303c169f4904.patch",
+      "sha256": "495340395ca26d2245ac502e62e1dfa0d326417d80db4e918ed4a3ca0c386c79",
+      "size": 30418
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "67fd2ea33815f38ab6f06db6c30a23fa1d8624828d70e81444e3b76be3651dcd",
+      "from": "20261222T0700Z",
+      "name": "vermont.search.from-67fd2ea33815.patch",
+      "sha256": "358669c6f2a7b13b0251359369a93ea15544b5a3546b102e66182963e9c7307b",
+      "size": 3084
+     }
+    ]
+   },
+   "region": "vermont",
+   "release": "data-2026-12-23-r51280324267",
+   "sequenceNumber": 125160,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T07:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "a163d65d28884700",
+ "region": "vermont",
+ "schema": 1
+}
