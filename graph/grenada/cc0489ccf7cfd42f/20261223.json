@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T0700Z",
+   "built": "2026-12-23T08:20:28Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "grenada.1m.hxb",
+      "sha256": "9c754c0a49a10d7c3e29e282df4ef6517846df232f8809638484bfb694a6623f",
+      "size": 762060
+     },
+     {
+      "name": "grenada.route",
+      "sha256": "3d55dc6c7b4f268384c862e5928a6db495394e8517b02d598f8fab1b949c1975",
+      "size": 133912
+     },
+     {
+      "name": "grenada.areas",
+      "sha256": "b0b61e71b62875a6058f033e8fcd9f21412b22fe3f199875cdd5b8d491b3ad0c",
+      "size": 800
+     },
+     {
+      "name": "grenada.search",
+      "sha256": "7a1d185dc175f80a511661346f63031b3dc89e48e16195220040ffe03302bfb7",
+      "size": 152432
+     },
+     {
+      "name": "grenada.coverage.geojson",
+      "sha256": "458f0af6841df2ea6e3843390ba2c2a16df0c009483e95359e908cfaf70ab1cb",
+      "size": 970
+     }
+    ],
+    "name": "grenada.tar.zst",
+    "sha256": "11b01cb2ce14252a6a7e245fdd24de280f9c3a507f9e051d28bd06743186a153",
+    "size": 946562
+   },
+   "epoch": "cc0489ccf7cfd42f",
+   "epoch_started": "2026-12-18T18:11:06Z",
+   "files": {
+    "areas": {
+     "name": "grenada.areas",
+     "sha256": "b0b61e71b62875a6058f033e8fcd9f21412b22fe3f199875cdd5b8d491b3ad0c",
+     "size": 800
+    },
+    "hxb": {
+     "logical_sha256": "3817b5c689300ec7b71a24c685a489d38d253896c2e3505bbb91a20a36668bc4",
+     "name": "grenada.1m.hxb",
+     "sha256": "9c754c0a49a10d7c3e29e282df4ef6517846df232f8809638484bfb694a6623f",
+     "size": 762060
+    },
+    "route": {
+     "name": "grenada.route",
+     "sha256": "3d55dc6c7b4f268384c862e5928a6db495394e8517b02d598f8fab1b949c1975",
+     "size": 133912
+    },
+    "search": {
+     "name": "grenada.search",
+     "sha256": "7a1d185dc175f80a511661346f63031b3dc89e48e16195220040ffe03302bfb7",
+     "size": 152432
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d0960ac0dbec38c707c8fe9a8ead2c854c526f4aaac05c6f45381def3e1d51b5",
+      "from": "20261222T0700Z",
+      "name": "grenada.areas.from-d0960ac0dbec.patch",
+      "sha256": "1fb1a31cc047aabad9837b420a5e1a2c85da53ad5a13db452f72c633abf9b27b",
+      "size": 123
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "e52d6a3d82da4cd9d296049c55bf0ec4c72e65d983d30bdbda09871d4a22814c",
+      "from": "20261222T0700Z",
+      "name": "grenada.1m.from-e52d6a3d82da.patch",
+      "sha256": "5a4c3f6c982c0963ad7ec71a4a143138a0f16575aefb857031a50ac363043cda",
+      "size": 13178
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "1174fb5b3eafae585fe05bb7e2f1b451591e1a0e52e7c99a5d6feade5a1451c0",
+      "from": "20261222T0700Z",
+      "name": "grenada.route.from-1174fb5b3eaf.patch",
+      "sha256": "7a928a9f5978dd68413adc3377ac45e1ed557915a16bbe303dd2614863950474",
+      "size": 2013
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "65bbb5193f35dd2b2ed859f7fec2bfe743ede650663caf59050858ad5b0c1dff",
+      "from": "20261222T0700Z",
+      "name": "grenada.search.from-65bbb5193f35.patch",
+      "sha256": "4c0d1dd1e726ff70209533c9d84c7e7fd4d0dfbe6e0617662900eaa2f0c1973e",
+      "size": 678
+     }
+    ]
+   },
+   "region": "grenada",
+   "release": "data-2026-12-23-r51280324267",
+   "sequenceNumber": 125160,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T07:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "cc0489ccf7cfd42f",
+ "region": "grenada",
+ "schema": 1
+}
