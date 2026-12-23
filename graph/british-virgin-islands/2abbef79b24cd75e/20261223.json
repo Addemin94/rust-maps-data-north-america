@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T0700Z",
+   "built": "2026-12-23T08:22:06Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "british-virgin-islands.1m.hxb",
+      "sha256": "a1ded91bb8afeafa564cfea97a44395f8c9d1a630ffb9f215311b9cfd28956d6",
+      "size": 340638
+     },
+     {
+      "name": "british-virgin-islands.route",
+      "sha256": "f2f76cd9ae9ebb26c5486212c84a36f7e47ccc4635c5efd7a7a3d64eaa668bd0",
+      "size": 58960
+     },
+     {
+      "name": "british-virgin-islands.areas",
+      "sha256": "9f491170ad7552bfa10adc202a5d2a0a07969aa860238e462261a4530691b06a",
+      "size": 702
+     },
+     {
+      "name": "british-virgin-islands.search",
+      "sha256": "eba6d520dc627df4aa9ebb2c65a68b7948c022e51a7b8c2b308915f076fbb69b",
+      "size": 87272
+     },
+     {
+      "name": "british-virgin-islands.coverage.geojson",
+      "sha256": "0d899f18a7a91cd94af3a9da49a359e9af3d3ed769791f416732fd7b329f25b6",
+      "size": 2055
+     }
+    ],
+    "name": "british-virgin-islands.tar.zst",
+    "sha256": "1858de899eb5b19d7ff66ea2711bf2a31141cb18341144ba5b37c63515f63cfc",
+    "size": 427615
+   },
+   "epoch": "2abbef79b24cd75e",
+   "epoch_started": "2026-12-18T18:11:44Z",
+   "files": {
+    "areas": {
+     "name": "british-virgin-islands.areas",
+     "sha256": "9f491170ad7552bfa10adc202a5d2a0a07969aa860238e462261a4530691b06a",
+     "size": 702
+    },
+    "hxb": {
+     "logical_sha256": "f1e1aa58d78bc1d7b0176f6139878fe5718784f879d6a7e9994038680ac64848",
+     "name": "british-virgin-islands.1m.hxb",
+     "sha256": "a1ded91bb8afeafa564cfea97a44395f8c9d1a630ffb9f215311b9cfd28956d6",
+     "size": 340638
+    },
+    "route": {
+     "name": "british-virgin-islands.route",
+     "sha256": "f2f76cd9ae9ebb26c5486212c84a36f7e47ccc4635c5efd7a7a3d64eaa668bd0",
+     "size": 58960
+    },
+    "search": {
+     "name": "british-virgin-islands.search",
+     "sha256": "eba6d520dc627df4aa9ebb2c65a68b7948c022e51a7b8c2b308915f076fbb69b",
+     "size": 87272
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "9f491170ad7552bfa10adc202a5d2a0a07969aa860238e462261a4530691b06a",
+      "from": "20261222T0700Z",
+      "name": "british-virgin-islands.areas.from-9f491170ad75.patch",
+      "sha256": "de9ebc7ab4612513ff520702a259a3b019291e65f9c96eff821258c23c1e160d",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "4c4cd55ba685bbdc2d332a7566a11c4d665b90dd9ec3ef3c9d08884dc9c52689",
+      "from": "20261222T0700Z",
+      "name": "british-virgin-islands.1m.from-4c4cd55ba685.patch",
+      "sha256": "71e40aa9ab4b5331f4772e97f50783a594a5913d76109be9d7aca38eda65cd4d",
+      "size": 4392
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "f80cc08b01655d83c0a5bfb29a7fdc5c8fbb0d85199b2e8c21a7b8d737a5627d",
+      "from": "20261222T0700Z",
+      "name": "british-virgin-islands.route.from-f80cc08b0165.patch",
+      "sha256": "773f4ffa60ec3865295d5e65d390f4aa9155db4adfe600895567635cbcd8f7fe",
+      "size": 1468
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "ea64fcb73443f9602f860e9ab83371ed6f5bca9503b3a8c18e7fd446d51feca0",
+      "from": "20261222T0700Z",
+      "name": "british-virgin-islands.search.from-ea64fcb73443.patch",
+      "sha256": "01ec42c8cc628467cad8af0727f3f53c2e6513bbe11180fea8bb589dd7c6483e",
+      "size": 626
+     }
+    ]
+   },
+   "region": "british-virgin-islands",
+   "release": "data-2026-12-23-r51280324267",
+   "sequenceNumber": 125160,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T07:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "2abbef79b24cd75e",
+ "region": "british-virgin-islands",
+ "schema": 1
+}
