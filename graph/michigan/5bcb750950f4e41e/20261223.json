@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T0700Z",
+   "built": "2026-12-23T08:06:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "michigan.1m.hxb",
+      "sha256": "38acc1d7c99fbf9748147d90791ecf4896fd8ea2551a5d8f08d3aaf844f8e968",
+      "size": 83220826
+     },
+     {
+      "name": "michigan.route",
+      "sha256": "cd664968a1737fdc34e425ef94754d677d6735d03b0e36eb83d3975e27244993",
+      "size": 80202032
+     },
+     {
+      "name": "michigan.areas",
+      "sha256": "072fa05141a78d0bd56951aa4ac6a0f396e4aef328dc21accb16a68ca047ec4f",
+      "size": 118278
+     },
+     {
+      "name": "michigan.search",
+      "sha256": "d6c2d280c0deabc2d2d996659f2eb6fc4747d521b2aecf54e89eebd7dcad85d1",
+      "size": 27004750
+     },
+     {
+      "name": "michigan.coverage.geojson",
+      "sha256": "ed1d306bf240833fc45e614233f5d670da8434d137f900147286b84230915354",
+      "size": 5503
+     }
+    ],
+    "name": "michigan.tar.zst",
+    "sha256": "a301d6fc78e53d2412449315e12e47305dbf8a1be03975d1fd0012b62792da00",
+    "size": 149688302
+   },
+   "epoch": "5bcb750950f4e41e",
+   "epoch_started": "2026-12-18T18:01:33Z",
+   "files": {
+    "areas": {
+     "name": "michigan.areas",
+     "sha256": "072fa05141a78d0bd56951aa4ac6a0f396e4aef328dc21accb16a68ca047ec4f",
+     "size": 118278
+    },
+    "hxb": {
+     "logical_sha256": "0ddda42c325fdce67d10e62d64e3a719118c0dcea95dcc236ffcc8c7ae5edb25",
+     "name": "michigan.1m.hxb",
+     "sha256": "38acc1d7c99fbf9748147d90791ecf4896fd8ea2551a5d8f08d3aaf844f8e968",
+     "size": 83220826
+    },
+    "route": {
+     "name": "michigan.route",
+     "sha256": "cd664968a1737fdc34e425ef94754d677d6735d03b0e36eb83d3975e27244993",
+     "size": 80202032
+    },
+    "search": {
+     "name": "michigan.search",
+     "sha256": "d6c2d280c0deabc2d2d996659f2eb6fc4747d521b2aecf54e89eebd7dcad85d1",
+     "size": 27004750
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "beee351b2a42bd78402c105c8f24e664c86378255d57df01ff5bf54e42842588",
+      "from": "20261222T0700Z",
+      "name": "michigan.areas.from-beee351b2a42.patch",
+      "sha256": "5f93551e508118433e9bd71c0e7163bab11b41d0c2ed313ba9ef0f99ad7bc47f",
+      "size": 276
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f900f7b2871d3531b7634ba238175451dbeb841cb3d7419d44c83bd4c0bf3d25",
+      "from": "20261222T0700Z",
+      "name": "michigan.1m.from-f900f7b2871d.patch",
+      "sha256": "8b858fcf90fc64dbf757aacf562754af1e493b46570b7304c0a11c2fa2498791",
+      "size": 3456316
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "dd4c5a08f4f8f2c4d05fb8c75feff211936ba856f76f0b135fe6ba0d436bdba9",
+      "from": "20261222T0700Z",
+      "name": "michigan.route.from-dd4c5a08f4f8.patch",
+      "sha256": "2957aa82c3b109b8ecd6325d46cd772dfd3ca9d1d249d1dd6593f8f9711a0ef5",
+      "size": 181344
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "54ffaa7c86c120ff5a1bd9d06b15198380bd2812ae5f8dc7ea8ca26bccfa0112",
+      "from": "20261222T0700Z",
+      "name": "michigan.search.from-54ffaa7c86c1.patch",
+      "sha256": "27558f25d5353f1125187c9d1b10dd1df672e839ab4bcdac88e4eb0ebadf54fe",
+      "size": 4703
+     }
+    ]
+   },
+   "region": "michigan",
+   "release": "data-2026-12-23-r51280324267",
+   "sequenceNumber": 125160,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T07:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "5bcb750950f4e41e",
+ "region": "michigan",
+ "schema": 1
+}
