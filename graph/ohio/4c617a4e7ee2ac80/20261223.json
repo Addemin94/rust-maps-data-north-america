@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T0700Z",
+   "built": "2026-12-23T08:06:01Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "ohio.1m.hxb",
+      "sha256": "a3aca76de4b37369a599294fed9d468a8c0108de613b16412e2c9d8e457307ca",
+      "size": 87263972
+     },
+     {
+      "name": "ohio.route",
+      "sha256": "284d7c3a247008c17ac985e9dc5582e12990c244721145cf11653a0d76b14082",
+      "size": 73557136
+     },
+     {
+      "name": "ohio.areas",
+      "sha256": "1360d2f5e2f0e747463e9f959349442d9326fc9eeaff6be8e6501665431be016",
+      "size": 150635
+     },
+     {
+      "name": "ohio.search",
+      "sha256": "470381b5d0bf662a49a44744982cee3143ed8d8b124aeb729e35c626d1175943",
+      "size": 31611820
+     },
+     {
+      "name": "ohio.coverage.geojson",
+      "sha256": "cee8c33a4ae7007225e7b551e0c3196678e622ffae03264b05864cfda89fb51e",
+      "size": 49482
+     }
+    ],
+    "name": "ohio.tar.zst",
+    "sha256": "dcff98f8ed7d1e045b5477fc228d217d101cc6f787a99210fad2bbdfc7ba19be",
+    "size": 152637966
+   },
+   "epoch": "4c617a4e7ee2ac80",
+   "epoch_started": "2026-12-18T18:01:15Z",
+   "files": {
+    "areas": {
+     "name": "ohio.areas",
+     "sha256": "1360d2f5e2f0e747463e9f959349442d9326fc9eeaff6be8e6501665431be016",
+     "size": 150635
+    },
+    "hxb": {
+     "logical_sha256": "02f66130e5d6619a05c77ad9dd687228f05f797aead23df09595ce9780d8120a",
+     "name": "ohio.1m.hxb",
+     "sha256": "a3aca76de4b37369a599294fed9d468a8c0108de613b16412e2c9d8e457307ca",
+     "size": 87263972
+    },
+    "route": {
+     "name": "ohio.route",
+     "sha256": "284d7c3a247008c17ac985e9dc5582e12990c244721145cf11653a0d76b14082",
+     "size": 73557136
+    },
+    "search": {
+     "name": "ohio.search",
+     "sha256": "470381b5d0bf662a49a44744982cee3143ed8d8b124aeb729e35c626d1175943",
+     "size": 31611820
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "99a7a8a2d2c72f2978f6986af4aa825f729df4d3f770a26333a1448951a05642",
+      "from": "20261222T0700Z",
+      "name": "ohio.areas.from-99a7a8a2d2c7.patch",
+      "sha256": "9d4d732b3d312ccee9069b03831e6fe94b1fae11b11c1b3af9c4b5bf9aa4927d",
+      "size": 7482
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "5f185062d2416e047c3307431e8ed2dea7b26825444ad411b781c43735c6dc46",
+      "from": "20261222T0700Z",
+      "name": "ohio.1m.from-5f185062d241.patch",
+      "sha256": "ff12b209ac6a045eefb06593e878a15e504872965cf300b08c23de472544c083",
+      "size": 2320319
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "b41ad83133ef7af43ae9514fa40868e4f87bb4abea9382d2b07e274a6dcd5f3a",
+      "from": "20261222T0700Z",
+      "name": "ohio.route.from-b41ad83133ef.patch",
+      "sha256": "2c41279de4ef7e80e8c03be48ac30802e4e26c99b37d1e5250edb1b3c88b5076",
+      "size": 317979
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "25888b972da0480560160ccbf6a71dfc83443e018ccda40fbfdbaeac57320514",
+      "from": "20261222T0700Z",
+      "name": "ohio.search.from-25888b972da0.patch",
+      "sha256": "7bfc1b36db19239e8d29d37c220d22e0de7954f89ec9f14a00b4fc081319b674",
+      "size": 4085
+     }
+    ]
+   },
+   "region": "ohio",
+   "release": "data-2026-12-23-r51280324267",
+   "sequenceNumber": 125160,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T07:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "4c617a4e7ee2ac80",
+ "region": "ohio",
+ "schema": 1
+}
