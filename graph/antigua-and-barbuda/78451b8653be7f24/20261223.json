@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T0700Z",
+   "built": "2026-12-23T08:21:09Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "antigua-and-barbuda.1m.hxb",
+      "sha256": "7e2a4bf9dd18e17c9c2f13188075d6028e69b45a06e6a7bd1dc6dff37db15b82",
+      "size": 735921
+     },
+     {
+      "name": "antigua-and-barbuda.route",
+      "sha256": "660eb42deb487d882b1d91cae942942f9fdf9220dcd27847de920bf4862d8025",
+      "size": 230080
+     },
+     {
+      "name": "antigua-and-barbuda.areas",
+      "sha256": "e82a4a1c8e4d9b23c4b5cdb7db8ec3e25eb22634bd309547f5fc0ffb782cd6e6",
+      "size": 1418
+     },
+     {
+      "name": "antigua-and-barbuda.search",
+      "sha256": "df69e11d165e9ae8feb103676cb8ececb9147628cb711c2e58f6bb172f17bbbe",
+      "size": 171108
+     },
+     {
+      "name": "antigua-and-barbuda.coverage.geojson",
+      "sha256": "ced2f9f05f93efc35ad1910add71773477feb4ca1bbb530660fdfb1c4d8f0c36",
+      "size": 1406
+     }
+    ],
+    "name": "antigua-and-barbuda.tar.zst",
+    "sha256": "1f74334daf689f7dba60a25ee52a324367e26954950ca47a987c0563e34cab7d",
+    "size": 1000618
+   },
+   "epoch": "78451b8653be7f24",
+   "epoch_started": "2026-12-18T18:11:14Z",
+   "files": {
+    "areas": {
+     "name": "antigua-and-barbuda.areas",
+     "sha256": "e82a4a1c8e4d9b23c4b5cdb7db8ec3e25eb22634bd309547f5fc0ffb782cd6e6",
+     "size": 1418
+    },
+    "hxb": {
+     "logical_sha256": "62206e157113b8110ff3adf2f9699b889dc71a2f8ce16186b647b202a6a77025",
+     "name": "antigua-and-barbuda.1m.hxb",
+     "sha256": "7e2a4bf9dd18e17c9c2f13188075d6028e69b45a06e6a7bd1dc6dff37db15b82",
+     "size": 735921
+    },
+    "route": {
+     "name": "antigua-and-barbuda.route",
+     "sha256": "660eb42deb487d882b1d91cae942942f9fdf9220dcd27847de920bf4862d8025",
+     "size": 230080
+    },
+    "search": {
+     "name": "antigua-and-barbuda.search",
+     "sha256": "df69e11d165e9ae8feb103676cb8ececb9147628cb711c2e58f6bb172f17bbbe",
+     "size": 171108
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "e82a4a1c8e4d9b23c4b5cdb7db8ec3e25eb22634bd309547f5fc0ffb782cd6e6",
+      "from": "20261222T0700Z",
+      "name": "antigua-and-barbuda.areas.from-e82a4a1c8e4d.patch",
+      "sha256": "3b47aa8ff48732911aeca301fd0ec2b12e4eb0a05e10d34e4c46cf712835cd56",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "7746ad0da07113fe4177dd7071f85c1350d1f2562acef4ed7c32bc11f6a1a83c",
+      "from": "20261222T0700Z",
+      "name": "antigua-and-barbuda.1m.from-7746ad0da071.patch",
+      "sha256": "df6c49d19307509159e9aa1dbaf0e59dd6d441a976c15337ac50d64f6e15b2b2",
+      "size": 4451
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "2734d86fe8d7aaeee87efd36e7b056d4128d8d0bcfa9806c96d8f44fe1f990c7",
+      "from": "20261222T0700Z",
+      "name": "antigua-and-barbuda.route.from-2734d86fe8d7.patch",
+      "sha256": "5c373a2b33c817f846fa82f1b0a965972ed3e2465dd8ea0f8c3d9ffc66e6b519",
+      "size": 1688
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d9e69021e358fbc1d1d9fc4a2f4dc0fcedd908a039ac534ee2b9b8f22856c919",
+      "from": "20261222T0700Z",
+      "name": "antigua-and-barbuda.search.from-d9e69021e358.patch",
+      "sha256": "d59bbfdcbcf4d0fdc59efcfe8ac5aef18f532955ac5fb11e83b6b60d05167a65",
+      "size": 686
+     }
+    ]
+   },
+   "region": "antigua-and-barbuda",
+   "release": "data-2026-12-23-r51280324267",
+   "sequenceNumber": 125160,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T07:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "78451b8653be7f24",
+ "region": "antigua-and-barbuda",
+ "schema": 1
+}
