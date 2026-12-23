@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T0700Z",
+   "built": "2026-12-23T08:17:57Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "el-salvador.1m.hxb",
+      "sha256": "e35a169da96257a4c65467125abf8f80098b42e0368bbc8a6e161ff4c49d1343",
+      "size": 9590718
+     },
+     {
+      "name": "el-salvador.route",
+      "sha256": "0828e64c9ceab9b05a1d651c8b6f2f6b12764dd511ab28c1df8ad66053b231ed",
+      "size": 3287864
+     },
+     {
+      "name": "el-salvador.areas",
+      "sha256": "beffa57422a662280ec043820168cc3f76e02106e378fa03ac8d9a2140c6f9d5",
+      "size": 41050
+     },
+     {
+      "name": "el-salvador.search",
+      "sha256": "7bc5c1db404fbeb6b2cb58159fc769a7583828d63b9639e0e26a130bc11df452",
+      "size": 3391275
+     },
+     {
+      "name": "el-salvador.coverage.geojson",
+      "sha256": "fd49adf38d4af8cb8779ef95c1105475cd3f9ae78cb714909498461ac9d2b1b6",
+      "size": 4515
+     }
+    ],
+    "name": "el-salvador.tar.zst",
+    "sha256": "b924c8b7ac835d14903bc45cab653be59ededc1dcd813ced69a5176684a8ec6d",
+    "size": 13513339
+   },
+   "epoch": "ae8aa2d89d42ad8e",
+   "epoch_started": "2026-12-18T18:09:59Z",
+   "files": {
+    "areas": {
+     "name": "el-salvador.areas",
+     "sha256": "beffa57422a662280ec043820168cc3f76e02106e378fa03ac8d9a2140c6f9d5",
+     "size": 41050
+    },
+    "hxb": {
+     "logical_sha256": "7da43d74bac39352ff55f006821c91ea1aa35fd991156aa82bf1ee6aa2d14c3b",
+     "name": "el-salvador.1m.hxb",
+     "sha256": "e35a169da96257a4c65467125abf8f80098b42e0368bbc8a6e161ff4c49d1343",
+     "size": 9590718
+    },
+    "route": {
+     "name": "el-salvador.route",
+     "sha256": "0828e64c9ceab9b05a1d651c8b6f2f6b12764dd511ab28c1df8ad66053b231ed",
+     "size": 3287864
+    },
+    "search": {
+     "name": "el-salvador.search",
+     "sha256": "7bc5c1db404fbeb6b2cb58159fc769a7583828d63b9639e0e26a130bc11df452",
+     "size": 3391275
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "14e956db657b716d570699b77063e6b96d057f49abbc742d86b5bcfbc5de6714",
+      "from": "20261222T0700Z",
+      "name": "el-salvador.areas.from-14e956db657b.patch",
+      "sha256": "15f05a075a8c7013720aacc766a9ff8afbcfa7dbf589784a9276cf4ed5237cbd",
+      "size": 544
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "873a3c143afaf31387122e96bf8637eb8629a8be18ca1ff309ef1cbb19744d05",
+      "from": "20261222T0700Z",
+      "name": "el-salvador.1m.from-873a3c143afa.patch",
+      "sha256": "4235923a088e5ca379ca05917eefeff0bd804d6ba3118ae4d8f63d17cc5a59bc",
+      "size": 182797
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "9ced46fe3933e0d73665405cac5582a910c3e1ba4ed02eb06557a810dab7b5e9",
+      "from": "20261222T0700Z",
+      "name": "el-salvador.route.from-9ced46fe3933.patch",
+      "sha256": "c1628a40646caea458d006872d743ad2d7efcd4b8721c79c89c33721ef1a77a4",
+      "size": 8378
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "a96bf00639011d46408cb02e45145abdc17e01bf9e96ad29f8e28c855f2773d9",
+      "from": "20261222T0700Z",
+      "name": "el-salvador.search.from-a96bf0063901.patch",
+      "sha256": "b81b42204e7c787d910261a75cc629f65db0bad6412bba3706b949fb2a987d63",
+      "size": 672
+     }
+    ]
+   },
+   "region": "el-salvador",
+   "release": "data-2026-12-23-r51280324267",
+   "sequenceNumber": 125160,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T07:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "ae8aa2d89d42ad8e",
+ "region": "el-salvador",
+ "schema": 1
+}
