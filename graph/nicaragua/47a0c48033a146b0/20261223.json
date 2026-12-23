@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T0700Z",
+   "built": "2026-12-23T08:16:28Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "nicaragua.1m.hxb",
+      "sha256": "bc011c0a9fe8b92a5b6d40b29851745132eab029360e8b7f5bc26dd3ea8b5d7f",
+      "size": 18020734
+     },
+     {
+      "name": "nicaragua.route",
+      "sha256": "f95d5ccd80240521345eba4853e1589d17ac9a3af0bc0e298adddd79b610829d",
+      "size": 3076152
+     },
+     {
+      "name": "nicaragua.areas",
+      "sha256": "4fa6cd1498c3389fbca46a3fa3a8e1d361eb42c815a7d95c8a3e582aabd05c70",
+      "size": 267385
+     },
+     {
+      "name": "nicaragua.search",
+      "sha256": "2227f287dd174af2e65fa12c1d72abb7d39f40cfc8aa2571f0c5dec344c8b0b1",
+      "size": 4646798
+     },
+     {
+      "name": "nicaragua.coverage.geojson",
+      "sha256": "fbb432e6835bf7cc6383dce59ea57130ab39f42d438a9b380eedeec6bf5b63b1",
+      "size": 8300
+     }
+    ],
+    "name": "nicaragua.tar.zst",
+    "sha256": "5c80a08b596af97e8a36d5c5f6dc5dcdfe400034d56fe2af60c106fe020b1338",
+    "size": 22521697
+   },
+   "epoch": "47a0c48033a146b0",
+   "epoch_started": "2026-12-18T18:09:14Z",
+   "files": {
+    "areas": {
+     "name": "nicaragua.areas",
+     "sha256": "4fa6cd1498c3389fbca46a3fa3a8e1d361eb42c815a7d95c8a3e582aabd05c70",
+     "size": 267385
+    },
+    "hxb": {
+     "logical_sha256": "8da3524bcfdd19867b1a4e2eaf8e6b151bf64bcbd7fadc6ee1f836eb7e70eac6",
+     "name": "nicaragua.1m.hxb",
+     "sha256": "bc011c0a9fe8b92a5b6d40b29851745132eab029360e8b7f5bc26dd3ea8b5d7f",
+     "size": 18020734
+    },
+    "route": {
+     "name": "nicaragua.route",
+     "sha256": "f95d5ccd80240521345eba4853e1589d17ac9a3af0bc0e298adddd79b610829d",
+     "size": 3076152
+    },
+    "search": {
+     "name": "nicaragua.search",
+     "sha256": "2227f287dd174af2e65fa12c1d72abb7d39f40cfc8aa2571f0c5dec344c8b0b1",
+     "size": 4646798
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "61466458b174b565206e495460f8b823ed6bedd8bfb82476eed7d5bff3e868da",
+      "from": "20261222T0700Z",
+      "name": "nicaragua.areas.from-61466458b174.patch",
+      "sha256": "66ee0b80cb23aa989149fd8cdc11119a52fc726c323929603551a6d01c67d779",
+      "size": 9059
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "86ad0d519c8da2567868fe7f1698b32876a5813ce2e324f35690fce7ca590265",
+      "from": "20261222T0700Z",
+      "name": "nicaragua.1m.from-86ad0d519c8d.patch",
+      "sha256": "5c76a559dd011d27ad7f44f550e74de6ccc964ec07f9e35fa2afb7fd14621c85",
+      "size": 1358979
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "7dcfeeae0264e28f936fe992a3318d609810f4dcbcd8c0ac1e45bc98ddbf54e6",
+      "from": "20261222T0700Z",
+      "name": "nicaragua.route.from-7dcfeeae0264.patch",
+      "sha256": "3ea620475db245931837a3e3cb0ec7169d7d8f348384e9d8e28601dcd73cf79f",
+      "size": 10609
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "9ed9b69d7562a70fca7d89faa27371096a584933d0f4953a318e96e85fb0387f",
+      "from": "20261222T0700Z",
+      "name": "nicaragua.search.from-9ed9b69d7562.patch",
+      "sha256": "9ffb626ffce2a328be5a487100703e91f53db14151f8ad8b852f9edfafc4948b",
+      "size": 967
+     }
+    ]
+   },
+   "region": "nicaragua",
+   "release": "data-2026-12-23-r51280324267",
+   "sequenceNumber": 125160,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T07:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "47a0c48033a146b0",
+ "region": "nicaragua",
+ "schema": 1
+}
