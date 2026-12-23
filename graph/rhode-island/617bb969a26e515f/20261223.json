@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T0700Z",
+   "built": "2026-12-23T08:16:41Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "rhode-island.1m.hxb",
+      "sha256": "4307f7c5572e7ce39bc44b41a1bddd4ad4536900d48fc98fa8193aaac5b9ca5a",
+      "size": 10455961
+     },
+     {
+      "name": "rhode-island.route",
+      "sha256": "4bb808d52d2675d34c20d65607f11e118d993696e9e6a9efaa17b148c9697f29",
+      "size": 3761952
+     },
+     {
+      "name": "rhode-island.areas",
+      "sha256": "114a3f17eb4893a0cb9a56ed2b22bd3b3fe418238ef93032f0ccc87db9dfb31a",
+      "size": 5966
+     },
+     {
+      "name": "rhode-island.search",
+      "sha256": "75d3744c885755a7b85e8669ad1997eba31e1b42c17ccc92f1a833024284e2b9",
+      "size": 3075445
+     },
+     {
+      "name": "rhode-island.coverage.geojson",
+      "sha256": "ba37a46f9cc178c97de69c2b8137681f1ea94e83569834a03d414bdf4947b517",
+      "size": 34299
+     }
+    ],
+    "name": "rhode-island.tar.zst",
+    "sha256": "bbdf089eac307b36e58d99a68288aeeeacd93f6c98a83e9f4aba10626487ff5b",
+    "size": 14511432
+   },
+   "epoch": "617bb969a26e515f",
+   "epoch_started": "2026-12-18T18:09:21Z",
+   "files": {
+    "areas": {
+     "name": "rhode-island.areas",
+     "sha256": "114a3f17eb4893a0cb9a56ed2b22bd3b3fe418238ef93032f0ccc87db9dfb31a",
+     "size": 5966
+    },
+    "hxb": {
+     "logical_sha256": "81a0b09b1df6792457c9b9592c15c1f505d3b1bce2a5c57c6d06abe0b4ae06c3",
+     "name": "rhode-island.1m.hxb",
+     "sha256": "4307f7c5572e7ce39bc44b41a1bddd4ad4536900d48fc98fa8193aaac5b9ca5a",
+     "size": 10455961
+    },
+    "route": {
+     "name": "rhode-island.route",
+     "sha256": "4bb808d52d2675d34c20d65607f11e118d993696e9e6a9efaa17b148c9697f29",
+     "size": 3761952
+    },
+    "search": {
+     "name": "rhode-island.search",
+     "sha256": "75d3744c885755a7b85e8669ad1997eba31e1b42c17ccc92f1a833024284e2b9",
+     "size": 3075445
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "29b3a70ee96c118eff4277d3e77f1a8ac3c9953ff574ee316f9bc84abfdfcb15",
+      "from": "20261222T0700Z",
+      "name": "rhode-island.areas.from-29b3a70ee96c.patch",
+      "sha256": "411b923a768abeb105fd9815e5d5d165439c2bb67e155f3e3e2e24ac0d87f455",
+      "size": 140
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "54b1542dcc59db753b6b06a8f1eb6d373c25ee63d5b577ec79b325382a653f53",
+      "from": "20261222T0700Z",
+      "name": "rhode-island.1m.from-54b1542dcc59.patch",
+      "sha256": "9c167cff3c30c41e2b95414aeae9d0b2d7a4b4139bfcee661966e3eea421bb14",
+      "size": 277349
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "684bb3111de544cbe58aadf4fafbde6968dae7ace979db88860d74018fc9d13c",
+      "from": "20261222T0700Z",
+      "name": "rhode-island.route.from-684bb3111de5.patch",
+      "sha256": "37b15c591b914e4979a1f887131abbbb66572ac349f55f87cd5d2d2733141bde",
+      "size": 38167
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "26ebe231f02e654dc1cd87ab13260ccaba7c70af3e236672b527651dc3f8608e",
+      "from": "20261222T0700Z",
+      "name": "rhode-island.search.from-26ebe231f02e.patch",
+      "sha256": "2af5045225910c5fc2df0ae97cf11243749968f4f6af0734d4d2a45b1e9e1866",
+      "size": 816
+     }
+    ]
+   },
+   "region": "rhode-island",
+   "release": "data-2026-12-23-r51280324267",
+   "sequenceNumber": 125160,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T07:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "617bb969a26e515f",
+ "region": "rhode-island",
+ "schema": 1
+}
