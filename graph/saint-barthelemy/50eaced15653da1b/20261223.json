@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T0700Z",
+   "built": "2026-12-23T08:22:22Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "saint-barthelemy.1m.hxb",
+      "sha256": "59f6212a8a87bc907c2f00131573ee9c7cc77cf612aa0a533289b9ae2c1a2967",
+      "size": 373590
+     },
+     {
+      "name": "saint-barthelemy.route",
+      "sha256": "eb97d356e5e14468fda2d7a55df149f1947fbbcd6a6059d10ccaa3a853ab1f45",
+      "size": 46992
+     },
+     {
+      "name": "saint-barthelemy.areas",
+      "sha256": "07f708f293de19419255ab3c4a03c0333b6ad739233c6302240d607ec2e599ff",
+      "size": 599
+     },
+     {
+      "name": "saint-barthelemy.search",
+      "sha256": "a3129e96ca9894d5785fb256930565cd64b8f698e248523a17c0730b25b1822a",
+      "size": 163448
+     },
+     {
+      "name": "saint-barthelemy.coverage.geojson",
+      "sha256": "206d3d5e8531d56368785d6f823c6a3be9d9f5aa40369f783f843bfa43a3c275",
+      "size": 1225
+     }
+    ],
+    "name": "saint-barthelemy.tar.zst",
+    "sha256": "e788285ac8106bb1ccb57859dd91a3679bc044673048f0baa5be2b63e82730dc",
+    "size": 497394
+   },
+   "epoch": "50eaced15653da1b",
+   "epoch_started": "2026-12-18T18:11:52Z",
+   "files": {
+    "areas": {
+     "name": "saint-barthelemy.areas",
+     "sha256": "07f708f293de19419255ab3c4a03c0333b6ad739233c6302240d607ec2e599ff",
+     "size": 599
+    },
+    "hxb": {
+     "logical_sha256": "ffb4432cb5670cba923f3b1f4e1e5863a85c919b5eed86826cf9e83a20e81438",
+     "name": "saint-barthelemy.1m.hxb",
+     "sha256": "59f6212a8a87bc907c2f00131573ee9c7cc77cf612aa0a533289b9ae2c1a2967",
+     "size": 373590
+    },
+    "route": {
+     "name": "saint-barthelemy.route",
+     "sha256": "eb97d356e5e14468fda2d7a55df149f1947fbbcd6a6059d10ccaa3a853ab1f45",
+     "size": 46992
+    },
+    "search": {
+     "name": "saint-barthelemy.search",
+     "sha256": "a3129e96ca9894d5785fb256930565cd64b8f698e248523a17c0730b25b1822a",
+     "size": 163448
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "e21a8f2f58ba1b4b50dfba7228c987a3cfd4b2bace0c1897abb5533759778971",
+      "from": "20261222T0700Z",
+      "name": "saint-barthelemy.areas.from-e21a8f2f58ba.patch",
+      "sha256": "38d179027eb31952e5f11000a2cf4c0ace846ef5448db22e4b49e3039b9862df",
+      "size": 120
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "aa019e2d577daeb12ff95bc04f0b46af7cd6b02f8f58c9df99f3d63693edee27",
+      "from": "20261222T0700Z",
+      "name": "saint-barthelemy.1m.from-aa019e2d577d.patch",
+      "sha256": "f510b45fe38994c6235a7fde911046288f0cb27ebc537487b11c648b0973aa4c",
+      "size": 4632
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "9188db9fbec8ab80f67317b77de016766fa78bac86c003b54f116f43563014a7",
+      "from": "20261222T0700Z",
+      "name": "saint-barthelemy.route.from-9188db9fbec8.patch",
+      "sha256": "fbba88595e2750a18e0623a4876c3a1a811551383cd575f11c4ecd94e42f8b7e",
+      "size": 1468
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "28543e87ed14aafca6d54976748ef85f2494a7ddc9332b77afb1b71596d8f98f",
+      "from": "20261222T0700Z",
+      "name": "saint-barthelemy.search.from-28543e87ed14.patch",
+      "sha256": "63a3333562c6247205d1a095165805e712e25b8926f3b7a4fc4ae8ae836b754c",
+      "size": 597
+     }
+    ]
+   },
+   "region": "saint-barthelemy",
+   "release": "data-2026-12-23-r51280324267",
+   "sequenceNumber": 125160,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T07:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "50eaced15653da1b",
+ "region": "saint-barthelemy",
+ "schema": 1
+}
