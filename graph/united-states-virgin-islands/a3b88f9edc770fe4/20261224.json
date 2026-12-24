@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T09:29:06Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "united-states-virgin-islands.1m.hxb",
+      "sha256": "d7f1343347bd414f9d51e36ee0c86832024bcef2ee87dfa277bd281e8cc6d784",
+      "size": 879325
+     },
+     {
+      "name": "united-states-virgin-islands.route",
+      "sha256": "45723863852422cb1355d40e4f719f1e8e327c0287477f6f117e7c1b68f8e6f5",
+      "size": 243632
+     },
+     {
+      "name": "united-states-virgin-islands.areas",
+      "sha256": "c67cabdf0073e579ea707339dc86cf37c1e9997d3fe13c31ad52f8b10165b541",
+      "size": 527
+     },
+     {
+      "name": "united-states-virgin-islands.search",
+      "sha256": "a71886d3663e9fc60e0216f7bd671ff7aa673d2c1ce1c0136c4efe82c52c334b",
+      "size": 285441
+     },
+     {
+      "name": "united-states-virgin-islands.coverage.geojson",
+      "sha256": "014ad03f663c470ef4b50b7388382b6a504f18b53af80efb2638dfccaecf33db",
+      "size": 3185
+     }
+    ],
+    "name": "united-states-virgin-islands.tar.zst",
+    "sha256": "463a9539bce7a90944a8213b085cc0572d22bef27129b228ac7d7b75dddd2614",
+    "size": 1188363
+   },
+   "epoch": "a3b88f9edc770fe4",
+   "epoch_started": "2026-12-18T18:11:15Z",
+   "files": {
+    "areas": {
+     "name": "united-states-virgin-islands.areas",
+     "sha256": "c67cabdf0073e579ea707339dc86cf37c1e9997d3fe13c31ad52f8b10165b541",
+     "size": 527
+    },
+    "hxb": {
+     "logical_sha256": "e3e8154b9ad80c8968380dad971f0f93ad1fa3f91281c7a27d4807d57142082b",
+     "name": "united-states-virgin-islands.1m.hxb",
+     "sha256": "d7f1343347bd414f9d51e36ee0c86832024bcef2ee87dfa277bd281e8cc6d784",
+     "size": 879325
+    },
+    "route": {
+     "name": "united-states-virgin-islands.route",
+     "sha256": "45723863852422cb1355d40e4f719f1e8e327c0287477f6f117e7c1b68f8e6f5",
+     "size": 243632
+    },
+    "search": {
+     "name": "united-states-virgin-islands.search",
+     "sha256": "a71886d3663e9fc60e0216f7bd671ff7aa673d2c1ce1c0136c4efe82c52c334b",
+     "size": 285441
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "222b9c610bf4d5ca7ae421b11022de3580bde85f381e91bf8c6a365dc48ed1aa",
+      "from": "20261223T0700Z",
+      "name": "united-states-virgin-islands.areas.from-222b9c610bf4.patch",
+      "sha256": "d24ac5d8462f3d54dff3e6f503b05915608017d4cf345adb06245d6de11d2336",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "dfd7c90d677a2156f1548e51773538bdb90e1d8cd3cbd824b4ff785511602e38",
+      "from": "20261223T0700Z",
+      "name": "united-states-virgin-islands.1m.from-dfd7c90d677a.patch",
+      "sha256": "f50cb4c62be352aeb36b8c3fdfc4a4594757d139ae0f6638f1766355737d3197",
+      "size": 64410
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "9517f9ec22b648544131da5a1d6760e60093577680324935643b6dc833eeb617",
+      "from": "20261223T0700Z",
+      "name": "united-states-virgin-islands.route.from-9517f9ec22b6.patch",
+      "sha256": "5e28a05be220222d527e7619aa0bcfb766b36d680a034b40d8d68be14a277c0f",
+      "size": 2314
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "548969c2567343f29fef8a99fd2cb4cb50019f68b7295de9a026eae31364867a",
+      "from": "20261223T0700Z",
+      "name": "united-states-virgin-islands.search.from-548969c25673.patch",
+      "sha256": "731b773ff81e707722a02de865b0f87ddb9f353ea76a73dd9b7491eedb85fd44",
+      "size": 798
+     }
+    ]
+   },
+   "region": "united-states-virgin-islands",
+   "release": "data-2026-12-24-r51549582765",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "a3b88f9edc770fe4",
+ "region": "united-states-virgin-islands",
+ "schema": 1
+}
