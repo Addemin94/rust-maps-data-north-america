@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T09:04:05Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "northwest-territories.1m.hxb",
+      "sha256": "12a6f31a9944411d03aa20b28739ba352165a3fad645465e2c6bedada1d5ce17",
+      "size": 99317626
+     },
+     {
+      "name": "northwest-territories.route",
+      "sha256": "d21ba8a3207c553207434a034633dbbcc0f1b80d4922d0c0e816ba524dff67d6",
+      "size": 348112
+     },
+     {
+      "name": "northwest-territories.areas",
+      "sha256": "9502fcb06ac2cf037ce9eac2cf9b2b1e0e0b230fba735c032fe859156cc7db44",
+      "size": 3578
+     },
+     {
+      "name": "northwest-territories.search",
+      "sha256": "f25ef851a0be383fe68b4390542ff4a1a1c6dde70d4b304bf372982bd344f5ed",
+      "size": 469842
+     },
+     {
+      "name": "northwest-territories.coverage.geojson",
+      "sha256": "58658170db5abe5b3e146f8d248560bcbd41dcab85ea579314c489134904adf2",
+      "size": 3134
+     }
+    ],
+    "name": "northwest-territories.tar.zst",
+    "sha256": "ad6bf3fd9f1a1a8516bd1ca7c52330c5157299dc0cea805240705912f80b279b",
+    "size": 99531853
+   },
+   "epoch": "04cd0d2c6fac9973",
+   "epoch_started": "2026-12-18T17:57:39Z",
+   "files": {
+    "areas": {
+     "name": "northwest-territories.areas",
+     "sha256": "9502fcb06ac2cf037ce9eac2cf9b2b1e0e0b230fba735c032fe859156cc7db44",
+     "size": 3578
+    },
+    "hxb": {
+     "logical_sha256": "6f3a43fe1dd15d7261a209f6c539666c904a7931543b1435652bc5defffeb84f",
+     "name": "northwest-territories.1m.hxb",
+     "sha256": "12a6f31a9944411d03aa20b28739ba352165a3fad645465e2c6bedada1d5ce17",
+     "size": 99317626
+    },
+    "route": {
+     "name": "northwest-territories.route",
+     "sha256": "d21ba8a3207c553207434a034633dbbcc0f1b80d4922d0c0e816ba524dff67d6",
+     "size": 348112
+    },
+    "search": {
+     "name": "northwest-territories.search",
+     "sha256": "f25ef851a0be383fe68b4390542ff4a1a1c6dde70d4b304bf372982bd344f5ed",
+     "size": 469842
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "b34e6ffa8e84e189a517ed0638883c46b9a1fa2aa262cfeafcbca0f517b1791c",
+      "from": "20261223T0700Z",
+      "name": "northwest-territories.areas.from-b34e6ffa8e84.patch",
+      "sha256": "49a685b4a06ab4256749191944894238a5065f92bed6ad1d7dd790236a96f13c",
+      "size": 117
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "9a5200a1e74ab44d8b0fc4993c763230e93d3c420f79b42bec8298cd1c4eee44",
+      "from": "20261223T0700Z",
+      "name": "northwest-territories.1m.from-9a5200a1e74a.patch",
+      "sha256": "5a4ae44d92272be8398a9a9cfab05d3e0e226f59cea69a2128c79bbe8e0bd218",
+      "size": 4932
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "8cb5a210bf30a1457eca031b4961ebd030c97dd1600d4c0cf5a9858d6ffb0123",
+      "from": "20261223T0700Z",
+      "name": "northwest-territories.route.from-8cb5a210bf30.patch",
+      "sha256": "6b8cb5d4dcfc12527b2c4bc835d59b223c22786d267de25ea3755c5e291f4cb7",
+      "size": 1682
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d07a8a494a475646c811a7b7edd6b58f5abe374aa8603d6a3b58044a15a63a0d",
+      "from": "20261223T0700Z",
+      "name": "northwest-territories.search.from-d07a8a494a47.patch",
+      "sha256": "858fe10f4f70ae0a3b59276c2df57aa97880fa9f1dfa79acf3a2f4328479e446",
+      "size": 601
+     }
+    ]
+   },
+   "region": "northwest-territories",
+   "release": "data-2026-12-24-r51549582765",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "04cd0d2c6fac9973",
+ "region": "northwest-territories",
+ "schema": 1
+}
