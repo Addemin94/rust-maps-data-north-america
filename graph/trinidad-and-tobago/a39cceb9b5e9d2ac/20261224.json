@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T09:28:01Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "trinidad-and-tobago.1m.hxb",
+      "sha256": "4b407c97298765cb7cd9a9881ce865a468c10a02983015c590beff0b3a3471f8",
+      "size": 5202726
+     },
+     {
+      "name": "trinidad-and-tobago.route",
+      "sha256": "e661f6de7a911383982d62d31e5405882e42455c2af468423236ef9bbca02913",
+      "size": 1168272
+     },
+     {
+      "name": "trinidad-and-tobago.areas",
+      "sha256": "c36bb8dc04d563ceb7a80e1edb7266a24b977347c7f554e226a2bdfc44e6d169",
+      "size": 1645
+     },
+     {
+      "name": "trinidad-and-tobago.search",
+      "sha256": "ab2e2c25704f35f975fd182301aa4c4dd976a45cf2d498949710a2d3acb410c5",
+      "size": 6014521
+     },
+     {
+      "name": "trinidad-and-tobago.coverage.geojson",
+      "sha256": "d62bdde3276dcc91994d59831b6e319f44a368f4772eb0ae163497fcd678a82a",
+      "size": 940
+     }
+    ],
+    "name": "trinidad-and-tobago.tar.zst",
+    "sha256": "fbee8c8d626833aff3848fe93a41197515e76fa632f21b0c02251b33ce8b283f",
+    "size": 9429047
+   },
+   "epoch": "a39cceb9b5e9d2ac",
+   "epoch_started": "2026-12-18T18:10:45Z",
+   "files": {
+    "areas": {
+     "name": "trinidad-and-tobago.areas",
+     "sha256": "c36bb8dc04d563ceb7a80e1edb7266a24b977347c7f554e226a2bdfc44e6d169",
+     "size": 1645
+    },
+    "hxb": {
+     "logical_sha256": "0f50a56f8dbb9fd26b580d9ede5f768e32ded901467cdd26c1e860e5684efc18",
+     "name": "trinidad-and-tobago.1m.hxb",
+     "sha256": "4b407c97298765cb7cd9a9881ce865a468c10a02983015c590beff0b3a3471f8",
+     "size": 5202726
+    },
+    "route": {
+     "name": "trinidad-and-tobago.route",
+     "sha256": "e661f6de7a911383982d62d31e5405882e42455c2af468423236ef9bbca02913",
+     "size": 1168272
+    },
+    "search": {
+     "name": "trinidad-and-tobago.search",
+     "sha256": "ab2e2c25704f35f975fd182301aa4c4dd976a45cf2d498949710a2d3acb410c5",
+     "size": 6014521
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d7206f9b8d718ecc627c567dbdab8b6ef8616ef23fd81f3501180471db98c911",
+      "from": "20261223T0700Z",
+      "name": "trinidad-and-tobago.areas.from-d7206f9b8d71.patch",
+      "sha256": "625a83ae71140ac4874421ea81beb9b56f9e038e43d12b2f540298152a73302c",
+      "size": 133
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c1b7330beb3dcc33659900d1018c265c489d5ae3c533229212ea9221e6ddc633",
+      "from": "20261223T0700Z",
+      "name": "trinidad-and-tobago.1m.from-c1b7330beb3d.patch",
+      "sha256": "9b8aa02dfb084e43c1b39cd2941b06f6830cf617949ca9b7d289e450a8941d97",
+      "size": 268805
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "5b0e2c48ac38086594ff2cdf0805bf965a8d6646e6e218a616def4f0a0e07673",
+      "from": "20261223T0700Z",
+      "name": "trinidad-and-tobago.route.from-5b0e2c48ac38.patch",
+      "sha256": "079a29e62d4bde8749cb4ea775de71c1d2b7cf240ec8d3df1a05a746b0af96a8",
+      "size": 14861
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "7871f34611a30419b795d01f1e4e68ea9f54a15e4dc0b2a1f89134ec3ccb6e22",
+      "from": "20261223T0700Z",
+      "name": "trinidad-and-tobago.search.from-7871f34611a3.patch",
+      "sha256": "c16c9d419cc1edf0f4ba11b714b552c3e19c0ca54959bf055c73bd381a1bfd51",
+      "size": 1433
+     }
+    ]
+   },
+   "region": "trinidad-and-tobago",
+   "release": "data-2026-12-24-r51549582765",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "a39cceb9b5e9d2ac",
+ "region": "trinidad-and-tobago",
+ "schema": 1
+}
