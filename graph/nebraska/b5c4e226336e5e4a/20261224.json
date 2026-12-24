@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T09:21:38Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "nebraska.1m.hxb",
+      "sha256": "2a28c3da89c4bf8fed772c4227f28ccec0b88ce099d357ed0753fad8e159301b",
+      "size": 25739312
+     },
+     {
+      "name": "nebraska.route",
+      "sha256": "d7795b820e2097bd5f8e5338108e0cf75f79e1899fbbb84664d99dbe98493a5c",
+      "size": 19345000
+     },
+     {
+      "name": "nebraska.areas",
+      "sha256": "8a4c7bc5a65d5eb5a6ff2c3f48e9f05f614312cdf4ebb305b4c3553bb397d2fe",
+      "size": 46724
+     },
+     {
+      "name": "nebraska.search",
+      "sha256": "004e152e48ca5764f50edbc2f98a592489a6b032ce9a572001d6bf1998fd317e",
+      "size": 7442123
+     },
+     {
+      "name": "nebraska.coverage.geojson",
+      "sha256": "dfc401f39938d80130f69b86b9113fd0d729a1224e8393a35bd359f2d228c337",
+      "size": 48120
+     }
+    ],
+    "name": "nebraska.tar.zst",
+    "sha256": "1522c9cfcc87605f7a58774d7ec9f97ec5418b35fe7c37ff7035da416ca631d0",
+    "size": 43949620
+   },
+   "epoch": "b5c4e226336e5e4a",
+   "epoch_started": "2026-12-18T18:07:50Z",
+   "files": {
+    "areas": {
+     "name": "nebraska.areas",
+     "sha256": "8a4c7bc5a65d5eb5a6ff2c3f48e9f05f614312cdf4ebb305b4c3553bb397d2fe",
+     "size": 46724
+    },
+    "hxb": {
+     "logical_sha256": "69e89532e8e506c500a8d6f344f702e975caba916ea6769a6c97092bc5865138",
+     "name": "nebraska.1m.hxb",
+     "sha256": "2a28c3da89c4bf8fed772c4227f28ccec0b88ce099d357ed0753fad8e159301b",
+     "size": 25739312
+    },
+    "route": {
+     "name": "nebraska.route",
+     "sha256": "d7795b820e2097bd5f8e5338108e0cf75f79e1899fbbb84664d99dbe98493a5c",
+     "size": 19345000
+    },
+    "search": {
+     "name": "nebraska.search",
+     "sha256": "004e152e48ca5764f50edbc2f98a592489a6b032ce9a572001d6bf1998fd317e",
+     "size": 7442123
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "0e70ab3552794b5b825018e92d06e435d7574e0cab1b40054742462e9265d4b7",
+      "from": "20261223T0700Z",
+      "name": "nebraska.areas.from-0e70ab355279.patch",
+      "sha256": "e2de0523cd532c8faad67b55eb33625f7abad01f18f2a778724836b9091c28fd",
+      "size": 200
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "9ca21c242a75eda1e3937957be08510e62303122eb81020d68f2ed5042702502",
+      "from": "20261223T0700Z",
+      "name": "nebraska.1m.from-9ca21c242a75.patch",
+      "sha256": "089bba2252e578aeefa32075fbd2608ee9aac706ea3c661557777cbad4f32baa",
+      "size": 738039
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "260b6c60e236eeaa4d8d9281ca354a61457297b064ea0c503eaa249a6dfe3485",
+      "from": "20261223T0700Z",
+      "name": "nebraska.route.from-260b6c60e236.patch",
+      "sha256": "3abc38c8fd2f518c3353b6a2bd3e797abbe14653d19e3b9ee64d186751351fa3",
+      "size": 562068
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "1caa46ec37297c1230c4a185499e7266745fbeceeb3085a15c590bb3378b8b36",
+      "from": "20261223T0700Z",
+      "name": "nebraska.search.from-1caa46ec3729.patch",
+      "sha256": "dfdef4d0635cd839b8eb046909d29765009dd3c8a7f6d52a7bd54c3e51f5957c",
+      "size": 1651
+     }
+    ]
+   },
+   "region": "nebraska",
+   "release": "data-2026-12-24-r51549582765",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "b5c4e226336e5e4a",
+ "region": "nebraska",
+ "schema": 1
+}
