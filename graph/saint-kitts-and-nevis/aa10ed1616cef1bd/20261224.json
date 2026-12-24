@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T09:30:20Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "saint-kitts-and-nevis.1m.hxb",
+      "sha256": "07f0ba01237409691ef4f3f492c72693cacebb307659331324953be4e3b35477",
+      "size": 531336
+     },
+     {
+      "name": "saint-kitts-and-nevis.route",
+      "sha256": "f62b340792530a60388835d3e6b030f62a1837c5b7ecb6d5e3a06eb5b0d50375",
+      "size": 122568
+     },
+     {
+      "name": "saint-kitts-and-nevis.areas",
+      "sha256": "0204b89d357018fea7920487b19dedb9aef80a243b6f79534a522af744799ad2",
+      "size": 1092
+     },
+     {
+      "name": "saint-kitts-and-nevis.search",
+      "sha256": "a81e5f6a96a246a04e1457db42079595c61ac13eb02cfcd5faccd533c4a6d346",
+      "size": 173507
+     },
+     {
+      "name": "saint-kitts-and-nevis.coverage.geojson",
+      "sha256": "d9c42f2c1461c3f4b9fa5ede74fc9cd956360417cc2d9613bc7ed52eebfb69fa",
+      "size": 1349
+     }
+    ],
+    "name": "saint-kitts-and-nevis.tar.zst",
+    "sha256": "5c9460acf2dbd0db3bc877bd090d19a1e82d30d89076824e1e162995637c821c",
+    "size": 702316
+   },
+   "epoch": "aa10ed1616cef1bd",
+   "epoch_started": "2026-12-18T18:11:31Z",
+   "files": {
+    "areas": {
+     "name": "saint-kitts-and-nevis.areas",
+     "sha256": "0204b89d357018fea7920487b19dedb9aef80a243b6f79534a522af744799ad2",
+     "size": 1092
+    },
+    "hxb": {
+     "logical_sha256": "7fa1022655ccb9e158318254cbb52d83cd1aa45f4c32ed615dd8b2372a5cb222",
+     "name": "saint-kitts-and-nevis.1m.hxb",
+     "sha256": "07f0ba01237409691ef4f3f492c72693cacebb307659331324953be4e3b35477",
+     "size": 531336
+    },
+    "route": {
+     "name": "saint-kitts-and-nevis.route",
+     "sha256": "f62b340792530a60388835d3e6b030f62a1837c5b7ecb6d5e3a06eb5b0d50375",
+     "size": 122568
+    },
+    "search": {
+     "name": "saint-kitts-and-nevis.search",
+     "sha256": "a81e5f6a96a246a04e1457db42079595c61ac13eb02cfcd5faccd533c4a6d346",
+     "size": 173507
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "97382ffc111227318b3e0aca37b3db0f4c9e8b5a6212ed50797d6a406f07dd19",
+      "from": "20261223T0700Z",
+      "name": "saint-kitts-and-nevis.areas.from-97382ffc1112.patch",
+      "sha256": "6a5c971da63d0634b5c01aa81598570a1568355206012d8d7619795e7c8d7e30",
+      "size": 120
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "3ac8cea08da663561baa463606f8f22750ec6b3b380160edaff51adf64eb0a8d",
+      "from": "20261223T0700Z",
+      "name": "saint-kitts-and-nevis.1m.from-3ac8cea08da6.patch",
+      "sha256": "226da4f0e3d764da15175d1dfe5ac3ecb21522ab9c4ba9e9a8b8197671a13774",
+      "size": 31795
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "873b0a5a475df7ab176c7425d7c4df3eaf9488e75b85b897ff4ac10fece9caa2",
+      "from": "20261223T0700Z",
+      "name": "saint-kitts-and-nevis.route.from-873b0a5a475d.patch",
+      "sha256": "42d36ea8bc9b841d885d5561792ef8c32f584cfe3e11350debdf01565821a46b",
+      "size": 1625
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "489287723861bd9d924b3c41c2d753c9680c9bbf33b54805586634d8bcbf9a00",
+      "from": "20261223T0700Z",
+      "name": "saint-kitts-and-nevis.search.from-489287723861.patch",
+      "sha256": "024aefbd062f2ab4eec759287d161dc9f5e37530663826d923acc78bd3986afe",
+      "size": 590
+     }
+    ]
+   },
+   "region": "saint-kitts-and-nevis",
+   "release": "data-2026-12-24-r51549582765",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "aa10ed1616cef1bd",
+ "region": "saint-kitts-and-nevis",
+ "schema": 1
+}
