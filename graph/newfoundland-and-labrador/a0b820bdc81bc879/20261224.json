@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T09:12:46Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "newfoundland-and-labrador.1m.hxb",
+      "sha256": "10af9bd3352540117aaf8c3c87dce4d7dd703917b6682d5e22ede58a5869347d",
+      "size": 71582044
+     },
+     {
+      "name": "newfoundland-and-labrador.route",
+      "sha256": "845fd63bc0ef925409aa204e6b4d4fc18f21d581f22114258e724194f5ec8502",
+      "size": 2757328
+     },
+     {
+      "name": "newfoundland-and-labrador.areas",
+      "sha256": "ac4c61bddfb373aafe4324be4c79c1661587d2a2d024df1072715a577e3a9675",
+      "size": 20748
+     },
+     {
+      "name": "newfoundland-and-labrador.search",
+      "sha256": "a31556802cff50c67ac3299a1009540b03d85fe99516a98857f1a0c831b322f6",
+      "size": 3175896
+     },
+     {
+      "name": "newfoundland-and-labrador.coverage.geojson",
+      "sha256": "da7cd330997d53b539f543e5035793edbeb67609a51c2d253be2e7fbf1742941",
+      "size": 2406
+     }
+    ],
+    "name": "newfoundland-and-labrador.tar.zst",
+    "sha256": "b78c2cc0b2b141d6c24060987dac7fcc74690ebbe5108eb1c61a87c1cb9b970e",
+    "size": 74777782
+   },
+   "epoch": "a0b820bdc81bc879",
+   "epoch_started": "2026-12-18T18:02:56Z",
+   "files": {
+    "areas": {
+     "name": "newfoundland-and-labrador.areas",
+     "sha256": "ac4c61bddfb373aafe4324be4c79c1661587d2a2d024df1072715a577e3a9675",
+     "size": 20748
+    },
+    "hxb": {
+     "logical_sha256": "be1eb3878a002720003812eb902c61e2a6bd456b0b7289aa811ea6e2ceab84a8",
+     "name": "newfoundland-and-labrador.1m.hxb",
+     "sha256": "10af9bd3352540117aaf8c3c87dce4d7dd703917b6682d5e22ede58a5869347d",
+     "size": 71582044
+    },
+    "route": {
+     "name": "newfoundland-and-labrador.route",
+     "sha256": "845fd63bc0ef925409aa204e6b4d4fc18f21d581f22114258e724194f5ec8502",
+     "size": 2757328
+    },
+    "search": {
+     "name": "newfoundland-and-labrador.search",
+     "sha256": "a31556802cff50c67ac3299a1009540b03d85fe99516a98857f1a0c831b322f6",
+     "size": 3175896
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f2a5f857bc172da1a6ecf505373461df05b29a32d9064726e36bed4870cba658",
+      "from": "20261223T0700Z",
+      "name": "newfoundland-and-labrador.areas.from-f2a5f857bc17.patch",
+      "sha256": "0899487d819c23b6be49615853fe797ff6f3f6c6a4cbe85e11d14af8f39a1115",
+      "size": 328
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "51a16356f76afe4a3867733eeb29a7007267a32a4be96272a7ddddf021c5528c",
+      "from": "20261223T0700Z",
+      "name": "newfoundland-and-labrador.1m.from-51a16356f76a.patch",
+      "sha256": "ac414765727dd419a5521df5021ad191463bc7e6f36f04c40d54c9e5d592e8e0",
+      "size": 259109
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "e731e1ec1d11e1e6b1ac1febc2b12f2f0f5532b74031621b41594e95e486e60f",
+      "from": "20261223T0700Z",
+      "name": "newfoundland-and-labrador.route.from-e731e1ec1d11.patch",
+      "sha256": "5403a9b75abe953fe6d52f1a8edef3fdf957df2c1eb49556cb19fece82b539f8",
+      "size": 16725
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "47fffd10e9043e879931e0425512c73c6128deda800e0e3fe642095c562e474a",
+      "from": "20261223T0700Z",
+      "name": "newfoundland-and-labrador.search.from-47fffd10e904.patch",
+      "sha256": "98d80b052596769430242858238cf781995e3c63babe682aa7e20e570356b5bc",
+      "size": 1186
+     }
+    ]
+   },
+   "region": "newfoundland-and-labrador",
+   "release": "data-2026-12-24-r51549582765",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "a0b820bdc81bc879",
+ "region": "newfoundland-and-labrador",
+ "schema": 1
+}
