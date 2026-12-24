@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T08:58:11Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "texas.1m.hxb",
+      "sha256": "8e5866d06e444624cc2af97d4b6d53ffeb5cd601fac6b9142a529df542375ebb",
+      "size": 187832501
+     },
+     {
+      "name": "texas.route",
+      "sha256": "00b9a1b29cab01e4a9377eec0b8bd9cd6c4bc1ed8d66a03189d00946fd267e4f",
+      "size": 148423280
+     },
+     {
+      "name": "texas.areas",
+      "sha256": "0a60a5d1bbcdf8ac96e7027f890ad377c74d449fea068e2b65ef4502893883e1",
+      "size": 92460
+     },
+     {
+      "name": "texas.search",
+      "sha256": "7757158d945f957f37b9a2d898ac7a3769f7e264be9c33cfcb2059589bbb5d33",
+      "size": 76807022
+     },
+     {
+      "name": "texas.coverage.geojson",
+      "sha256": "9210170c9575dd48f5bb31727e3c84db2c595bd9903038c92a399737fbeb819d",
+      "size": 5344
+     }
+    ],
+    "name": "texas.tar.zst",
+    "sha256": "655c362f06fb48a8c2490058ec628f0f2b0c763702ee606b543ce4fa0e893298",
+    "size": 320217246
+   },
+   "epoch": "2cc24e79961b4deb",
+   "epoch_started": "2026-12-18T17:55:31Z",
+   "files": {
+    "areas": {
+     "name": "texas.areas",
+     "sha256": "0a60a5d1bbcdf8ac96e7027f890ad377c74d449fea068e2b65ef4502893883e1",
+     "size": 92460
+    },
+    "hxb": {
+     "logical_sha256": "3b4c764dcaf58d84cf76e6bf9b145b453d068c672ed336c91d0931ded5075a25",
+     "name": "texas.1m.hxb",
+     "sha256": "8e5866d06e444624cc2af97d4b6d53ffeb5cd601fac6b9142a529df542375ebb",
+     "size": 187832501
+    },
+    "route": {
+     "name": "texas.route",
+     "sha256": "00b9a1b29cab01e4a9377eec0b8bd9cd6c4bc1ed8d66a03189d00946fd267e4f",
+     "size": 148423280
+    },
+    "search": {
+     "name": "texas.search",
+     "sha256": "7757158d945f957f37b9a2d898ac7a3769f7e264be9c33cfcb2059589bbb5d33",
+     "size": 76807022
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "3098c105fef2fafa6bd242e0c9ddfe00c0c5de34a2f781d81ce91cd9ea386b8f",
+      "from": "20261223T0700Z",
+      "name": "texas.areas.from-3098c105fef2.patch",
+      "sha256": "21acd547a409cd4b5d81064ea3bb5ad9c70ec700df0038e50f9ae650de298c6d",
+      "size": 2764
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "d97b54e0fc5fae41355d000ebc6b97ecb7a4e192235406abb3770cb397bae432",
+      "from": "20261223T0700Z",
+      "name": "texas.1m.from-d97b54e0fc5f.patch",
+      "sha256": "afd1e90495d0315b22c770d67af66ebbfadc0fb3b5aee0bd2f250f5f43ae4ef2",
+      "size": 7305496
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "67bdc86f971d4472ca43c9297e7604fed8aa7548d9b7f54954ffb1cc2f31f917",
+      "from": "20261223T0700Z",
+      "name": "texas.route.from-67bdc86f971d.patch",
+      "sha256": "3669efefb81b1f012934997e4db504eea172b0a568b5690239c9770fa85e0ede",
+      "size": 743599
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "54c32394bc249adb0980f8c0f6e1abdf5a8fe09f614e626974f3ba783b6e21f0",
+      "from": "20261223T0700Z",
+      "name": "texas.search.from-54c32394bc24.patch",
+      "sha256": "2a331508aaaac0984c63bb5ec056c0971c6d65ee4e87ae83bd17042acaa1d4ce",
+      "size": 28141
+     }
+    ]
+   },
+   "region": "texas",
+   "release": "data-2026-12-24-r51549582765",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "2cc24e79961b4deb",
+ "region": "texas",
+ "schema": 1
+}
