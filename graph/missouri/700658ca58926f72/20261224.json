@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T09:16:18Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "missouri.1m.hxb",
+      "sha256": "e89395325d6f7a6258586f5cc5b9a7318debb884a90a47dc3376fbb68f875b53",
+      "size": 53919086
+     },
+     {
+      "name": "missouri.route",
+      "sha256": "cb5f4be4238b9f5834a4d8da1a1665de227e9ec9adf31c8fc88c96c0dd0c6af5",
+      "size": 43402168
+     },
+     {
+      "name": "missouri.areas",
+      "sha256": "d93f3be5c886a71a6178aa1fafdbb6719b96327abf8d7962ff43d7a7cb6a4f40",
+      "size": 62373
+     },
+     {
+      "name": "missouri.search",
+      "sha256": "3394aca6bb2231deb28d9b89be8cb5896316e2975d9c31cda21100572fb0f0ba",
+      "size": 23549045
+     },
+     {
+      "name": "missouri.coverage.geojson",
+      "sha256": "2bc3c8e74a1853333ed4896582f291e72c36800c6f17841a66ecacc394c3f47a",
+      "size": 48928
+     }
+    ],
+    "name": "missouri.tar.zst",
+    "sha256": "b2453c5b2ca1b1287b0e6df237e00a4c72a1949754f29090c1cff73d67808e68",
+    "size": 95747855
+   },
+   "epoch": "700658ca58926f72",
+   "epoch_started": "2026-12-18T18:05:13Z",
+   "files": {
+    "areas": {
+     "name": "missouri.areas",
+     "sha256": "d93f3be5c886a71a6178aa1fafdbb6719b96327abf8d7962ff43d7a7cb6a4f40",
+     "size": 62373
+    },
+    "hxb": {
+     "logical_sha256": "9da64363dbdb927eeefdf0cdcbe61444f1325af06a60c5f0df344f7f6133d263",
+     "name": "missouri.1m.hxb",
+     "sha256": "e89395325d6f7a6258586f5cc5b9a7318debb884a90a47dc3376fbb68f875b53",
+     "size": 53919086
+    },
+    "route": {
+     "name": "missouri.route",
+     "sha256": "cb5f4be4238b9f5834a4d8da1a1665de227e9ec9adf31c8fc88c96c0dd0c6af5",
+     "size": 43402168
+    },
+    "search": {
+     "name": "missouri.search",
+     "sha256": "3394aca6bb2231deb28d9b89be8cb5896316e2975d9c31cda21100572fb0f0ba",
+     "size": 23549045
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "7ee790c6ca828dffe55c7aca03dfdd2232063c7ec28d1c189b7dee1a3347d32c",
+      "from": "20261223T0700Z",
+      "name": "missouri.areas.from-7ee790c6ca82.patch",
+      "sha256": "486ee7b7a1580e6143bedaefca4ace272ae03e9ee88bfc40665b45249d6cbec8",
+      "size": 237
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "e415902dc26c575d1116f6f90889d07fd582cabb1600cd606fd7df807b81e2c1",
+      "from": "20261223T0700Z",
+      "name": "missouri.1m.from-e415902dc26c.patch",
+      "sha256": "c93180f7ca7ff9428e51060588da9792903018521fba496c754394b7fd9d97f7",
+      "size": 2120429
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "632f9eda8daa1afdce6e3e8a3c51f738bbeca3de1cd95e7a24aadf83f4c7746a",
+      "from": "20261223T0700Z",
+      "name": "missouri.route.from-632f9eda8daa.patch",
+      "sha256": "c1734b827f8167a0464ce10c80b4f7f7a552bf498c8482163e665c30d531c6fe",
+      "size": 188341
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e36b693f98ce08bf315e9a2b4bf115445a6fc4ac678df9348fa2d6bfe89db573",
+      "from": "20261223T0700Z",
+      "name": "missouri.search.from-e36b693f98ce.patch",
+      "sha256": "1d497f2bf3c8766d31ce3bbd04a68522a5a9e69b0564702c022ac17b0a702de6",
+      "size": 3545
+     }
+    ]
+   },
+   "region": "missouri",
+   "release": "data-2026-12-24-r51549582765",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "700658ca58926f72",
+ "region": "missouri",
+ "schema": 1
+}
