@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T09:12:18Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "massachusetts.1m.hxb",
+      "sha256": "7a2d6e7c246d3f42675c83eca5b3e8b70e1dffde6b9580f9b174651d7c8b0a1f",
+      "size": 64425334
+     },
+     {
+      "name": "massachusetts.route",
+      "sha256": "452523d154402b19e3e1e516ee8543652d94255c4d25c46a48d1eabf84e2edb3",
+      "size": 32347920
+     },
+     {
+      "name": "massachusetts.areas",
+      "sha256": "435204692cd90b4b1aa470622374004e774451c953f0a2d153ee076ed3df226a",
+      "size": 28171
+     },
+     {
+      "name": "massachusetts.search",
+      "sha256": "3ab30fc0b04b6d778e3ba8bf5441c983d98c5b5ec1db86162dfabc23c079017b",
+      "size": 36683065
+     },
+     {
+      "name": "massachusetts.coverage.geojson",
+      "sha256": "ed99eef70e2becf735549b5f6d39d72ede3f7874db93b0cc58bd563114b00d8b",
+      "size": 49863
+     }
+    ],
+    "name": "massachusetts.tar.zst",
+    "sha256": "8da940aaa075a35da20bad2324284f30993fc7593fc314e80627afcfcdba06e8",
+    "size": 105228290
+   },
+   "epoch": "66bd30115e98eec4",
+   "epoch_started": "2026-12-18T18:01:51Z",
+   "files": {
+    "areas": {
+     "name": "massachusetts.areas",
+     "sha256": "435204692cd90b4b1aa470622374004e774451c953f0a2d153ee076ed3df226a",
+     "size": 28171
+    },
+    "hxb": {
+     "logical_sha256": "44550e0128d90998ff6460a772f6f122f98d73898c2a782c2aec410701d86030",
+     "name": "massachusetts.1m.hxb",
+     "sha256": "7a2d6e7c246d3f42675c83eca5b3e8b70e1dffde6b9580f9b174651d7c8b0a1f",
+     "size": 64425334
+    },
+    "route": {
+     "name": "massachusetts.route",
+     "sha256": "452523d154402b19e3e1e516ee8543652d94255c4d25c46a48d1eabf84e2edb3",
+     "size": 32347920
+    },
+    "search": {
+     "name": "massachusetts.search",
+     "sha256": "3ab30fc0b04b6d778e3ba8bf5441c983d98c5b5ec1db86162dfabc23c079017b",
+     "size": 36683065
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "c5edc85409edc72b61d6f27a697e643930e1a3101514a97c7093d92bea70b218",
+      "from": "20261223T0700Z",
+      "name": "massachusetts.areas.from-c5edc85409ed.patch",
+      "sha256": "df7e35e947912af833fafe1e0b46941278efff9d364b5a5e6834f4eefec361b2",
+      "size": 195
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "cf46b66644c979b0279693584781e2194a0dc04975df11a8b380195c1b7fa3dd",
+      "from": "20261223T0700Z",
+      "name": "massachusetts.1m.from-cf46b66644c9.patch",
+      "sha256": "010f8882d7b71e5f769858eb19f0274daa72c6e3711862d5f1f0f6ea79cfa516",
+      "size": 2816136
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "df42cd3367d101a135fad7d301a03995848c0ac89b3f5710a69ccc227eb5c16d",
+      "from": "20261223T0700Z",
+      "name": "massachusetts.route.from-df42cd3367d1.patch",
+      "sha256": "927b47e58abf7f89cc81809743f38febb3a91b40c12eae5895881ba1a6f0388a",
+      "size": 263991
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e16772f9010147aadcadfcda7b4d0bfe3f41e1fd1911229954bf8c56d4aeb2a4",
+      "from": "20261223T0700Z",
+      "name": "massachusetts.search.from-e16772f90101.patch",
+      "sha256": "22058c2e145d8167ba27c88b11f7237d70852b1d038d5a16f727f64252cf3724",
+      "size": 11140
+     }
+    ]
+   },
+   "region": "massachusetts",
+   "release": "data-2026-12-24-r51549582765",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "66bd30115e98eec4",
+ "region": "massachusetts",
+ "schema": 1
+}
