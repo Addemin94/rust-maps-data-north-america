@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T08:58:21Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "ontario.1m.hxb",
+      "sha256": "86708452f7af6fa31313e9f6d6fabb9897baf0e0c72c7723cb6853735711d4a4",
+      "size": 246322597
+     },
+     {
+      "name": "ontario.route",
+      "sha256": "6ffe2574dad56a9692da49c5f927cc58d344513b10e5e7b71b1c5818f9cfaed2",
+      "size": 59621224
+     },
+     {
+      "name": "ontario.areas",
+      "sha256": "a06904189c58d637a403d6f51d85e7cba2b659573f1bf54eafa6ddb645d40d78",
+      "size": 95868
+     },
+     {
+      "name": "ontario.search",
+      "sha256": "889ca9b836226a4c10250e85a5652fec77d37818d5fd7f3625bdf3bb18492708",
+      "size": 58774914
+     },
+     {
+      "name": "ontario.coverage.geojson",
+      "sha256": "c269a45c5c9cd250b30f0d6fa0cc520000c2294a28896788414cddcc111323be",
+      "size": 6482
+     }
+    ],
+    "name": "ontario.tar.zst",
+    "sha256": "3ee3d5963346e37163f91b4d9fcf24be13c1f3c53cd7dba5213d79020b5f0db5",
+    "size": 318070318
+   },
+   "epoch": "0197061e7034cd20",
+   "epoch_started": "2026-12-18T17:54:44Z",
+   "files": {
+    "areas": {
+     "name": "ontario.areas",
+     "sha256": "a06904189c58d637a403d6f51d85e7cba2b659573f1bf54eafa6ddb645d40d78",
+     "size": 95868
+    },
+    "hxb": {
+     "logical_sha256": "165e5739cb99ac330fcb871eca901e190d79010f1ff9d0d4cf071b269b73549c",
+     "name": "ontario.1m.hxb",
+     "sha256": "86708452f7af6fa31313e9f6d6fabb9897baf0e0c72c7723cb6853735711d4a4",
+     "size": 246322597
+    },
+    "route": {
+     "name": "ontario.route",
+     "sha256": "6ffe2574dad56a9692da49c5f927cc58d344513b10e5e7b71b1c5818f9cfaed2",
+     "size": 59621224
+    },
+    "search": {
+     "name": "ontario.search",
+     "sha256": "889ca9b836226a4c10250e85a5652fec77d37818d5fd7f3625bdf3bb18492708",
+     "size": 58774914
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "eab0d2e9d7116ec5eebdef10350b2c08ae2345b5a1c5f627a16725ad3d8fcf87",
+      "from": "20261223T0700Z",
+      "name": "ontario.areas.from-eab0d2e9d711.patch",
+      "sha256": "ec1338c9e4d65cc4b6c83ac5eadac1df4e6bbaa67418c09bc41b902b1ae146e7",
+      "size": 2345
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "d9f9c98158523370fb8a68b2af9b51ea20aa79eacf1ecb0ab4d56d55e7461fe4",
+      "from": "20261223T0700Z",
+      "name": "ontario.1m.from-d9f9c9815852.patch",
+      "sha256": "8efd8e45c3881facaa7f08509c254fef8580625149e30f52ac6eed877157863f",
+      "size": 8314617
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "39d9924f857fa41172174010f0ef18251a07209d97766180dcf07342282481be",
+      "from": "20261223T0700Z",
+      "name": "ontario.route.from-39d9924f857f.patch",
+      "sha256": "8779d712d8595c9b1746eb2c22147d8d213b0befa9f3fbddb0ce060755cb1707",
+      "size": 250847
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "79118a52c2d1c1e1d7adbef35f85d3d8134e9f45928c2be5f50e2d47d90126ea",
+      "from": "20261223T0700Z",
+      "name": "ontario.search.from-79118a52c2d1.patch",
+      "sha256": "9a4b94b61dd032515753682609002639cd9a38485378deb1ab39a86b95b8d1e3",
+      "size": 11952
+     }
+    ]
+   },
+   "region": "ontario",
+   "release": "data-2026-12-24-r51549582765",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "0197061e7034cd20",
+ "region": "ontario",
+ "schema": 1
+}
