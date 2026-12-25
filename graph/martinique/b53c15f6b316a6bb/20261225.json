@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T0800Z",
+   "built": "2026-12-25T09:32:52Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "martinique.1m.hxb",
+      "sha256": "a77ac0c5a18b0b11b26a95bb23dc26ec8c434f7ed8cfeeec3d07b1d7477197b5",
+      "size": 4575978
+     },
+     {
+      "name": "martinique.route",
+      "sha256": "0a7e32891f4b2f0d1406737647b14248844a4774db951cc5024a088ed06b0759",
+      "size": 957136
+     },
+     {
+      "name": "martinique.areas",
+      "sha256": "8e1b9986de9cd397a47629f4ca53434de655bf5d358cfbff815409d4d2a89d40",
+      "size": 8024
+     },
+     {
+      "name": "martinique.search",
+      "sha256": "cdcc22ef47838280ca90777faddf0864e9609e1493effbdb71aaa7c2518d01bd",
+      "size": 1775996
+     },
+     {
+      "name": "martinique.coverage.geojson",
+      "sha256": "e436b4a252cd3c23d6ed5933d954c6e7dffea8714fe12cb8d821d193bfff9ed6",
+      "size": 1493
+     }
+    ],
+    "name": "martinique.tar.zst",
+    "sha256": "962956b924e3180a912f42fe5735e2566a27e1c1928d6a77bb5b50470c134ba9",
+    "size": 6176010
+   },
+   "epoch": "b53c15f6b316a6bb",
+   "epoch_started": "2026-12-18T18:10:14Z",
+   "files": {
+    "areas": {
+     "name": "martinique.areas",
+     "sha256": "8e1b9986de9cd397a47629f4ca53434de655bf5d358cfbff815409d4d2a89d40",
+     "size": 8024
+    },
+    "hxb": {
+     "logical_sha256": "efa268c223b947a330c8f3d9ca23fdf6fb4bc5f499c8562e51061553ae5851fb",
+     "name": "martinique.1m.hxb",
+     "sha256": "a77ac0c5a18b0b11b26a95bb23dc26ec8c434f7ed8cfeeec3d07b1d7477197b5",
+     "size": 4575978
+    },
+    "route": {
+     "name": "martinique.route",
+     "sha256": "0a7e32891f4b2f0d1406737647b14248844a4774db951cc5024a088ed06b0759",
+     "size": 957136
+    },
+    "search": {
+     "name": "martinique.search",
+     "sha256": "cdcc22ef47838280ca90777faddf0864e9609e1493effbdb71aaa7c2518d01bd",
+     "size": 1775996
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "bec894845964887f2f5b78dcf92cf0c1bcd17be293f7ef4a37f00a020c35e210",
+      "from": "20261224T0800Z",
+      "name": "martinique.areas.from-bec894845964.patch",
+      "sha256": "fe25c3aba341429beed9578b16122b971d7855060b4af4fea806449172f7211b",
+      "size": 125
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "a0ae5cc4d6bf77f0736095ad1318d9cf7cfb76fb440a0a5236af4a1b67bcd106",
+      "from": "20261224T0800Z",
+      "name": "martinique.1m.from-a0ae5cc4d6bf.patch",
+      "sha256": "37f0da9b33cbfef64136278eb62710596ea4d99bf11f65720148cea0f94f4b8b",
+      "size": 90126
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "e15ac91cb89d8afbf83ad1476ebcdb5c3491cdcf1070e8d15717035288dd33cc",
+      "from": "20261224T0800Z",
+      "name": "martinique.route.from-e15ac91cb89d.patch",
+      "sha256": "3209f196eb0e4d27f7b7a52f28faefc49fc718e718482e85917d61be435b1e23",
+      "size": 1739
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "9a289ffdc199dfd69727cb91dcd657ac110a06166e003bf7144298c64c627a10",
+      "from": "20261224T0800Z",
+      "name": "martinique.search.from-9a289ffdc199.patch",
+      "sha256": "44a89e4a54f815e5dca82f9ddb4ca145b43b26b65a41b2cabaa2b0b1249c0e0e",
+      "size": 653
+     }
+    ]
+   },
+   "region": "martinique",
+   "release": "data-2026-12-25-r51759352267",
+   "sequenceNumber": 125209,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T08:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "b53c15f6b316a6bb",
+ "region": "martinique",
+ "schema": 1
+}
