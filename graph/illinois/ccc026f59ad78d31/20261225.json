@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T0800Z",
+   "built": "2026-12-25T09:10:43Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "illinois.1m.hxb",
+      "sha256": "243378d58203ed0bdb23e1f5463a6d6ee7deeccf1f3312e0465579f399587187",
+      "size": 96159338
+     },
+     {
+      "name": "illinois.route",
+      "sha256": "c552c705d7db80968ffb94452e26347bde2d8caf27f239a62638e8bd1e1b75e8",
+      "size": 87230552
+     },
+     {
+      "name": "illinois.areas",
+      "sha256": "2ce56b826db1aa48e056d2cb10e3c58852b11f4687400aa7cef154a59fed2615",
+      "size": 107198
+     },
+     {
+      "name": "illinois.search",
+      "sha256": "f027bb725202e4be3dc0733bf6a6d10c90be2fe5be11e7a526ea800ab53a5553",
+      "size": 34793085
+     },
+     {
+      "name": "illinois.coverage.geojson",
+      "sha256": "c97cddc567c0b6ecb6bd4b5db5f446afa7430039a395aee68ed305593a825a99",
+      "size": 7354
+     }
+    ],
+    "name": "illinois.tar.zst",
+    "sha256": "48eec3809db3ed9dd4c035465c94a77f65e074eaecc3779eb20de3e368877da5",
+    "size": 174361772
+   },
+   "epoch": "ccc026f59ad78d31",
+   "epoch_started": "2026-12-18T17:58:53Z",
+   "files": {
+    "areas": {
+     "name": "illinois.areas",
+     "sha256": "2ce56b826db1aa48e056d2cb10e3c58852b11f4687400aa7cef154a59fed2615",
+     "size": 107198
+    },
+    "hxb": {
+     "logical_sha256": "b28f2ee31e49b364741c66a895841fbb67f62d3bf5a6e166238b7d41c7139379",
+     "name": "illinois.1m.hxb",
+     "sha256": "243378d58203ed0bdb23e1f5463a6d6ee7deeccf1f3312e0465579f399587187",
+     "size": 96159338
+    },
+    "route": {
+     "name": "illinois.route",
+     "sha256": "c552c705d7db80968ffb94452e26347bde2d8caf27f239a62638e8bd1e1b75e8",
+     "size": 87230552
+    },
+    "search": {
+     "name": "illinois.search",
+     "sha256": "f027bb725202e4be3dc0733bf6a6d10c90be2fe5be11e7a526ea800ab53a5553",
+     "size": 34793085
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "a836f3468847c55ce8e2155991417a7ef2bd2ea13bcd787a5fd2d5d8c677bc2e",
+      "from": "20261224T0800Z",
+      "name": "illinois.areas.from-a836f3468847.patch",
+      "sha256": "55549197f6f430d43f551bbcc40d3dea12edb25eff783adadf2a725fd360cc96",
+      "size": 223
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "a9385a9dd9e3c8e955b190e136abe421594cef3d1395a58617b094073133538e",
+      "from": "20261224T0800Z",
+      "name": "illinois.1m.from-a9385a9dd9e3.patch",
+      "sha256": "7b4ec15dbc799b2859263cfa15e7fe5f9184ce3f303ab6eb3a5f9f16798bd524",
+      "size": 2864442
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "1b42aac5cfb72e89d4afb2368f71d2ac1a8f1464a904dee8fa00fc36a5e40fca",
+      "from": "20261224T0800Z",
+      "name": "illinois.route.from-1b42aac5cfb7.patch",
+      "sha256": "0005ca097254cba87857b7e086c2153401d4672f573e0c5fcb2361a650390684",
+      "size": 3411653
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "ddbe0ce8a84c1fbf0be066d528e80e16cf4b474a71cc9909f7abc11477232687",
+      "from": "20261224T0800Z",
+      "name": "illinois.search.from-ddbe0ce8a84c.patch",
+      "sha256": "05751ff679c16bd15ef681a274934d80afb283805573aa50ca995f1a3977907a",
+      "size": 7950
+     }
+    ]
+   },
+   "region": "illinois",
+   "release": "data-2026-12-25-r51759352267",
+   "sequenceNumber": 125209,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T08:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "ccc026f59ad78d31",
+ "region": "illinois",
+ "schema": 1
+}
