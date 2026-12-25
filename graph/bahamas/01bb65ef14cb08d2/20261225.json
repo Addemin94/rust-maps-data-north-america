@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T0800Z",
+   "built": "2026-12-25T09:33:38Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "bahamas.1m.hxb",
+      "sha256": "847903619a90354aef7cf31c101e7f7ee61c492526c6113afa30d387691c1a7c",
+      "size": 3589363
+     },
+     {
+      "name": "bahamas.route",
+      "sha256": "fd40bf5db4b08f727837753a1667ad703ef86e23c6fed3d6d99b463a43c8bcaf",
+      "size": 907712
+     },
+     {
+      "name": "bahamas.areas",
+      "sha256": "2bfce58e094121343c9ef2df4195f7b1502ca356cfb2f209f22d5be4c08b5ace",
+      "size": 2736
+     },
+     {
+      "name": "bahamas.search",
+      "sha256": "1d65fc5444bf7f98084bce7fde3dc0eebd3a73f74710793f31a5365e8c4f4fb8",
+      "size": 726482
+     },
+     {
+      "name": "bahamas.coverage.geojson",
+      "sha256": "636bcd73c170eef36888781e256d7996e0887189a6863ec05d911b207079aa4f",
+      "size": 1534
+     }
+    ],
+    "name": "bahamas.tar.zst",
+    "sha256": "843e639f2532fb79d9a7de95690ddf1ac89ad16faa34e7aba837e63e2d3b806f",
+    "size": 4628956
+   },
+   "epoch": "01bb65ef14cb08d2",
+   "epoch_started": "2026-12-18T18:10:44Z",
+   "files": {
+    "areas": {
+     "name": "bahamas.areas",
+     "sha256": "2bfce58e094121343c9ef2df4195f7b1502ca356cfb2f209f22d5be4c08b5ace",
+     "size": 2736
+    },
+    "hxb": {
+     "logical_sha256": "ec4cca5490af305bc5b2deccf478f2033f8edd5619615ae6def9807e9fd7b5bf",
+     "name": "bahamas.1m.hxb",
+     "sha256": "847903619a90354aef7cf31c101e7f7ee61c492526c6113afa30d387691c1a7c",
+     "size": 3589363
+    },
+    "route": {
+     "name": "bahamas.route",
+     "sha256": "fd40bf5db4b08f727837753a1667ad703ef86e23c6fed3d6d99b463a43c8bcaf",
+     "size": 907712
+    },
+    "search": {
+     "name": "bahamas.search",
+     "sha256": "1d65fc5444bf7f98084bce7fde3dc0eebd3a73f74710793f31a5365e8c4f4fb8",
+     "size": 726482
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f67663c5ca66cb5b2f02d143d7e5ffba222a5636f5203aa9f7a07053eb27961a",
+      "from": "20261224T0800Z",
+      "name": "bahamas.areas.from-f67663c5ca66.patch",
+      "sha256": "e1e8a0a24ea42e7d09c0463bd2f18b66134d63c1812dc73c65eab2992f9a17f8",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "49c0cb8132b522cd77a2f082c77634f0eee7e88d3acb208e95a33e343376a3e5",
+      "from": "20261224T0800Z",
+      "name": "bahamas.1m.from-49c0cb8132b5.patch",
+      "sha256": "f0f69a0b62aea84ac5d15b5c090ae74c42ee953933610d496d7306d67943db1e",
+      "size": 149012
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "db100b28358f3d2db1543bbaed7eda7499035156efa8c0a656e45164ae2fa110",
+      "from": "20261224T0800Z",
+      "name": "bahamas.route.from-db100b28358f.patch",
+      "sha256": "6e21fd854d906519be65bf5b604fde35e7678a1d6ef068dcdec911a4e4be0362",
+      "size": 3376
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "a9e02af88f3d0588ca8e4d1141680be7d91b6400eb8d4ddb9a4683ff9843a10f",
+      "from": "20261224T0800Z",
+      "name": "bahamas.search.from-a9e02af88f3d.patch",
+      "sha256": "9e97ae4f871d534a1c2e4098ad2a750475798f5fd86d85e360a799673227fdc7",
+      "size": 653
+     }
+    ]
+   },
+   "region": "bahamas",
+   "release": "data-2026-12-25-r51759352267",
+   "sequenceNumber": 125209,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T08:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "01bb65ef14cb08d2",
+ "region": "bahamas",
+ "schema": 1
+}
