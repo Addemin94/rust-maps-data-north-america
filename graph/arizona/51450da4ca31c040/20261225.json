@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T0800Z",
+   "built": "2026-12-25T09:17:02Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "arizona.1m.hxb",
+      "sha256": "29fbfff7d67500fe59e7e3977e3084b6b8df469810768c77d7a8a88e5eb53788",
+      "size": 81880811
+     },
+     {
+      "name": "arizona.route",
+      "sha256": "099e09cb54a9f5982c37afeaf0c85d3b84fd135f079bfa28626539970a6cc158",
+      "size": 42352480
+     },
+     {
+      "name": "arizona.areas",
+      "sha256": "4fc840005304d35b8374ac24a640250ebd5d04090f7ef9785a0585a8224e446a",
+      "size": 16431
+     },
+     {
+      "name": "arizona.search",
+      "sha256": "11d93339efa467a41023e253faa41b3d60babebc2adc6d7b18d7037564890bef",
+      "size": 35227735
+     },
+     {
+      "name": "arizona.coverage.geojson",
+      "sha256": "e745e34ef753c0445453895b871d57eb099e5433623d0df99c7badd7cc52ff11",
+      "size": 51876
+     }
+    ],
+    "name": "arizona.tar.zst",
+    "sha256": "e691cfa32e67f9109c81ab258cdea7c14492b2ced6bd5bc456fae518a60db418",
+    "size": 129115102
+   },
+   "epoch": "51450da4ca31c040",
+   "epoch_started": "2026-12-18T18:03:12Z",
+   "files": {
+    "areas": {
+     "name": "arizona.areas",
+     "sha256": "4fc840005304d35b8374ac24a640250ebd5d04090f7ef9785a0585a8224e446a",
+     "size": 16431
+    },
+    "hxb": {
+     "logical_sha256": "e24eeedf2a76b019e03e4ff6a093c609511c7c6a8b33721cbc13732339f7a46b",
+     "name": "arizona.1m.hxb",
+     "sha256": "29fbfff7d67500fe59e7e3977e3084b6b8df469810768c77d7a8a88e5eb53788",
+     "size": 81880811
+    },
+    "route": {
+     "name": "arizona.route",
+     "sha256": "099e09cb54a9f5982c37afeaf0c85d3b84fd135f079bfa28626539970a6cc158",
+     "size": 42352480
+    },
+    "search": {
+     "name": "arizona.search",
+     "sha256": "11d93339efa467a41023e253faa41b3d60babebc2adc6d7b18d7037564890bef",
+     "size": 35227735
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "e769340ecdbc8bf6c5916b749fed06039c208c480f423655fe827b9b3236b513",
+      "from": "20261224T0800Z",
+      "name": "arizona.areas.from-e769340ecdbc.patch",
+      "sha256": "b171a3b8fb391580f2bab6d3498d580699368e762086afd23fe188069e2e922c",
+      "size": 547
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "152c7ac9bb7325fc71e0231167b9c687c1899876f929406091577ea95a9651c1",
+      "from": "20261224T0800Z",
+      "name": "arizona.1m.from-152c7ac9bb73.patch",
+      "sha256": "00649c7b41d895a1a6264fa3e04cfa960502a8f910c2c488f10238f1674901fa",
+      "size": 1560229
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "28285462a2dceeae2a69bdcab22e6cbc29c0c5f4713cdf3a7b99ed80491fe6ad",
+      "from": "20261224T0800Z",
+      "name": "arizona.route.from-28285462a2dc.patch",
+      "sha256": "5cc2d367a21abac1fabec04dfa9f16811cd94960c91f670a2e4e3944fc54b08f",
+      "size": 104560
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "befb1b1ef2a5603c3297aa8221668b501657e12a961bf40e5ca578e88c673e7f",
+      "from": "20261224T0800Z",
+      "name": "arizona.search.from-befb1b1ef2a5.patch",
+      "sha256": "a4306206a7f35f6b4f1f7e4b70f891d26c11a606750c7cc97e958875b9524597",
+      "size": 18318
+     }
+    ]
+   },
+   "region": "arizona",
+   "release": "data-2026-12-25-r51759352267",
+   "sequenceNumber": 125209,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T08:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "51450da4ca31c040",
+ "region": "arizona",
+ "schema": 1
+}
