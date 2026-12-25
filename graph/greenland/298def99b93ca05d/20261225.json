@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T0800Z",
+   "built": "2026-12-25T09:32:08Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "greenland.1m.hxb",
+      "sha256": "4feba8063a6cfebec9d990b19af02dce3db027411931716781d55ecd22be48d5",
+      "size": 7789781
+     },
+     {
+      "name": "greenland.route",
+      "sha256": "ca30630c6f8a0a6b296e119f1e20a00178f81281a10bcd741d6f86d6115cd909",
+      "size": 208192
+     },
+     {
+      "name": "greenland.areas",
+      "sha256": "6054773cb1db0179c690e971d2415855cbfe92634032beca64f46e9b6069c943",
+      "size": 582
+     },
+     {
+      "name": "greenland.search",
+      "sha256": "b9b22ae287fb1c172705c132c2ea18675ab2fd232cdee3e2e20acc1fc49aa992",
+      "size": 1321887
+     },
+     {
+      "name": "greenland.coverage.geojson",
+      "sha256": "c8ec50d148671721cff514559f6969e12f64406b0f7da8d3b6416b5385bb7678",
+      "size": 48834
+     }
+    ],
+    "name": "greenland.tar.zst",
+    "sha256": "cd2efda867b96ec7fe935ea3eef324dcd4aca3bd159d42f1202515bb75148aa4",
+    "size": 8650198
+   },
+   "epoch": "298def99b93ca05d",
+   "epoch_started": "2026-12-21T15:47:47Z",
+   "files": {
+    "areas": {
+     "name": "greenland.areas",
+     "sha256": "6054773cb1db0179c690e971d2415855cbfe92634032beca64f46e9b6069c943",
+     "size": 582
+    },
+    "hxb": {
+     "logical_sha256": "2a243ef9507d4cf2ea5e58e765aba905627eed42e0227fea95d0b1ae432f09ef",
+     "name": "greenland.1m.hxb",
+     "sha256": "4feba8063a6cfebec9d990b19af02dce3db027411931716781d55ecd22be48d5",
+     "size": 7789781
+    },
+    "route": {
+     "name": "greenland.route",
+     "sha256": "ca30630c6f8a0a6b296e119f1e20a00178f81281a10bcd741d6f86d6115cd909",
+     "size": 208192
+    },
+    "search": {
+     "name": "greenland.search",
+     "sha256": "b9b22ae287fb1c172705c132c2ea18675ab2fd232cdee3e2e20acc1fc49aa992",
+     "size": 1321887
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "2302d6385ec2617f9aefdf5c6e6ae35ae789ba092863d31d56a0d86e7136c091",
+      "from": "20261224T0800Z",
+      "name": "greenland.areas.from-2302d6385ec2.patch",
+      "sha256": "ca817c1c13b9ab495d7650eb3b86ac11fea4096f4c169b9495d3825a65578677",
+      "size": 130
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f72d545cd78705a82c54c98440701c78837b94dabbabba2b121507c7a4d14d16",
+      "from": "20261224T0800Z",
+      "name": "greenland.1m.from-f72d545cd787.patch",
+      "sha256": "f6795e91cc9e0d050681e2001a05416895f011865c26743c9d642e91816c65ea",
+      "size": 340593
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "b21dabcb6c3870a43e56636b5948789348c8568cb7a6d281dab002d988d17f64",
+      "from": "20261224T0800Z",
+      "name": "greenland.route.from-b21dabcb6c38.patch",
+      "sha256": "ae5345731483318c7b56835e876004aa600ea23944d36ead99f3a4e232804ffb",
+      "size": 1907
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "4c7f97d86c56295748157a99a79f1957b68328336aed50409d4dde81a33032ab",
+      "from": "20261224T0800Z",
+      "name": "greenland.search.from-4c7f97d86c56.patch",
+      "sha256": "6491f5ff697d2d016a79eecbb7f1ee473066aa483fb785527424563a17fa8df0",
+      "size": 1374
+     }
+    ]
+   },
+   "region": "greenland",
+   "release": "data-2026-12-25-r51759352267",
+   "sequenceNumber": 125209,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T08:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "298def99b93ca05d",
+ "region": "greenland",
+ "schema": 1
+}
