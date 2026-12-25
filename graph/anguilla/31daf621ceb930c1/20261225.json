@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T0800Z",
+   "built": "2026-12-25T09:36:32Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "anguilla.1m.hxb",
+      "sha256": "762e4440ab082ebbc00dc71e92589520bd8e60fb801684354a91b6887868fcc5",
+      "size": 307990
+     },
+     {
+      "name": "anguilla.route",
+      "sha256": "4a8542bcf0f8a0f18f8420863dfec187d04f522b4d76bb23ef01efd29feb1983",
+      "size": 52360
+     },
+     {
+      "name": "anguilla.areas",
+      "sha256": "aa2c7ab16d60d63816210a02302a6712ae16acd1b01a17bc47ec0bcad9ae6185",
+      "size": 198
+     },
+     {
+      "name": "anguilla.search",
+      "sha256": "92457bdbb25b90b9608ea3973e5273c83d7cae5e25034679e1b0f93d36ae9dd1",
+      "size": 43816
+     },
+     {
+      "name": "anguilla.coverage.geojson",
+      "sha256": "f504d5a162f2f7eba8c374a14c436be3de2239993d3d5d2080450b31500d1ca3",
+      "size": 1085
+     }
+    ],
+    "name": "anguilla.tar.zst",
+    "sha256": "1446554754243ad4a13fb6ad4cf32bf18d3eed6256a920a1565d8eb50f8ed2b8",
+    "size": 364827
+   },
+   "epoch": "31daf621ceb930c1",
+   "epoch_started": "2026-12-18T18:11:49Z",
+   "files": {
+    "areas": {
+     "name": "anguilla.areas",
+     "sha256": "aa2c7ab16d60d63816210a02302a6712ae16acd1b01a17bc47ec0bcad9ae6185",
+     "size": 198
+    },
+    "hxb": {
+     "logical_sha256": "575f15087433a7a80f68a452ec88a07f47092b51c10c8bea9e094cadab61a117",
+     "name": "anguilla.1m.hxb",
+     "sha256": "762e4440ab082ebbc00dc71e92589520bd8e60fb801684354a91b6887868fcc5",
+     "size": 307990
+    },
+    "route": {
+     "name": "anguilla.route",
+     "sha256": "4a8542bcf0f8a0f18f8420863dfec187d04f522b4d76bb23ef01efd29feb1983",
+     "size": 52360
+    },
+    "search": {
+     "name": "anguilla.search",
+     "sha256": "92457bdbb25b90b9608ea3973e5273c83d7cae5e25034679e1b0f93d36ae9dd1",
+     "size": 43816
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d7465b166abf5020e15d9c60419456abc6682c614f4b363f1b843c25dc3fc2c6",
+      "from": "20261224T0800Z",
+      "name": "anguilla.areas.from-d7465b166abf.patch",
+      "sha256": "79e5440689a3f4ae196fbb8bfe9c5e23d875be2305bb4c768fbffa3476dcdd83",
+      "size": 116
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c0fe77447a7a4414d60a7c1d2d76b5c26cc4ec275a070abd458458c0b0273c7b",
+      "from": "20261224T0800Z",
+      "name": "anguilla.1m.from-c0fe77447a7a.patch",
+      "sha256": "bf1d8ea5df81d68ec77cbee429d7ac39f2e06fc17ac5c6dbfbe913e4c1129fcb",
+      "size": 36127
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "80af2eef3eac38ac7711c8331c4a0c8311d0057e4a2a5a66d658ed044c9a0a50",
+      "from": "20261224T0800Z",
+      "name": "anguilla.route.from-80af2eef3eac.patch",
+      "sha256": "a26ac274ce0fe13c078db4d3b735889ffe49dbb5c589b739ea9ae4948e5af806",
+      "size": 1477
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "10d2f0e73918282339a1abb2e17682d27f977ba52eaccb13ba456c8447d03259",
+      "from": "20261224T0800Z",
+      "name": "anguilla.search.from-10d2f0e73918.patch",
+      "sha256": "53330cd3bf6a9e665fde3d4862353f43c2f32da7c2a436394fc5c4a5b89c6c72",
+      "size": 581
+     }
+    ]
+   },
+   "region": "anguilla",
+   "release": "data-2026-12-25-r51759352267",
+   "sequenceNumber": 125209,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T08:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "31daf621ceb930c1",
+ "region": "anguilla",
+ "schema": 1
+}
