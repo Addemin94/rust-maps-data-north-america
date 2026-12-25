@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T0800Z",
+   "built": "2026-12-25T09:24:22Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "new-mexico.1m.hxb",
+      "sha256": "d25c50b9b7c9e92323a40559bbd1bba8c94f54d8b582bc3f576f66dff3a25b1b",
+      "size": 36106917
+     },
+     {
+      "name": "new-mexico.route",
+      "sha256": "6def197fdcd1eab204d0918acd02af01436c1f3f0ad82b9eeaaa0435e2b7749e",
+      "size": 18662792
+     },
+     {
+      "name": "new-mexico.areas",
+      "sha256": "4a21d7b3dcee022ace1140fa3f61ca06ea418ee32c4dcc6cbca05dd17515687d",
+      "size": 9720
+     },
+     {
+      "name": "new-mexico.search",
+      "sha256": "d4a96962367813ec528c3df86f27cade1c38f1e0b750f36d2050eef8ecfc40a7",
+      "size": 9057767
+     },
+     {
+      "name": "new-mexico.coverage.geojson",
+      "sha256": "fff950383255b672bb3646250e8ad7037a92473b86a45baa3465744446356a51",
+      "size": 34441
+     }
+    ],
+    "name": "new-mexico.tar.zst",
+    "sha256": "d50da6f1d1b309c929a255b2a973daa8c4d40b9573bf3fe4baa3a41d21fb99b1",
+    "size": 52252515
+   },
+   "epoch": "e648d947e3ce7abc",
+   "epoch_started": "2026-12-18T18:06:13Z",
+   "files": {
+    "areas": {
+     "name": "new-mexico.areas",
+     "sha256": "4a21d7b3dcee022ace1140fa3f61ca06ea418ee32c4dcc6cbca05dd17515687d",
+     "size": 9720
+    },
+    "hxb": {
+     "logical_sha256": "ed1182d8519d17a7effa27c8ee1587c66e7f9baecfea436b366cf58648921a6a",
+     "name": "new-mexico.1m.hxb",
+     "sha256": "d25c50b9b7c9e92323a40559bbd1bba8c94f54d8b582bc3f576f66dff3a25b1b",
+     "size": 36106917
+    },
+    "route": {
+     "name": "new-mexico.route",
+     "sha256": "6def197fdcd1eab204d0918acd02af01436c1f3f0ad82b9eeaaa0435e2b7749e",
+     "size": 18662792
+    },
+    "search": {
+     "name": "new-mexico.search",
+     "sha256": "d4a96962367813ec528c3df86f27cade1c38f1e0b750f36d2050eef8ecfc40a7",
+     "size": 9057767
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "9c0e7549e1642f9da32f80c1dec9db2ec769d6f0cf1b500406eda9f2f83d0a22",
+      "from": "20261224T0800Z",
+      "name": "new-mexico.areas.from-9c0e7549e164.patch",
+      "sha256": "ac584862654f796516200fe27b2943606ad2c23b16c3e31569e1595e69241eb3",
+      "size": 132
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f6f12a6798acbf295723f07f013fe896d77fe87b7dc969790906c65e7d21732f",
+      "from": "20261224T0800Z",
+      "name": "new-mexico.1m.from-f6f12a6798ac.patch",
+      "sha256": "e2a9f97c873de0c7cbe2737594955491a1ae30823401c54b0bd0c197310074a4",
+      "size": 618945
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "a81251c5b47d149ac8c98e902b73441ae2b0738d7b0a6424d1d2d9c877fa9ff1",
+      "from": "20261224T0800Z",
+      "name": "new-mexico.route.from-a81251c5b47d.patch",
+      "sha256": "9f460c1d47313a3eaf83a3a6ddc644ce82d7505451385ec8bfbc083748db61f7",
+      "size": 13327
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "8a06142792684db7224cca6c79f2a22019a6304f01189d09be9210dc58d74560",
+      "from": "20261224T0800Z",
+      "name": "new-mexico.search.from-8a0614279268.patch",
+      "sha256": "fff6af30b24cc354ed4ebeed525e6cf278a01c9cd562794799f9e6174d555617",
+      "size": 1974
+     }
+    ]
+   },
+   "region": "new-mexico",
+   "release": "data-2026-12-25-r51759352267",
+   "sequenceNumber": 125209,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T08:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "e648d947e3ce7abc",
+ "region": "new-mexico",
+ "schema": 1
+}
