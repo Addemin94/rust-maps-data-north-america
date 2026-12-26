@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261226T0800Z",
+   "built": "2026-12-26T08:55:33Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "alaska.1m.hxb",
+      "sha256": "9aa5dacbf0c376555c93de570abc5d1a02005f6a12488259de44d8b24d5bc778",
+      "size": 53554705
+     },
+     {
+      "name": "alaska.route",
+      "sha256": "a752d3e4c9e72e6c5fd1967aa5defbbb8c5c8143b3c064348253e795f29ccb37",
+      "size": 4225064
+     },
+     {
+      "name": "alaska.areas",
+      "sha256": "cd9eac03741982e20b7979051bee8efe0576c4e85f67b6647c229e3604067a60",
+      "size": 10345
+     },
+     {
+      "name": "alaska.search",
+      "sha256": "dd732e74a9aed9172b8f75da368d83f990db8fc19bf88c3441576be1cbe9d8d2",
+      "size": 4509760
+     },
+     {
+      "name": "alaska.coverage.geojson",
+      "sha256": "0803f6de4a0dedff84f37710d5f62facab6e865f3744ae63225302aaf1d6e010",
+      "size": 111663
+     }
+    ],
+    "name": "alaska.tar.zst",
+    "sha256": "6757280eed89d861a3149225f41980d6f77e34b87b56342e2bfafea9b090202f",
+    "size": 58638697
+   },
+   "epoch": "4772b785a8edbf89",
+   "epoch_started": "2026-12-18T18:03:53Z",
+   "files": {
+    "areas": {
+     "name": "alaska.areas",
+     "sha256": "cd9eac03741982e20b7979051bee8efe0576c4e85f67b6647c229e3604067a60",
+     "size": 10345
+    },
+    "hxb": {
+     "logical_sha256": "d37d07dbe56c70597d3595341a5de5bd32ead8f054d4ab72ea7771e0e5ef1992",
+     "name": "alaska.1m.hxb",
+     "sha256": "9aa5dacbf0c376555c93de570abc5d1a02005f6a12488259de44d8b24d5bc778",
+     "size": 53554705
+    },
+    "route": {
+     "name": "alaska.route",
+     "sha256": "a752d3e4c9e72e6c5fd1967aa5defbbb8c5c8143b3c064348253e795f29ccb37",
+     "size": 4225064
+    },
+    "search": {
+     "name": "alaska.search",
+     "sha256": "dd732e74a9aed9172b8f75da368d83f990db8fc19bf88c3441576be1cbe9d8d2",
+     "size": 4509760
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "6916606c9b3fe6904c618f764639d326bb5174605ac59353946bfa53e5663680",
+      "from": "20261225T0800Z",
+      "name": "alaska.areas.from-6916606c9b3f.patch",
+      "sha256": "3707311a97704753affe39fa5ef57e5e2b910836ce1eaa2dc05d717a28c1f4b9",
+      "size": 138
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "ab91856fb085bfa5ba51ab35ebc5dc6861618bb26650418710815a46ee0ab8b6",
+      "from": "20261225T0800Z",
+      "name": "alaska.1m.from-ab91856fb085.patch",
+      "sha256": "deffbbcdca248a16ce60564355f2ba72e6c38174e85792855f44b971a19bf259",
+      "size": 813752
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "4300b33f48494007641e137cad531d44ab9a8d4eec1439ddf6baacc53c2f10c4",
+      "from": "20261225T0800Z",
+      "name": "alaska.route.from-4300b33f4849.patch",
+      "sha256": "ed010327c0f1c6cda1c5ec9a6aa0c37a755994a302a066109dbbd917faffa64e",
+      "size": 7649
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "4016b2f30d90c68b20a40d41a7b6904ddfc5beaf91e9ecfb50df054cf98698be",
+      "from": "20261225T0800Z",
+      "name": "alaska.search.from-4016b2f30d90.patch",
+      "sha256": "5efa82aa557805e38e15a13d35a45b297daea0305d7d67fc4fd9dd3eda41d327",
+      "size": 696
+     }
+    ]
+   },
+   "region": "alaska",
+   "release": "data-2026-12-26-r51922975310",
+   "sequenceNumber": 125233,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-26T08:00:00Z"
+  }
+ ],
+ "day": "20261226",
+ "epoch": "4772b785a8edbf89",
+ "region": "alaska",
+ "schema": 1
+}
