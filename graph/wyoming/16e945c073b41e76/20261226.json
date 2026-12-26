@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261226T0800Z",
+   "built": "2026-12-26T09:02:19Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "wyoming.1m.hxb",
+      "sha256": "48b247b1685e04e54552cce36c273168513e61cfb00e57b82ba6df05f1228781",
+      "size": 26076770
+     },
+     {
+      "name": "wyoming.route",
+      "sha256": "b4f4af52972472033befec5e23fe507db14dd5cff01d7123498aac944581da3e",
+      "size": 8178464
+     },
+     {
+      "name": "wyoming.areas",
+      "sha256": "5210bb238bc10c5d3afad37b0a5a121d5e5a59e7cfdeb2cb51c0021a449474b1",
+      "size": 6314
+     },
+     {
+      "name": "wyoming.search",
+      "sha256": "d346850d69d5822e46b7a7fa9e86ac3438cecc4db8642933842d5667b448d55d",
+      "size": 3470511
+     },
+     {
+      "name": "wyoming.coverage.geojson",
+      "sha256": "da2bfb9c2bf1d8e9b541e91fef5506105dfa7081b74a75736431c4275bcf7e05",
+      "size": 25278
+     }
+    ],
+    "name": "wyoming.tar.zst",
+    "sha256": "07266572a6958e502ea307c31ab25978915c209bb0a097b2647a729ad1b68348",
+    "size": 33797153
+   },
+   "epoch": "16e945c073b41e76",
+   "epoch_started": "2026-12-18T18:08:15Z",
+   "files": {
+    "areas": {
+     "name": "wyoming.areas",
+     "sha256": "5210bb238bc10c5d3afad37b0a5a121d5e5a59e7cfdeb2cb51c0021a449474b1",
+     "size": 6314
+    },
+    "hxb": {
+     "logical_sha256": "c9575fcf305169b76218ad56ff72ec2231305fc5493cd16d2736368e4f81e5c4",
+     "name": "wyoming.1m.hxb",
+     "sha256": "48b247b1685e04e54552cce36c273168513e61cfb00e57b82ba6df05f1228781",
+     "size": 26076770
+    },
+    "route": {
+     "name": "wyoming.route",
+     "sha256": "b4f4af52972472033befec5e23fe507db14dd5cff01d7123498aac944581da3e",
+     "size": 8178464
+    },
+    "search": {
+     "name": "wyoming.search",
+     "sha256": "d346850d69d5822e46b7a7fa9e86ac3438cecc4db8642933842d5667b448d55d",
+     "size": 3470511
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f02fd01e4b87aa6d14d2e9c0b1b2b8a21e77afec666a23bb48a31d9e88c5f9de",
+      "from": "20261225T0800Z",
+      "name": "wyoming.areas.from-f02fd01e4b87.patch",
+      "sha256": "4c16645f8825925ac9e71e272f80b6c77a2f2ff9dd7ba8218a0e844bbf9ee2f2",
+      "size": 133
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "815d80bbd6e8736fc896d8b7e502dfcc7b98688a453106a92e52caac3a54e194",
+      "from": "20261225T0800Z",
+      "name": "wyoming.1m.from-815d80bbd6e8.patch",
+      "sha256": "71cad8b6b7061a678b546c3e6e8d44b379bed29583e0e1c87c4e59811aa28e80",
+      "size": 135908
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "cbcbcec333f6017454a6f1e754218a1203fc0de1a64d235e3fe5be3eb76384df",
+      "from": "20261225T0800Z",
+      "name": "wyoming.route.from-cbcbcec333f6.patch",
+      "sha256": "cc368c544b9cfdb368674f9ec57aa96399dcd79f2a61b23489e98a53a6fade9d",
+      "size": 13543
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "c8659f550ea7e2840e6fcfb144482e9f4dbe2270ad45952dd0bba04f589eaf99",
+      "from": "20261225T0800Z",
+      "name": "wyoming.search.from-c8659f550ea7.patch",
+      "sha256": "821aa3ab9206dd39cfa50b71780d63a52897731dcc898041b73c2802a22216f6",
+      "size": 5028
+     }
+    ]
+   },
+   "region": "wyoming",
+   "release": "data-2026-12-26-r51922975310",
+   "sequenceNumber": 125233,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-26T08:00:00Z"
+  }
+ ],
+ "day": "20261226",
+ "epoch": "16e945c073b41e76",
+ "region": "wyoming",
+ "schema": 1
+}
