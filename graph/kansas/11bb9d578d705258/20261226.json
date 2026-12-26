@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261226T0800Z",
+   "built": "2026-12-26T09:01:00Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "kansas.1m.hxb",
+      "sha256": "0813b4d49a069afd697f048ac1a951a2ae0967ccf4184de650088e3061a98789",
+      "size": 32430479
+     },
+     {
+      "name": "kansas.route",
+      "sha256": "cc1c36ebe0a44dfc1263dd8f608dcd20c3a1f31ffaf5bbf88fe793aebc5bc979",
+      "size": 30608976
+     },
+     {
+      "name": "kansas.areas",
+      "sha256": "913541f25615ddfe975fac2f2bd5ba71ec50e077d32d13257b80fea475dedf34",
+      "size": 34826
+     },
+     {
+      "name": "kansas.search",
+      "sha256": "897ca343661810e6d96c0093e99985d36033fa21400e391484c41812f63bc4ec",
+      "size": 10500081
+     },
+     {
+      "name": "kansas.coverage.geojson",
+      "sha256": "d8546c0fbacd9b98affd1527f4fee7d9db8cefeb01c1780b4438a2f41f85ac06",
+      "size": 48248
+     }
+    ],
+    "name": "kansas.tar.zst",
+    "sha256": "1c32ba48d660537433d311e4f1956d2828caf7291e2103f7f9f690dcafe7bef6",
+    "size": 59745842
+   },
+   "epoch": "11bb9d578d705258",
+   "epoch_started": "2026-12-18T18:07:27Z",
+   "files": {
+    "areas": {
+     "name": "kansas.areas",
+     "sha256": "913541f25615ddfe975fac2f2bd5ba71ec50e077d32d13257b80fea475dedf34",
+     "size": 34826
+    },
+    "hxb": {
+     "logical_sha256": "950840e7290a978eacc6c0da4e483353a6edec8172ef9b32eb2d5f1132362a1b",
+     "name": "kansas.1m.hxb",
+     "sha256": "0813b4d49a069afd697f048ac1a951a2ae0967ccf4184de650088e3061a98789",
+     "size": 32430479
+    },
+    "route": {
+     "name": "kansas.route",
+     "sha256": "cc1c36ebe0a44dfc1263dd8f608dcd20c3a1f31ffaf5bbf88fe793aebc5bc979",
+     "size": 30608976
+    },
+    "search": {
+     "name": "kansas.search",
+     "sha256": "897ca343661810e6d96c0093e99985d36033fa21400e391484c41812f63bc4ec",
+     "size": 10500081
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "7dfe1845f2f2cb8fdf7783e835c31c628cbfbd2c52d120ca320c5d26da0e04eb",
+      "from": "20261225T0800Z",
+      "name": "kansas.areas.from-7dfe1845f2f2.patch",
+      "sha256": "8ed43bc7be35065f6a1a0ccbb837185a1a8e7b7af797be0088b65055d8c6f61d",
+      "size": 140
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "691a8fb6e1a60c114a47cdd78a5c59044851c2d86fe4c63e71fc3047e27a7785",
+      "from": "20261225T0800Z",
+      "name": "kansas.1m.from-691a8fb6e1a6.patch",
+      "sha256": "48f0ffdff12b2334b6a9ddf80b139555d332d1f1d16e33bfd2d0ce26a56727f1",
+      "size": 277089
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "e5dd9d50a3ac8dbe1368e96837f40adf3e945b373e2c2620312dfa05c3a69b77",
+      "from": "20261225T0800Z",
+      "name": "kansas.route.from-e5dd9d50a3ac.patch",
+      "sha256": "dc5cc89c00f091344bcfc9222e46ce1abaa37cd7d425cbd041d2492e9a0b9ec3",
+      "size": 32703
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "2167fa5a67489e97b5eac06450a2082a9db6b5467fa9f5d202a5bbbf8d271de7",
+      "from": "20261225T0800Z",
+      "name": "kansas.search.from-2167fa5a6748.patch",
+      "sha256": "77faee40affbc060fa928e9a24a3a6aa92b3d965381475f5ead0cb686ce87f8d",
+      "size": 1047
+     }
+    ]
+   },
+   "region": "kansas",
+   "release": "data-2026-12-26-r51922975310",
+   "sequenceNumber": 125233,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-26T08:00:00Z"
+  }
+ ],
+ "day": "20261226",
+ "epoch": "11bb9d578d705258",
+ "region": "kansas",
+ "schema": 1
+}
