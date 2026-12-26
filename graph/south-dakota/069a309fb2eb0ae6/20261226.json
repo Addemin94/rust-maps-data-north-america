@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261226T0800Z",
+   "built": "2026-12-26T09:04:19Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "south-dakota.1m.hxb",
+      "sha256": "0a2a459ef5fc1a1bc007a098c84ffe2e0339bd5d319a62bb05181d339ce10adb",
+      "size": 13553390
+     },
+     {
+      "name": "south-dakota.route",
+      "sha256": "227066288bf69a446089fe64c34657903b683ad4f775ff0b257480fbcdab71e4",
+      "size": 8701320
+     },
+     {
+      "name": "south-dakota.areas",
+      "sha256": "4c745a785a538f73b724e9543b8c225e5f3bfa741e850ee80eaa6f072a918272",
+      "size": 81415
+     },
+     {
+      "name": "south-dakota.search",
+      "sha256": "53249255acdf727f36aea395dde5fe0c56997e13c24ba511ffd22e4b24711cd0",
+      "size": 4295307
+     },
+     {
+      "name": "south-dakota.coverage.geojson",
+      "sha256": "3717587ef1a771891482268ded2318f343ee5aa0f95112835be86a9afe4057cd",
+      "size": 49047
+     }
+    ],
+    "name": "south-dakota.tar.zst",
+    "sha256": "b0dc12831fbf01624755cfc5397d345a900ec249a11cd873ecc13a4ac06d88f6",
+    "size": 22293182
+   },
+   "epoch": "069a309fb2eb0ae6",
+   "epoch_started": "2026-12-18T18:09:40Z",
+   "files": {
+    "areas": {
+     "name": "south-dakota.areas",
+     "sha256": "4c745a785a538f73b724e9543b8c225e5f3bfa741e850ee80eaa6f072a918272",
+     "size": 81415
+    },
+    "hxb": {
+     "logical_sha256": "bbb54562e31403cbf884987176875c0d95dc53b9911bf82a3afa0d0e03aded74",
+     "name": "south-dakota.1m.hxb",
+     "sha256": "0a2a459ef5fc1a1bc007a098c84ffe2e0339bd5d319a62bb05181d339ce10adb",
+     "size": 13553390
+    },
+    "route": {
+     "name": "south-dakota.route",
+     "sha256": "227066288bf69a446089fe64c34657903b683ad4f775ff0b257480fbcdab71e4",
+     "size": 8701320
+    },
+    "search": {
+     "name": "south-dakota.search",
+     "sha256": "53249255acdf727f36aea395dde5fe0c56997e13c24ba511ffd22e4b24711cd0",
+     "size": 4295307
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "491c6a529d85e710b94afc5248612ba2dadc8c7a1d2ed72ddd859b5f6759ed63",
+      "from": "20261225T0800Z",
+      "name": "south-dakota.areas.from-491c6a529d85.patch",
+      "sha256": "5162d3e43604debde65c712d97d6f4efe3de0206559437b519ef43a06db84fdf",
+      "size": 142
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "5d7416907ab58a5043ebe07c7457df18d5c08aa853c25d6b9b42de5d6a00e5a7",
+      "from": "20261225T0800Z",
+      "name": "south-dakota.1m.from-5d7416907ab5.patch",
+      "sha256": "81f9563285afd3adcb297477a8eeec66063ee527e95973ba06ca327c0b8e85f6",
+      "size": 88962
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "c53282f03578a6e38be58d8f09087adec7a2d7e67c03a8e67107a3082db835e4",
+      "from": "20261225T0800Z",
+      "name": "south-dakota.route.from-c53282f03578.patch",
+      "sha256": "4e1e1a89710f171a6d72c26dc6feda05e444fd4ebd37a6ca82785c45621348e1",
+      "size": 2693
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "717440955e2f4e3789803f0f2b694c70c27707c6aebb90e011a95ffdd9af5fb6",
+      "from": "20261225T0800Z",
+      "name": "south-dakota.search.from-717440955e2f.patch",
+      "sha256": "16e9fa857f95021854a39b18afcfeeb7a865851e47e717b92d9708b68d626a56",
+      "size": 736
+     }
+    ]
+   },
+   "region": "south-dakota",
+   "release": "data-2026-12-26-r51922975310",
+   "sequenceNumber": 125233,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-26T08:00:00Z"
+  }
+ ],
+ "day": "20261226",
+ "epoch": "069a309fb2eb0ae6",
+ "region": "south-dakota",
+ "schema": 1
+}
