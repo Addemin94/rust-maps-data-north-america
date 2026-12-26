@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261226T0800Z",
+   "built": "2026-12-26T08:59:57Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "idaho.1m.hxb",
+      "sha256": "940888e65b1b2a85ca473cb758f0e937403a419727aec9f64f388f4121cdc898",
+      "size": 29667348
+     },
+     {
+      "name": "idaho.route",
+      "sha256": "ed6561dc656f9f946198d86de1b8166803c2096aaef79c753fb68ca31c7f8337",
+      "size": 16974840
+     },
+     {
+      "name": "idaho.areas",
+      "sha256": "393dcf835101f7caf07f128b87303e2af58c0f088e3683b6ae95891092976584",
+      "size": 13900
+     },
+     {
+      "name": "idaho.search",
+      "sha256": "9e454f956176a62280b4aa7d4749eb1e6b3b91e1b71706cb7d707dc10ab4ed55",
+      "size": 11043413
+     },
+     {
+      "name": "idaho.coverage.geojson",
+      "sha256": "ab0c69aaa20140029bbb10324fb3a588e818666479c9d64252c13727d9648e35",
+      "size": 48523
+     }
+    ],
+    "name": "idaho.tar.zst",
+    "sha256": "efcdf9b6718aacf69e4fe3e693dfce62023a77c89d8b6a6bf1066c4c5a2453ee",
+    "size": 45883108
+   },
+   "epoch": "fa486b5e04a6d8ed",
+   "epoch_started": "2026-12-18T18:06:34Z",
+   "files": {
+    "areas": {
+     "name": "idaho.areas",
+     "sha256": "393dcf835101f7caf07f128b87303e2af58c0f088e3683b6ae95891092976584",
+     "size": 13900
+    },
+    "hxb": {
+     "logical_sha256": "3fbd9f78fa1e7dd4c16d6c06d1eb49bb401a0952955555e78630cb0fd4436172",
+     "name": "idaho.1m.hxb",
+     "sha256": "940888e65b1b2a85ca473cb758f0e937403a419727aec9f64f388f4121cdc898",
+     "size": 29667348
+    },
+    "route": {
+     "name": "idaho.route",
+     "sha256": "ed6561dc656f9f946198d86de1b8166803c2096aaef79c753fb68ca31c7f8337",
+     "size": 16974840
+    },
+    "search": {
+     "name": "idaho.search",
+     "sha256": "9e454f956176a62280b4aa7d4749eb1e6b3b91e1b71706cb7d707dc10ab4ed55",
+     "size": 11043413
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "5ef3ad0a0de5f4c19c0c60879138c9bdaf09a4ffac092a6ee224eb5871370525",
+      "from": "20261225T0800Z",
+      "name": "idaho.areas.from-5ef3ad0a0de5.patch",
+      "sha256": "6fdebc40101a4cc936b1b4edc159cb43d253cd57e7afcf530e8690d363fe6e21",
+      "size": 126
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "3154a3a79e1f7f06e5662fdf1be9f7512f8174f91ead098e5fd649432e2536e3",
+      "from": "20261225T0800Z",
+      "name": "idaho.1m.from-3154a3a79e1f.patch",
+      "sha256": "4b9ccdea40b0b594636f0956aca0cf7492ccd8d8df5bcb3d612ac087c60efd75",
+      "size": 225799
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "d3e0789c2ee1d3a98279e07111867059cffe723315b32b727aab7ee209e76a91",
+      "from": "20261225T0800Z",
+      "name": "idaho.route.from-d3e0789c2ee1.patch",
+      "sha256": "fc13c5873b3eacc39afb0240f42228499470aa83f6d7ddb5a2c95610468c43c0",
+      "size": 9872
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "38fde1a3ec66e143023e38884479e4a2cec030abd70c4f280cbaf4d73aad78d6",
+      "from": "20261225T0800Z",
+      "name": "idaho.search.from-38fde1a3ec66.patch",
+      "sha256": "31d273fef0c7c6cc41151e777dc3f984170418febf788a0ce7c2704ddf1c4464",
+      "size": 723
+     }
+    ]
+   },
+   "region": "idaho",
+   "release": "data-2026-12-26-r51922975310",
+   "sequenceNumber": 125233,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-26T08:00:00Z"
+  }
+ ],
+ "day": "20261226",
+ "epoch": "fa486b5e04a6d8ed",
+ "region": "idaho",
+ "schema": 1
+}
