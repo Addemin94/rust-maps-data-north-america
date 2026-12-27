@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T0200Z",
+   "built": "2026-12-27T03:01:55Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "saint-vincent-and-the-grenadines.1m.hxb",
+      "sha256": "4a6e68cae6c4f0a4bea3a6e0788ab325ba67aa2b51e16f03aa70dadec7909a0e",
+      "size": 744764
+     },
+     {
+      "name": "saint-vincent-and-the-grenadines.route",
+      "sha256": "50cd80e611a60375e005d7c85e55ccbe594a0aad94b55679f670dcbe61591cf7",
+      "size": 123256
+     },
+     {
+      "name": "saint-vincent-and-the-grenadines.areas",
+      "sha256": "5939ca013f0f314409ae8d354da5258bdbffe7e9bc5c0362cb866358efdba286",
+      "size": 937
+     },
+     {
+      "name": "saint-vincent-and-the-grenadines.search",
+      "sha256": "7a27804b90c62f3d2207be888d6da120c15feea26f9a0287e02f7adf524c9cb9",
+      "size": 144128
+     },
+     {
+      "name": "saint-vincent-and-the-grenadines.coverage.geojson",
+      "sha256": "45d9844f88e00a2e92296adc2dcde7dae8dd23ce7e0e786d0e5b962d7eeb000e",
+      "size": 1404
+     }
+    ],
+    "name": "saint-vincent-and-the-grenadines.tar.zst",
+    "sha256": "3bb1d02fcbeb2b902ed17f194c2fad0046750311a7aace818d4d78ea777544f4",
+    "size": 905757
+   },
+   "epoch": "c6486f2a6f3ae5cc",
+   "epoch_started": "2026-12-18T18:11:11Z",
+   "files": {
+    "areas": {
+     "name": "saint-vincent-and-the-grenadines.areas",
+     "sha256": "5939ca013f0f314409ae8d354da5258bdbffe7e9bc5c0362cb866358efdba286",
+     "size": 937
+    },
+    "hxb": {
+     "logical_sha256": "f9250a2c061d1913fe7baf04788ebfe2d7a5330790a9c6e63ea2ecfb1e5612a8",
+     "name": "saint-vincent-and-the-grenadines.1m.hxb",
+     "sha256": "4a6e68cae6c4f0a4bea3a6e0788ab325ba67aa2b51e16f03aa70dadec7909a0e",
+     "size": 744764
+    },
+    "route": {
+     "name": "saint-vincent-and-the-grenadines.route",
+     "sha256": "50cd80e611a60375e005d7c85e55ccbe594a0aad94b55679f670dcbe61591cf7",
+     "size": 123256
+    },
+    "search": {
+     "name": "saint-vincent-and-the-grenadines.search",
+     "sha256": "7a27804b90c62f3d2207be888d6da120c15feea26f9a0287e02f7adf524c9cb9",
+     "size": 144128
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "a470e221b9e80296a76da01d09eaf7a6145999ae5021901c1f8a989a98a02383",
+      "from": "20261226T0800Z",
+      "name": "saint-vincent-and-the-grenadines.areas.from-a470e221b9e8.patch",
+      "sha256": "beb49521a3ba8e726453fe4cc9d74eddc61b27b707f2964ac1cf23b04a90c5b7",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c0827fa260f9d39514e34b524d6607d50b78f83bd6af7260bfb5c6d278505069",
+      "from": "20261226T0800Z",
+      "name": "saint-vincent-and-the-grenadines.1m.from-c0827fa260f9.patch",
+      "sha256": "a5ae9242a4d672bd33a603b3dce5549ef2abc84c58e673b1b6f55e245ec8df7d",
+      "size": 34584
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "f0ac28af5dbf6f923b44f4250b707b38db41c15204f46425bb9f7d8512435340",
+      "from": "20261226T0800Z",
+      "name": "saint-vincent-and-the-grenadines.route.from-f0ac28af5dbf.patch",
+      "sha256": "83052d9b70cdd5de06aeba4453c9281a659ebb57c9861bb296c7d14eb3f68331",
+      "size": 1647
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "a24e431e61615b7e89e8d07463a0d6776a2194d45afa95ca2dce9944c9339b5a",
+      "from": "20261226T0800Z",
+      "name": "saint-vincent-and-the-grenadines.search.from-a24e431e6161.patch",
+      "sha256": "0f022c2ea1ea9e569c1c9d350c1c3c085208ae1902b1d3775df4f7810b233d1b",
+      "size": 584
+     }
+    ]
+   },
+   "region": "saint-vincent-and-the-grenadines",
+   "release": "data-2026-12-27-r52045116268",
+   "sequenceNumber": 125251,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T02:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "c6486f2a6f3ae5cc",
+ "region": "saint-vincent-and-the-grenadines",
+ "schema": 1
+}
