@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T0200Z",
+   "built": "2026-12-27T02:58:27Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "cuba.1m.hxb",
+      "sha256": "9659bac09aeefa09b0097af18033a03275a81ace30931f18d2f7033085b0db93",
+      "size": 17611614
+     },
+     {
+      "name": "cuba.route",
+      "sha256": "d0350a1a7287abba1d755e02cfc1f14e061796cbdf9ddc30a2ac8cac5616d7b0",
+      "size": 7840176
+     },
+     {
+      "name": "cuba.areas",
+      "sha256": "f31d15368bd640f258b48172f25f60c738aec334b1a9b156982a9cfa41537925",
+      "size": 42229
+     },
+     {
+      "name": "cuba.search",
+      "sha256": "38e8d99739d80ec506428032276718211c6b101523873cd4003049b35210baf4",
+      "size": 6957764
+     },
+     {
+      "name": "cuba.coverage.geojson",
+      "sha256": "1e0a7ea81b3545b8a1571809048d29b1a3493ba7038b3a4c1683295b83290302",
+      "size": 5313
+     }
+    ],
+    "name": "cuba.tar.zst",
+    "sha256": "9638212ade96427a7ecb3825a739a6f1d0a00c5cbdc76edff1b0db8ec112b932",
+    "size": 26516150
+   },
+   "epoch": "ff0f04dc8f8b269f",
+   "epoch_started": "2026-12-18T18:08:45Z",
+   "files": {
+    "areas": {
+     "name": "cuba.areas",
+     "sha256": "f31d15368bd640f258b48172f25f60c738aec334b1a9b156982a9cfa41537925",
+     "size": 42229
+    },
+    "hxb": {
+     "logical_sha256": "801e5f284b49cc80eedf38fc999fa118194f2844e9e48e7ab3d083230d2ad605",
+     "name": "cuba.1m.hxb",
+     "sha256": "9659bac09aeefa09b0097af18033a03275a81ace30931f18d2f7033085b0db93",
+     "size": 17611614
+    },
+    "route": {
+     "name": "cuba.route",
+     "sha256": "d0350a1a7287abba1d755e02cfc1f14e061796cbdf9ddc30a2ac8cac5616d7b0",
+     "size": 7840176
+    },
+    "search": {
+     "name": "cuba.search",
+     "sha256": "38e8d99739d80ec506428032276718211c6b101523873cd4003049b35210baf4",
+     "size": 6957764
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "973e69610124cee50a00b32396562929898b187bf67c2fa716ca75fa20705c67",
+      "from": "20261226T0800Z",
+      "name": "cuba.areas.from-973e69610124.patch",
+      "sha256": "ee8f681f013b4bf5c731d0d608f3e0fb679751b162c37fc30edec4c95f9b97a8",
+      "size": 193
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "366efbf2383eb66d0739c1808c16254c349228607898a923c6fd7ed26cbd2532",
+      "from": "20261226T0800Z",
+      "name": "cuba.1m.from-366efbf2383e.patch",
+      "sha256": "4cb9da1873bf062960e2c3226c13085644a7f237c2e76172c42c7cc3c970d176",
+      "size": 836878
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "5b0ed33b0c284a509e184fdae47a4f42b0c094273091c3a63a1a3d4bb8cd4aab",
+      "from": "20261226T0800Z",
+      "name": "cuba.route.from-5b0ed33b0c28.patch",
+      "sha256": "660dedb9a92da3722fdff87b67e68fdf666b9557ea0049430fb1adf7ca04b943",
+      "size": 31881
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "eac8a6d895d5d57a11fd3d3e85fbb6fe3bb388bd1332de76665494099aec94fd",
+      "from": "20261226T0800Z",
+      "name": "cuba.search.from-eac8a6d895d5.patch",
+      "sha256": "9a1fb4754eb72f09f61568f0795416cc8a77fc71c8da231b360e8ad25efd8660",
+      "size": 2534
+     }
+    ]
+   },
+   "region": "cuba",
+   "release": "data-2026-12-27-r52045116268",
+   "sequenceNumber": 125251,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T02:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "ff0f04dc8f8b269f",
+ "region": "cuba",
+ "schema": 1
+}
