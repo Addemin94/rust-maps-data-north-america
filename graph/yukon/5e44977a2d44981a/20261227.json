@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T0200Z",
+   "built": "2026-12-27T02:59:08Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "yukon.1m.hxb",
+      "sha256": "4b748fd88e7345886712d96d665389e86371fecd0a1014fe4715e1bd4640e12c",
+      "size": 11146421
+     },
+     {
+      "name": "yukon.route",
+      "sha256": "510b5efbd33b4a2eaae881dbcbaa6f2378ffbf8c9a75e13abc699b9473ad1a80",
+      "size": 350704
+     },
+     {
+      "name": "yukon.areas",
+      "sha256": "9bf5cf8475bda5ba411d611d7d9636717501166ff2c779778c44e0ae9f3f3480",
+      "size": 1777
+     },
+     {
+      "name": "yukon.search",
+      "sha256": "0f35f9cb0a7c00d0f938fed4967311887db9f710f796a5b027b3d39b6350c954",
+      "size": 488898
+     },
+     {
+      "name": "yukon.coverage.geojson",
+      "sha256": "37d3a79e4c08d1be7f690662f0d57fc3fcdac10930908be13474164ce74bbd46",
+      "size": 1008
+     }
+    ],
+    "name": "yukon.tar.zst",
+    "sha256": "81e4ee211ad061a33b1834f4d794d31314024e015b22d7909c196dac0a9c9423",
+    "size": 11643150
+   },
+   "epoch": "5e44977a2d44981a",
+   "epoch_started": "2026-12-18T18:09:28Z",
+   "files": {
+    "areas": {
+     "name": "yukon.areas",
+     "sha256": "9bf5cf8475bda5ba411d611d7d9636717501166ff2c779778c44e0ae9f3f3480",
+     "size": 1777
+    },
+    "hxb": {
+     "logical_sha256": "b879d186384bb839d15807ede64e2e2f08645b5f2d464745af7fd20742fef0c4",
+     "name": "yukon.1m.hxb",
+     "sha256": "4b748fd88e7345886712d96d665389e86371fecd0a1014fe4715e1bd4640e12c",
+     "size": 11146421
+    },
+    "route": {
+     "name": "yukon.route",
+     "sha256": "510b5efbd33b4a2eaae881dbcbaa6f2378ffbf8c9a75e13abc699b9473ad1a80",
+     "size": 350704
+    },
+    "search": {
+     "name": "yukon.search",
+     "sha256": "0f35f9cb0a7c00d0f938fed4967311887db9f710f796a5b027b3d39b6350c954",
+     "size": 488898
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "b8e59f826936885767695559c16f2c5849cc6220988e3e31aa13d79fd255c3e8",
+      "from": "20261226T0800Z",
+      "name": "yukon.areas.from-b8e59f826936.patch",
+      "sha256": "37808e02d0be9f867545bed782d337e93c66dc7290b1e6c52c650db074a997ed",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c146c5005ece0a57d8b85e4bdbcb8b770253187f9585d5c68678e103cb8aba33",
+      "from": "20261226T0800Z",
+      "name": "yukon.1m.from-c146c5005ece.patch",
+      "sha256": "b5f86c464ff52b6cc562a657061e7df469154a3133230a5053c201489a53e888",
+      "size": 141821
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "5a7c1269eb0d4302f7b3963febba61a1519d51559792df60edfe5f92291032c2",
+      "from": "20261226T0800Z",
+      "name": "yukon.route.from-5a7c1269eb0d.patch",
+      "sha256": "dc81d071360d4da2e51751afb9a3725f7709b552c1141367e423c94335fcc363",
+      "size": 31154
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "3e56818fe579f2ddce09c4bd9033ce23149eaeeb0ee81d9694335b2f63685673",
+      "from": "20261226T0800Z",
+      "name": "yukon.search.from-3e56818fe579.patch",
+      "sha256": "b1c9ba2f0c355cdc9ef3c24856ce044481aadceb5fd42d572cebd1e588f891b1",
+      "size": 712
+     }
+    ]
+   },
+   "region": "yukon",
+   "release": "data-2026-12-27-r52045116268",
+   "sequenceNumber": 125251,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T02:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "5e44977a2d44981a",
+ "region": "yukon",
+ "schema": 1
+}
