@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T0200Z",
+   "built": "2026-12-27T02:51:09Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "maryland.1m.hxb",
+      "sha256": "cf48569d564b9057aa04b0383981ae49e38bfe4b6984cf22020205314a0d3198",
+      "size": 52096685
+     },
+     {
+      "name": "maryland.route",
+      "sha256": "6553b994c6862db61e2b208c82de067dc72804ed8bf1d5a0a3827208eea149a5",
+      "size": 28199872
+     },
+     {
+      "name": "maryland.areas",
+      "sha256": "0c373f41950d4d2003453a3f7eadcc641f47db80b8febdf57f6bc3630997dda3",
+      "size": 41504
+     },
+     {
+      "name": "maryland.search",
+      "sha256": "ca1cfa534fe94be77dae0fdb3f715639e14cc7a58734559b9d2761e922c08d9f",
+      "size": 27592019
+     },
+     {
+      "name": "maryland.coverage.geojson",
+      "sha256": "987ffc53b10fb211a2b9a1367520b299f3ee3d78cdf40602657e44ef10447fd8",
+      "size": 49465
+     }
+    ],
+    "name": "maryland.tar.zst",
+    "sha256": "297c715bb3d88084029e30775dfc6ede3e5624c35195406a9df3af8eb7954491",
+    "size": 83204507
+   },
+   "epoch": "22e2380585d5088a",
+   "epoch_started": "2026-12-18T18:03:40Z",
+   "files": {
+    "areas": {
+     "name": "maryland.areas",
+     "sha256": "0c373f41950d4d2003453a3f7eadcc641f47db80b8febdf57f6bc3630997dda3",
+     "size": 41504
+    },
+    "hxb": {
+     "logical_sha256": "571ab245af24350f0daecd438a59aa9e15e257436351179945bf8e7eb74471d7",
+     "name": "maryland.1m.hxb",
+     "sha256": "cf48569d564b9057aa04b0383981ae49e38bfe4b6984cf22020205314a0d3198",
+     "size": 52096685
+    },
+    "route": {
+     "name": "maryland.route",
+     "sha256": "6553b994c6862db61e2b208c82de067dc72804ed8bf1d5a0a3827208eea149a5",
+     "size": 28199872
+    },
+    "search": {
+     "name": "maryland.search",
+     "sha256": "ca1cfa534fe94be77dae0fdb3f715639e14cc7a58734559b9d2761e922c08d9f",
+     "size": 27592019
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "1b25efdf4b10b3d15e2be8f80765a39b1514d77a04c15e1eadb9e379750e94ee",
+      "from": "20261226T0800Z",
+      "name": "maryland.areas.from-1b25efdf4b10.patch",
+      "sha256": "d9b5678de294ee601bb88a01050f026a92f7eff671abc7e5f1c075097dc0e160",
+      "size": 744
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "ebe52ed1ac80e8f716548668412ac53ad7c2be622901da96ae28ce23c348a576",
+      "from": "20261226T0800Z",
+      "name": "maryland.1m.from-ebe52ed1ac80.patch",
+      "sha256": "27a2b99f8d0bd34bd31ae50c5a43e1ee52ce6c27e3d927cdc62511a7bc89ad74",
+      "size": 1843716
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "a207cb3ac9cff7c5da7d374b3535337eb64f944cf360fc41c3b70aaa3b6716fc",
+      "from": "20261226T0800Z",
+      "name": "maryland.route.from-a207cb3ac9cf.patch",
+      "sha256": "49d7b99a59aa24dcafa85b52fb3652c730d09594627157e8b1d08a87d034407a",
+      "size": 2917426
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "2fef5439fa3efbff9e239c9aefeda1277f4dc043cda460d7b0b31ed0d7a89713",
+      "from": "20261226T0800Z",
+      "name": "maryland.search.from-2fef5439fa3e.patch",
+      "sha256": "fbe1d1b93886d590009c15ea391848982af1b4c5e6ae0067fe2f6a04d3f78704",
+      "size": 4404
+     }
+    ]
+   },
+   "region": "maryland",
+   "release": "data-2026-12-27-r52045116268",
+   "sequenceNumber": 125251,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T02:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "22e2380585d5088a",
+ "region": "maryland",
+ "schema": 1
+}
