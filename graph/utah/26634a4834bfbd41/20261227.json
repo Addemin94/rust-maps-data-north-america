@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T0200Z",
+   "built": "2026-12-27T02:53:02Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "utah.1m.hxb",
+      "sha256": "bc141f4ac38dd93df7801c63f1dad4ce806df6751fdc2f819a6bb29a640f8d8b",
+      "size": 44995834
+     },
+     {
+      "name": "utah.route",
+      "sha256": "44bfc11648e90eed5bdcb7adea3cef34932d53bd27c2bed069634a83b8bcf56d",
+      "size": 26220944
+     },
+     {
+      "name": "utah.areas",
+      "sha256": "251d1abfaf7161e81f27e4004b79574218c39c2033090d1a6a588c6dff4c8c4a",
+      "size": 18291
+     },
+     {
+      "name": "utah.search",
+      "sha256": "feca0837935e1b2f5ddeb5f6ca9b664936dcbd704b75b7ff70c6a25f0831e901",
+      "size": 19040308
+     },
+     {
+      "name": "utah.coverage.geojson",
+      "sha256": "08975f2f20154e206cbb46f1f28d30b0276aac58367f512fcf7bfc125fadd54c",
+      "size": 18734
+     }
+    ],
+    "name": "utah.tar.zst",
+    "sha256": "6a52993273c12d41b3a8adc1e511f20555266da16916f0907cca8add2c175809",
+    "size": 73012030
+   },
+   "epoch": "26634a4834bfbd41",
+   "epoch_started": "2026-12-18T18:04:51Z",
+   "files": {
+    "areas": {
+     "name": "utah.areas",
+     "sha256": "251d1abfaf7161e81f27e4004b79574218c39c2033090d1a6a588c6dff4c8c4a",
+     "size": 18291
+    },
+    "hxb": {
+     "logical_sha256": "e686e4f9cbc6fdba96983922598d7bd4dbaae7147c2aae7f3abb876b70d69061",
+     "name": "utah.1m.hxb",
+     "sha256": "bc141f4ac38dd93df7801c63f1dad4ce806df6751fdc2f819a6bb29a640f8d8b",
+     "size": 44995834
+    },
+    "route": {
+     "name": "utah.route",
+     "sha256": "44bfc11648e90eed5bdcb7adea3cef34932d53bd27c2bed069634a83b8bcf56d",
+     "size": 26220944
+    },
+    "search": {
+     "name": "utah.search",
+     "sha256": "feca0837935e1b2f5ddeb5f6ca9b664936dcbd704b75b7ff70c6a25f0831e901",
+     "size": 19040308
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "1aa877beb4bc03e25527eaae25a690df0d0305f1fdbe4df6882254be97d36cc0",
+      "from": "20261226T0800Z",
+      "name": "utah.areas.from-1aa877beb4bc.patch",
+      "sha256": "cf810f57bef856226efba9203a1e63a8942a03c2b0b3d8d6d8c05f6dc1098074",
+      "size": 464
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "8d6d2906a7958171169ed06b313a56de7581edead3ea86dca3cfad53df80b7f8",
+      "from": "20261226T0800Z",
+      "name": "utah.1m.from-8d6d2906a795.patch",
+      "sha256": "e330aa5e9262a90690c2ac30848fdc9605ecf0846391b2ef17f043999bda723f",
+      "size": 2532660
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "de202f44d8439600b6be1fbc6063d3793c43cf080ebba9e0e1c2e0b64049e045",
+      "from": "20261226T0800Z",
+      "name": "utah.route.from-de202f44d843.patch",
+      "sha256": "9cccb23df91c31a09cf0b1665c48aa06d6095f069b7db2f6fdb93ab18ae72743",
+      "size": 400583
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "18bbfd4a6ce7976b1f4ec5a42b7ecd526e79a985177a50848d64fed41cabf8c8",
+      "from": "20261226T0800Z",
+      "name": "utah.search.from-18bbfd4a6ce7.patch",
+      "sha256": "a338ce13b2cd3ad786bf69da9b839f2993953f8dd94586742daac9c35afa26f1",
+      "size": 63518
+     }
+    ]
+   },
+   "region": "utah",
+   "release": "data-2026-12-27-r52045116268",
+   "sequenceNumber": 125251,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T02:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "26634a4834bfbd41",
+ "region": "utah",
+ "schema": 1
+}
