@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T0800Z",
+   "built": "2026-12-28T08:33:40Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "guadeloupe.1m.hxb",
+      "sha256": "ad58a6e8eebb1ff70c3cd380d20395e2c4db7ed2c2b8b034c1ab5e251a911bf8",
+      "size": 5891936
+     },
+     {
+      "name": "guadeloupe.route",
+      "sha256": "a457a83b90fa2be1c23fd6e7569fdfbaf82c0d074f81faab726ada658e759d5e",
+      "size": 1144464
+     },
+     {
+      "name": "guadeloupe.areas",
+      "sha256": "80ba3bbf339768b3dfe9300b7f92bd711b27f57a75f2ea2a9e86dcce125f096b",
+      "size": 8421
+     },
+     {
+      "name": "guadeloupe.search",
+      "sha256": "58ba85f3e28b9ca861a7fed1bdfbf86330c5dc734a04c5e9aa766cbfd6badcba",
+      "size": 1780801
+     },
+     {
+      "name": "guadeloupe.coverage.geojson",
+      "sha256": "c91030f2af196512d513662234cecace3ce4161b7f994af5325bc87e10a4d9d6",
+      "size": 1192
+     }
+    ],
+    "name": "guadeloupe.tar.zst",
+    "sha256": "4c21294188717b34ed8bcd5fb703edf20863f93a2d64b447882d6eb87da88edc",
+    "size": 7594426
+   },
+   "epoch": "72940944268ad4c4",
+   "epoch_started": "2026-12-18T18:10:20Z",
+   "files": {
+    "areas": {
+     "name": "guadeloupe.areas",
+     "sha256": "80ba3bbf339768b3dfe9300b7f92bd711b27f57a75f2ea2a9e86dcce125f096b",
+     "size": 8421
+    },
+    "hxb": {
+     "logical_sha256": "1635af0b627bad89ebbf6d197ad87a86cb7359b3c3eb2cac93641e38764e87b5",
+     "name": "guadeloupe.1m.hxb",
+     "sha256": "ad58a6e8eebb1ff70c3cd380d20395e2c4db7ed2c2b8b034c1ab5e251a911bf8",
+     "size": 5891936
+    },
+    "route": {
+     "name": "guadeloupe.route",
+     "sha256": "a457a83b90fa2be1c23fd6e7569fdfbaf82c0d074f81faab726ada658e759d5e",
+     "size": 1144464
+    },
+    "search": {
+     "name": "guadeloupe.search",
+     "sha256": "58ba85f3e28b9ca861a7fed1bdfbf86330c5dc734a04c5e9aa766cbfd6badcba",
+     "size": 1780801
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "41d0e6c46b67ad95ceacae64186048c146c4e910ac289c7973c77cf1e5b5eebd",
+      "from": "20261227T0200Z",
+      "name": "guadeloupe.areas.from-41d0e6c46b67.patch",
+      "sha256": "a92fd86f569ffd7a0aa8d3e1a255d406dd7b88596e7972b66e605a7204de44e9",
+      "size": 161
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f60c06172f86f3f9226559e6651d9c22795deec3c3d8e830483212f60483b52b",
+      "from": "20261227T0200Z",
+      "name": "guadeloupe.1m.from-f60c06172f86.patch",
+      "sha256": "5c4beb17a5957da791e831c2b243d0947e1366941c72b78459482d9927f9e987",
+      "size": 276757
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "8f227f00fc5e07794d1c47159baf3051a7529eee515a74bb3713951d97ddc52b",
+      "from": "20261227T0200Z",
+      "name": "guadeloupe.route.from-8f227f00fc5e.patch",
+      "sha256": "88e4bf63da883bd2459a0bd74192e5ad9e12f403f6978a51af57efd3a40c2403",
+      "size": 2175
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "fcc0e21f08d7f0ce2ee9b25109cfac21f62b0206f5102f2e866e34696addcf5d",
+      "from": "20261227T0200Z",
+      "name": "guadeloupe.search.from-fcc0e21f08d7.patch",
+      "sha256": "73c1477a4448a6a8e860e8c8d4942ea7892668a03e2ecb7867e214f772a016aa",
+      "size": 2691
+     }
+    ]
+   },
+   "region": "guadeloupe",
+   "release": "data-2026-12-28-r52253548918",
+   "sequenceNumber": 125281,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T08:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "72940944268ad4c4",
+ "region": "guadeloupe",
+ "schema": 1
+}
