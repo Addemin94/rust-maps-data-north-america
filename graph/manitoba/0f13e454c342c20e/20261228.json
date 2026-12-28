@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T0800Z",
+   "built": "2026-12-28T08:23:16Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "manitoba.1m.hxb",
+      "sha256": "80a8d3308b1685f503e2583ba383cb85a2dc90a1568d31e381e8cfa2fdf3e3c3",
+      "size": 47924950
+     },
+     {
+      "name": "manitoba.route",
+      "sha256": "c8e6dbcad0aa8aa2ac28e5970a3de7bd66c211720bac19e373b405c1ab8d6515",
+      "size": 8291528
+     },
+     {
+      "name": "manitoba.areas",
+      "sha256": "d93924f415acd47b8f7f3705a2369552297200cc5a0da21985f70b5d64c1a6c1",
+      "size": 30467
+     },
+     {
+      "name": "manitoba.search",
+      "sha256": "bb10eb7c6b604e6cc431acef8a42f88a2220c2f89e5211ec431baadae6e725d5",
+      "size": 5892620
+     },
+     {
+      "name": "manitoba.coverage.geojson",
+      "sha256": "c261fb14044463d05969bf3437dc989dcb4c0f18389b3b03ebef599fb3d2de76",
+      "size": 1537
+     }
+    ],
+    "name": "manitoba.tar.zst",
+    "sha256": "d226bf92b0002c7e62467d90e0ed1330fe731bdfb074fb2724993732b3d8959c",
+    "size": 57139342
+   },
+   "epoch": "0f13e454c342c20e",
+   "epoch_started": "2026-12-18T18:04:34Z",
+   "files": {
+    "areas": {
+     "name": "manitoba.areas",
+     "sha256": "d93924f415acd47b8f7f3705a2369552297200cc5a0da21985f70b5d64c1a6c1",
+     "size": 30467
+    },
+    "hxb": {
+     "logical_sha256": "531e42c9054131ba2b6f973ade446a6b439a7c46f70a937d6857e9acfe63dfa4",
+     "name": "manitoba.1m.hxb",
+     "sha256": "80a8d3308b1685f503e2583ba383cb85a2dc90a1568d31e381e8cfa2fdf3e3c3",
+     "size": 47924950
+    },
+    "route": {
+     "name": "manitoba.route",
+     "sha256": "c8e6dbcad0aa8aa2ac28e5970a3de7bd66c211720bac19e373b405c1ab8d6515",
+     "size": 8291528
+    },
+    "search": {
+     "name": "manitoba.search",
+     "sha256": "bb10eb7c6b604e6cc431acef8a42f88a2220c2f89e5211ec431baadae6e725d5",
+     "size": 5892620
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "094008ac01bddee8fc7f400806ab85a05ce46c1e5474611ee8aee61bb45590dc",
+      "from": "20261227T0200Z",
+      "name": "manitoba.areas.from-094008ac01bd.patch",
+      "sha256": "d0acf64eb579bd35aa670f11c5ff010d52c643a8f623c83819b24eb8d7c4d7f5",
+      "size": 235
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "2d88ece9b68875011be85888d6aac8652cf27c47d5500a0e6967b23e5e8e592e",
+      "from": "20261227T0200Z",
+      "name": "manitoba.1m.from-2d88ece9b688.patch",
+      "sha256": "61fa123de5f266fddc3df6cda448d68bc6a307a00450b2da71af12501c65f134",
+      "size": 927837
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "a88918022d456d0c9f259e8079efb6a3b574f6a5d557dc6db2dbd72f3ed684f5",
+      "from": "20261227T0200Z",
+      "name": "manitoba.route.from-a88918022d45.patch",
+      "sha256": "4f0ddd1be8a5dcb0789d1ffcfcf1316f69e8473054e2e11a30741c83a8491079",
+      "size": 107836
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "cc59b568ef2a1426ad9a3bca114b0f72c9bffc62f4dd8038dca89bdc3b619d3f",
+      "from": "20261227T0200Z",
+      "name": "manitoba.search.from-cc59b568ef2a.patch",
+      "sha256": "2620a315bb67202b3ef33096ad94adc1dd569a080d6159e731973fda9047116e",
+      "size": 1892
+     }
+    ]
+   },
+   "region": "manitoba",
+   "release": "data-2026-12-28-r52253548918",
+   "sequenceNumber": 125281,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T08:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "0f13e454c342c20e",
+ "region": "manitoba",
+ "schema": 1
+}
