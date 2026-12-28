@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T0800Z",
+   "built": "2026-12-28T08:17:43Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "washington.1m.hxb",
+      "sha256": "88d6db028ceb0f3962b55965b2f785a71a29736dea0e4db22df483a18f30214a",
+      "size": 91914375
+     },
+     {
+      "name": "washington.route",
+      "sha256": "d3f4f1177ffb34b345c494652a109f886a8105d51d12f60b6cacef0a04329fee",
+      "size": 50425856
+     },
+     {
+      "name": "washington.areas",
+      "sha256": "4b1275a377c1f770d2aef0ff5a822ce19463fe8a804b95a7e747b0b6f1a147d9",
+      "size": 28480
+     },
+     {
+      "name": "washington.search",
+      "sha256": "cb3ec2afd0877ca597151a2f9589fcb8053e51fb311ff16757fefb85f8a4d2de",
+      "size": 40637592
+     },
+     {
+      "name": "washington.coverage.geojson",
+      "sha256": "44f67ad677824d8b268832a849f9a8b31ac350eea21ea32a2ee0bd88714ec329",
+      "size": 34494
+     }
+    ],
+    "name": "washington.tar.zst",
+    "sha256": "b9a8fc275e36c5fae09c7426931e2b17c463dcdd8b072814e3ab8eb1c0e63274",
+    "size": 145377099
+   },
+   "epoch": "37bdb7be3175b1b5",
+   "epoch_started": "2026-12-18T18:00:09Z",
+   "files": {
+    "areas": {
+     "name": "washington.areas",
+     "sha256": "4b1275a377c1f770d2aef0ff5a822ce19463fe8a804b95a7e747b0b6f1a147d9",
+     "size": 28480
+    },
+    "hxb": {
+     "logical_sha256": "fa455fe98e899ed3cf58ca70f6063394d5f3a998b1e3ecc2987bb225f6c4fa8e",
+     "name": "washington.1m.hxb",
+     "sha256": "88d6db028ceb0f3962b55965b2f785a71a29736dea0e4db22df483a18f30214a",
+     "size": 91914375
+    },
+    "route": {
+     "name": "washington.route",
+     "sha256": "d3f4f1177ffb34b345c494652a109f886a8105d51d12f60b6cacef0a04329fee",
+     "size": 50425856
+    },
+    "search": {
+     "name": "washington.search",
+     "sha256": "cb3ec2afd0877ca597151a2f9589fcb8053e51fb311ff16757fefb85f8a4d2de",
+     "size": 40637592
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "cf9e061890004f0a5c89d460fe12d8aa93ad4d39ca4da79804cc23f5eaf79b80",
+      "from": "20261227T0200Z",
+      "name": "washington.areas.from-cf9e06189000.patch",
+      "sha256": "371a01c8406d33068a03a765491dd0f6d8d1c61abf805383158eca64e1cb0dfa",
+      "size": 212
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "5e78b2255a7095143103d6bf8f4e61e4e74bf326ebbc5e9c7721162fffbdcfc8",
+      "from": "20261227T0200Z",
+      "name": "washington.1m.from-5e78b2255a70.patch",
+      "sha256": "fa872fe987a5edfd98213ad64297ff161fb3479be5896399ad836fe1d20080e7",
+      "size": 5896805
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "29283f6ec893289064b935a0a41ac9eba6c548fa28df1acd615fe2215b39ad41",
+      "from": "20261227T0200Z",
+      "name": "washington.route.from-29283f6ec893.patch",
+      "sha256": "b96684609f54e90dc1a577e06bbdc971693b6c9861d2c34679f94bc9ac4fe7c8",
+      "size": 115552
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "655626d64c397f3a905e3bce2578d244e5e247f920a2a4c53dbb54555afe8862",
+      "from": "20261227T0200Z",
+      "name": "washington.search.from-655626d64c39.patch",
+      "sha256": "4a863d95ec76ce765b5b471d345453f108f1205e5a09295f147a50544d3f6802",
+      "size": 4868
+     }
+    ]
+   },
+   "region": "washington",
+   "release": "data-2026-12-28-r52253548918",
+   "sequenceNumber": 125281,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T08:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "37bdb7be3175b1b5",
+ "region": "washington",
+ "schema": 1
+}
