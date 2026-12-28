@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T0800Z",
+   "built": "2026-12-28T08:16:26Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "colorado.1m.hxb",
+      "sha256": "4ecd319dea0bde491d2daa13c6f5bcfbe749b9324a6b239da8fda3afacd89ab0",
+      "size": 89689215
+     },
+     {
+      "name": "colorado.route",
+      "sha256": "4136babf3cf3344918d7ad2c2d00e3082c95da7f274c61407b2465bc0b2e556c",
+      "size": 46633752
+     },
+     {
+      "name": "colorado.areas",
+      "sha256": "d243f43afa8e2931b882af9562b80c0ff1acc5ca8b99f7a16c0a04e1ac3d6728",
+      "size": 24036
+     },
+     {
+      "name": "colorado.search",
+      "sha256": "e0ecaa35fdb0c6a621f55406833b9e4bd7668a02b3bb844ec6d707233ad3976e",
+      "size": 27857475
+     },
+     {
+      "name": "colorado.coverage.geojson",
+      "sha256": "3c252bca6ae6c39f13d1d9b79625891eb559e42b32301df52573b72b19887330",
+      "size": 771
+     }
+    ],
+    "name": "colorado.tar.zst",
+    "sha256": "4969ee29f17f21aa850cf8e69f5b27969a4634af9fa106e41e34eb6d9326d1d9",
+    "size": 136426243
+   },
+   "epoch": "693188fa168b3416",
+   "epoch_started": "2026-12-18T17:58:17Z",
+   "files": {
+    "areas": {
+     "name": "colorado.areas",
+     "sha256": "d243f43afa8e2931b882af9562b80c0ff1acc5ca8b99f7a16c0a04e1ac3d6728",
+     "size": 24036
+    },
+    "hxb": {
+     "logical_sha256": "d53018812aa4aba20d4aa0633a6d792df3a5840efc73f2816633eb9403d5de88",
+     "name": "colorado.1m.hxb",
+     "sha256": "4ecd319dea0bde491d2daa13c6f5bcfbe749b9324a6b239da8fda3afacd89ab0",
+     "size": 89689215
+    },
+    "route": {
+     "name": "colorado.route",
+     "sha256": "4136babf3cf3344918d7ad2c2d00e3082c95da7f274c61407b2465bc0b2e556c",
+     "size": 46633752
+    },
+    "search": {
+     "name": "colorado.search",
+     "sha256": "e0ecaa35fdb0c6a621f55406833b9e4bd7668a02b3bb844ec6d707233ad3976e",
+     "size": 27857475
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "8110a72a3a7ea030884fa022578e1f4073ca5a3515b6daf5a0ba2a29790072f3",
+      "from": "20261227T0200Z",
+      "name": "colorado.areas.from-8110a72a3a7e.patch",
+      "sha256": "f8f217c836810180209a5dafd3a343a40605101dc477e929bf24c0a5a17ad07d",
+      "size": 196
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "0159a0c6b173e6e04c39e0a09ebee824d79a829a6802c993d150dae9570c061b",
+      "from": "20261227T0200Z",
+      "name": "colorado.1m.from-0159a0c6b173.patch",
+      "sha256": "7e2d9b7213c552091196aa8f70e63b56b4a7ab207591d2ad1047d4abbc6aee69",
+      "size": 4929036
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "533167659af786462c6d6c916c93b7ed639705402f8c6e7d0325750c3bb8f26b",
+      "from": "20261227T0200Z",
+      "name": "colorado.route.from-533167659af7.patch",
+      "sha256": "c7bac233aa3c7a53aa64f84b97a1ca5e057c470718d31df4eca4a7dd581f4aed",
+      "size": 4237609
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "3d6f3ae2289b85abb02aedd70cd1529e27886c65489e2a7d083a9c36de8ca33b",
+      "from": "20261227T0200Z",
+      "name": "colorado.search.from-3d6f3ae2289b.patch",
+      "sha256": "ea4e55fedf2f5db7a7409991b6bf97d9fb05386e1ae6c0538d2cc3165448bbb4",
+      "size": 3200
+     }
+    ]
+   },
+   "region": "colorado",
+   "release": "data-2026-12-28-r52253548918",
+   "sequenceNumber": 125281,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T08:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "693188fa168b3416",
+ "region": "colorado",
+ "schema": 1
+}
