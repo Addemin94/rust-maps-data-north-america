@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T0800Z",
+   "built": "2026-12-28T08:12:50Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "mexico.1m.hxb",
+      "sha256": "de4daa2db396ea20d0656d23b3558484d9f6c1acecdc72567a00ef6da727e7ba",
+      "size": 168437373
+     },
+     {
+      "name": "mexico.route",
+      "sha256": "e1b44c9a6db13a2149ef2165bd1fffd7e89a990ef739d9c8b2b52b91fc91a3df",
+      "size": 156200104
+     },
+     {
+      "name": "mexico.areas",
+      "sha256": "04f51d259313e874c71f5fc6ea9d891b1302cd2b158049aae6e1f4059eb380ea",
+      "size": 409595
+     },
+     {
+      "name": "mexico.search",
+      "sha256": "573323f1d8b8679f8c021bad0708308258522e5a35d3cbe12e4c83442bdc7f6c",
+      "size": 113858870
+     },
+     {
+      "name": "mexico.coverage.geojson",
+      "sha256": "48da6062e1673c9ed59ea53ba994539bacdf12ec41a4eb8427f6133b18e54172",
+      "size": 6186
+     }
+    ],
+    "name": "mexico.tar.zst",
+    "sha256": "7d8712745d8c70a8f7455f80d08e1becd8711e10e79cc9f2a693f3eb55b7f1b4",
+    "size": 319641701
+   },
+   "epoch": "da5c966b452725e3",
+   "epoch_started": "2026-12-18T17:55:29Z",
+   "files": {
+    "areas": {
+     "name": "mexico.areas",
+     "sha256": "04f51d259313e874c71f5fc6ea9d891b1302cd2b158049aae6e1f4059eb380ea",
+     "size": 409595
+    },
+    "hxb": {
+     "logical_sha256": "583895bd43427d0bca8a58b6593728c50cbe54c1d68217d2cd4b7f0b2ce4836e",
+     "name": "mexico.1m.hxb",
+     "sha256": "de4daa2db396ea20d0656d23b3558484d9f6c1acecdc72567a00ef6da727e7ba",
+     "size": 168437373
+    },
+    "route": {
+     "name": "mexico.route",
+     "sha256": "e1b44c9a6db13a2149ef2165bd1fffd7e89a990ef739d9c8b2b52b91fc91a3df",
+     "size": 156200104
+    },
+    "search": {
+     "name": "mexico.search",
+     "sha256": "573323f1d8b8679f8c021bad0708308258522e5a35d3cbe12e4c83442bdc7f6c",
+     "size": 113858870
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "54f81cd23e79bdb45859326389fbccc11bb8207ce7f1a56b5f76735fc3265709",
+      "from": "20261227T0200Z",
+      "name": "mexico.areas.from-54f81cd23e79.patch",
+      "sha256": "893ed3b85a5d60bb0f2f25aef339c9feb95cc9d462de5d01017fc2405ebf88ff",
+      "size": 3564
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "1b037a43ea69fb8b6599138a93ee2a4c0a03b7aa35449443f07b64f3ea8e96de",
+      "from": "20261227T0200Z",
+      "name": "mexico.1m.from-1b037a43ea69.patch",
+      "sha256": "a7ef2e8adb334bd39a18ec5bf80703c82957266dac73175fe039289457188dc1",
+      "size": 1855939
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "ce797728341a2d15fada995e1da05848250a95859db1c01a10f18fbca72fbb66",
+      "from": "20261227T0200Z",
+      "name": "mexico.route.from-ce797728341a.patch",
+      "sha256": "5e839dd66028b4afa81dc10dac4ddfa36a2e8cb5059264186718d804b171ea92",
+      "size": 164880
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "cbd778f89f1ca7a287ab7300601aa1019da846e111c73f57a80c4d04f7bcb26e",
+      "from": "20261227T0200Z",
+      "name": "mexico.search.from-cbd778f89f1c.patch",
+      "sha256": "20ef5a57fcb3cacf43963b8e1b366f01b93026dc09fb7e70e879d0ea25f66139",
+      "size": 6763
+     }
+    ]
+   },
+   "region": "mexico",
+   "release": "data-2026-12-28-r52253548918",
+   "sequenceNumber": 125281,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T08:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "da5c966b452725e3",
+ "region": "mexico",
+ "schema": 1
+}
