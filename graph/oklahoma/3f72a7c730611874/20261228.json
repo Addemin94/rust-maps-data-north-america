@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T0800Z",
+   "built": "2026-12-28T08:25:02Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "oklahoma.1m.hxb",
+      "sha256": "d9ae75e3cd1959362df240dc59a547af4d36ffba1f4dba7f6c3af1becd591800",
+      "size": 39160004
+     },
+     {
+      "name": "oklahoma.route",
+      "sha256": "7a621c317510e00a406cd58235229581b0ea60f4e9dcfe53bd435a759fa1548b",
+      "size": 29368104
+     },
+     {
+      "name": "oklahoma.areas",
+      "sha256": "ca4d2aee3feff7bcbb69a2107352f935f5abd5353da378e689f3320313ceaa42",
+      "size": 48024
+     },
+     {
+      "name": "oklahoma.search",
+      "sha256": "c76a4a00e22ed94225857d47ccb2e73ed0d2f032575ba4307d63eda24bc97a5d",
+      "size": 11432720
+     },
+     {
+      "name": "oklahoma.coverage.geojson",
+      "sha256": "93c1085d71566be94542d1d8f9a2007da0a5157f3a95b9d5ce27332f83b23b8a",
+      "size": 49867
+     }
+    ],
+    "name": "oklahoma.tar.zst",
+    "sha256": "33d00a504a430dfff3b4c8ef0c180f8768feb6bd2a986b004f66714aeb3fa2bf",
+    "size": 64733588
+   },
+   "epoch": "3f72a7c730611874",
+   "epoch_started": "2026-12-18T18:05:23Z",
+   "files": {
+    "areas": {
+     "name": "oklahoma.areas",
+     "sha256": "ca4d2aee3feff7bcbb69a2107352f935f5abd5353da378e689f3320313ceaa42",
+     "size": 48024
+    },
+    "hxb": {
+     "logical_sha256": "674b1e89d66285b028ef70fa16b2953f73aa1ec00582846caf1f2c61484235ce",
+     "name": "oklahoma.1m.hxb",
+     "sha256": "d9ae75e3cd1959362df240dc59a547af4d36ffba1f4dba7f6c3af1becd591800",
+     "size": 39160004
+    },
+    "route": {
+     "name": "oklahoma.route",
+     "sha256": "7a621c317510e00a406cd58235229581b0ea60f4e9dcfe53bd435a759fa1548b",
+     "size": 29368104
+    },
+    "search": {
+     "name": "oklahoma.search",
+     "sha256": "c76a4a00e22ed94225857d47ccb2e73ed0d2f032575ba4307d63eda24bc97a5d",
+     "size": 11432720
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d1b9491c87d40ff9bbf291d915eb9465df1d4b5c2fef64ec9880df8e4757825e",
+      "from": "20261227T0200Z",
+      "name": "oklahoma.areas.from-d1b9491c87d4.patch",
+      "sha256": "a613371f38f3365affa92bcc93eef14919822361d9a8cb1609437d0fcf54552a",
+      "size": 1036
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "87a75e4cc489f3febd35c10652c4933c3ad12bcb744241a3c18d5332f3798ca5",
+      "from": "20261227T0200Z",
+      "name": "oklahoma.1m.from-87a75e4cc489.patch",
+      "sha256": "70161fad74191ee8249ee8f693ad270c199a7a77de8ab164ac6629be4e351399",
+      "size": 1638981
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "61e178f0e12f0a96d6b4a601502da884b1d03a1e79accc7922bc5dbeb3746adc",
+      "from": "20261227T0200Z",
+      "name": "oklahoma.route.from-61e178f0e12f.patch",
+      "sha256": "5b895a0e668da4eb4e4ed49e7e6b90b1e89bad33443ca6d7cebd3ca08bdd9599",
+      "size": 59064
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "421c3cadad8567278235e22be109e355966b682813fad474b66636d252d7a122",
+      "from": "20261227T0200Z",
+      "name": "oklahoma.search.from-421c3cadad85.patch",
+      "sha256": "f7d226f72bf775cde598ce64c98a0e97446c45d23688418a8a8c8183fda48513",
+      "size": 4364
+     }
+    ]
+   },
+   "region": "oklahoma",
+   "release": "data-2026-12-28-r52253548918",
+   "sequenceNumber": 125281,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T08:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "3f72a7c730611874",
+ "region": "oklahoma",
+ "schema": 1
+}
