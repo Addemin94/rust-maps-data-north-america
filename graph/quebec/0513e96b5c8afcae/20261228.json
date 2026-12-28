@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T0800Z",
+   "built": "2026-12-28T08:12:24Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "quebec.1m.hxb",
+      "sha256": "ebf42881d202f2ba6d818f9b84246bce189d73793fa9d6604ce23043fec4dcb8",
+      "size": 269093187
+     },
+     {
+      "name": "quebec.route",
+      "sha256": "5d9a2fa0800b087702c251eace25f82154078cff44de6ba055906aad925729d2",
+      "size": 43328512
+     },
+     {
+      "name": "quebec.areas",
+      "sha256": "5d84cfc634f7acf062f9630b7929c07ea8c740f5740168033ca3bcec77bc4bc2",
+      "size": 120238
+     },
+     {
+      "name": "quebec.search",
+      "sha256": "ce1509ff373b3916b55382922b9787ceabc664329eb3c20eb02f3d05b065d625",
+      "size": 44658968
+     },
+     {
+      "name": "quebec.coverage.geojson",
+      "sha256": "ee7ebb2b4d23c76de0ce924307605eb0bb49a85eb81581d5a667883e36fcafe8",
+      "size": 21043
+     }
+    ],
+    "name": "quebec.tar.zst",
+    "sha256": "c5296a559cb2743244942405fc6227eec79a1283899907e52ccc84d87624f573",
+    "size": 321156565
+   },
+   "epoch": "0513e96b5c8afcae",
+   "epoch_started": "2026-12-18T17:55:39Z",
+   "files": {
+    "areas": {
+     "name": "quebec.areas",
+     "sha256": "5d84cfc634f7acf062f9630b7929c07ea8c740f5740168033ca3bcec77bc4bc2",
+     "size": 120238
+    },
+    "hxb": {
+     "logical_sha256": "74aea51e877970d893b4a4021c615e5792883964510349d5139644ea3841d0e1",
+     "name": "quebec.1m.hxb",
+     "sha256": "ebf42881d202f2ba6d818f9b84246bce189d73793fa9d6604ce23043fec4dcb8",
+     "size": 269093187
+    },
+    "route": {
+     "name": "quebec.route",
+     "sha256": "5d9a2fa0800b087702c251eace25f82154078cff44de6ba055906aad925729d2",
+     "size": 43328512
+    },
+    "search": {
+     "name": "quebec.search",
+     "sha256": "ce1509ff373b3916b55382922b9787ceabc664329eb3c20eb02f3d05b065d625",
+     "size": 44658968
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d224e95dbfd133b9a9618fbd71746947b09f8de9fb481c67f9a68a161453cf1b",
+      "from": "20261227T0200Z",
+      "name": "quebec.areas.from-d224e95dbfd1.patch",
+      "sha256": "d0e8a2d6e961b130f405dcc61e69c9848f8066db469931c3412a540497fb8de8",
+      "size": 2037
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "b41e0ebedcf276bd45f140cbea19f1149438f662a2cc9f06a24b60c90c93c5e5",
+      "from": "20261227T0200Z",
+      "name": "quebec.1m.from-b41e0ebedcf2.patch",
+      "sha256": "34acfce2af69fd96796599e9e4b825beb9485852c4052d9b3819e1d358f08cf5",
+      "size": 10714035
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "d46c05ac54e6cc668de91719764446cbc02fd5ba960c8e14f06308ac470fa432",
+      "from": "20261227T0200Z",
+      "name": "quebec.route.from-d46c05ac54e6.patch",
+      "sha256": "adf0e724bdf8de78642ba225710c06f0980a616daa5f72c95440c6594ae17a50",
+      "size": 271217
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "8a659f4e7ecb7ab48be65cfd3cf02cc9440a0ca98fd3afb5fd75f93b5a00bd98",
+      "from": "20261227T0200Z",
+      "name": "quebec.search.from-8a659f4e7ecb.patch",
+      "sha256": "00c3cf93c9c2e0309979dd655285f1110ed75fd092b5d2b9fa209ff43fb8f761",
+      "size": 13140
+     }
+    ]
+   },
+   "region": "quebec",
+   "release": "data-2026-12-28-r52253548918",
+   "sequenceNumber": 125281,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T08:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "0513e96b5c8afcae",
+ "region": "quebec",
+ "schema": 1
+}
