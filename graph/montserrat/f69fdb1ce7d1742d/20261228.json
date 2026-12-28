@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T0800Z",
+   "built": "2026-12-28T08:37:18Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "montserrat.1m.hxb",
+      "sha256": "29bfdf8bd22809fffe91bef7d8ce2a1cffb608bf1a653cd14bfdf699da8dba4e",
+      "size": 193929
+     },
+     {
+      "name": "montserrat.route",
+      "sha256": "861d34e2773d11be63cf5bf19bb5a0136a6a47132064b24a2763828169519f5b",
+      "size": 17568
+     },
+     {
+      "name": "montserrat.areas",
+      "sha256": "715879f71ffbbff504bdc6d8225f16ddf3c446022394251f19aec2f34fc65cd9",
+      "size": 363
+     },
+     {
+      "name": "montserrat.search",
+      "sha256": "ca5d4eff480b467850f6e541042931d91a5b3c647d09bd274f1381efd6ef262d",
+      "size": 37896
+     },
+     {
+      "name": "montserrat.coverage.geojson",
+      "sha256": "d25a363bb840b7606e2bf4698d5d4ac6c7f4e790eafef77e3b6e24fde95a5adb",
+      "size": 963
+     }
+    ],
+    "name": "montserrat.tar.zst",
+    "sha256": "b8c32e4d654c7933677c482b578c54de2a70eeb9319d4857d0c417036ffdddcf",
+    "size": 225292
+   },
+   "epoch": "f69fdb1ce7d1742d",
+   "epoch_started": "2026-12-18T18:11:49Z",
+   "files": {
+    "areas": {
+     "name": "montserrat.areas",
+     "sha256": "715879f71ffbbff504bdc6d8225f16ddf3c446022394251f19aec2f34fc65cd9",
+     "size": 363
+    },
+    "hxb": {
+     "logical_sha256": "8a89f42ad1c5d4b087fae6c8c00e7c70f1a9f23fd6ca1d4e3386cced4e26e9a8",
+     "name": "montserrat.1m.hxb",
+     "sha256": "29bfdf8bd22809fffe91bef7d8ce2a1cffb608bf1a653cd14bfdf699da8dba4e",
+     "size": 193929
+    },
+    "route": {
+     "name": "montserrat.route",
+     "sha256": "861d34e2773d11be63cf5bf19bb5a0136a6a47132064b24a2763828169519f5b",
+     "size": 17568
+    },
+    "search": {
+     "name": "montserrat.search",
+     "sha256": "ca5d4eff480b467850f6e541042931d91a5b3c647d09bd274f1381efd6ef262d",
+     "size": 37896
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "715879f71ffbbff504bdc6d8225f16ddf3c446022394251f19aec2f34fc65cd9",
+      "from": "20261227T0200Z",
+      "name": "montserrat.areas.from-715879f71ffb.patch",
+      "sha256": "063a33491585052e90a1e84d74ef330d0ab79f31e66a59efedd0d644e9983b1b",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "29bfdf8bd22809fffe91bef7d8ce2a1cffb608bf1a653cd14bfdf699da8dba4e",
+      "from": "20261227T0200Z",
+      "name": "montserrat.1m.from-29bfdf8bd228.patch",
+      "sha256": "e8e7384a8027727bc8aeac00858adfcb55372f6d31f3e52bd54ef36da002c6e6",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "9e7d1146e4efc94e0bfa371bc61bd10b2b151d67527787f1a8bda5d5d2d5b822",
+      "from": "20261227T0200Z",
+      "name": "montserrat.route.from-9e7d1146e4ef.patch",
+      "sha256": "d2c18c6a34f210ab51cccee316f0ad00be12497a1a4378408729d4d0d6b762c5",
+      "size": 1444
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "ca5d4eff480b467850f6e541042931d91a5b3c647d09bd274f1381efd6ef262d",
+      "from": "20261227T0200Z",
+      "name": "montserrat.search.from-ca5d4eff480b.patch",
+      "sha256": "0d132d0faeccf8ee2a0815f0ca70885cb7fbcf8b9d3003e9b217164289eed332",
+      "size": 589
+     }
+    ]
+   },
+   "region": "montserrat",
+   "release": "data-2026-12-28-r52253548918",
+   "sequenceNumber": 125281,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T08:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "f69fdb1ce7d1742d",
+ "region": "montserrat",
+ "schema": 1
+}
