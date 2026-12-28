@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T0800Z",
+   "built": "2026-12-28T08:20:46Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "wisconsin.1m.hxb",
+      "sha256": "9d08aa6c7edcea45010c81b3c873d31858b445d6a64b6ee85bcf60347656ec5c",
+      "size": 70387145
+     },
+     {
+      "name": "wisconsin.route",
+      "sha256": "70ce34d0baeb272ba00a0b8886d3d95df17bbb6a7dfc435ff80862dabe50952f",
+      "size": 48792936
+     },
+     {
+      "name": "wisconsin.areas",
+      "sha256": "d421eba82dc9dfe8e5e10a81a5438a317a8824bb20229d6453ae7096517b912c",
+      "size": 163499
+     },
+     {
+      "name": "wisconsin.search",
+      "sha256": "98293dc6c7946190a996fa8f0c328824c146ef0229fb5d725090956ea337f9d2",
+      "size": 25792407
+     },
+     {
+      "name": "wisconsin.coverage.geojson",
+      "sha256": "4a488b1378d90d2ed9e52fefaa4e47b2da35f0516272a4f76ddb1f498783b035",
+      "size": 47744
+     }
+    ],
+    "name": "wisconsin.tar.zst",
+    "sha256": "2df713f3742d52386ad25120a08906492030b53527c313a267d33a6d8dd7f336",
+    "size": 117743178
+   },
+   "epoch": "e39eaedda17ab601",
+   "epoch_started": "2026-12-18T18:03:04Z",
+   "files": {
+    "areas": {
+     "name": "wisconsin.areas",
+     "sha256": "d421eba82dc9dfe8e5e10a81a5438a317a8824bb20229d6453ae7096517b912c",
+     "size": 163499
+    },
+    "hxb": {
+     "logical_sha256": "6f241d3998767055aa6e6d6e9484e0cb0e1ad6ae76d3ece6c0a5ea00e2a6e7e9",
+     "name": "wisconsin.1m.hxb",
+     "sha256": "9d08aa6c7edcea45010c81b3c873d31858b445d6a64b6ee85bcf60347656ec5c",
+     "size": 70387145
+    },
+    "route": {
+     "name": "wisconsin.route",
+     "sha256": "70ce34d0baeb272ba00a0b8886d3d95df17bbb6a7dfc435ff80862dabe50952f",
+     "size": 48792936
+    },
+    "search": {
+     "name": "wisconsin.search",
+     "sha256": "98293dc6c7946190a996fa8f0c328824c146ef0229fb5d725090956ea337f9d2",
+     "size": 25792407
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "ad4184d674e20f0f9f1b2ba3ab8bf2eb518f5c58f22b56181c1c4e15a49aa5c4",
+      "from": "20261227T0200Z",
+      "name": "wisconsin.areas.from-ad4184d674e2.patch",
+      "sha256": "f56c2ee1014cf0f40fe42454d29cca9720d54d7e26607a8a535c5e5e4b06a5cd",
+      "size": 4234
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "48b1041a86b9999a0b26c53c2582c6a01a84ff6a1d8a3418760f0cda7d905ed2",
+      "from": "20261227T0200Z",
+      "name": "wisconsin.1m.from-48b1041a86b9.patch",
+      "sha256": "374820dd316b647e671b18df1d77091503f083504cdf0f277735153b79f0d26c",
+      "size": 3018580
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "a6e682f7e719f5eed53761c53660e2302af14f03491c679d63b2be5810030854",
+      "from": "20261227T0200Z",
+      "name": "wisconsin.route.from-a6e682f7e719.patch",
+      "sha256": "dfc0777bc0db3d502391997c6fe2b9348b0320623e3403a51c574577e139d603",
+      "size": 266164
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "36b131ffc9f22cc360918b72028b81252a1299e28497863bfa88cb65db14cfc7",
+      "from": "20261227T0200Z",
+      "name": "wisconsin.search.from-36b131ffc9f2.patch",
+      "sha256": "c4b287d98729c5037b3a88058d8f9851fcece6bf2c66fa68fe7cc150e5e2c73d",
+      "size": 5233
+     }
+    ]
+   },
+   "region": "wisconsin",
+   "release": "data-2026-12-28-r52253548918",
+   "sequenceNumber": 125281,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T08:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "e39eaedda17ab601",
+ "region": "wisconsin",
+ "schema": 1
+}
