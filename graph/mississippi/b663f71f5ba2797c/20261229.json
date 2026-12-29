@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T0200Z",
+   "built": "2026-12-29T02:45:49Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "mississippi.1m.hxb",
+      "sha256": "e8d58a6a7b6ae49d720a949d707b66277c84fc70b0363fc60cef8716974a41fc",
+      "size": 20394833
+     },
+     {
+      "name": "mississippi.route",
+      "sha256": "0676e21f0215b7f4f27f11e560bc57e0d003cf9dafbca764e95cc82edd6f6813",
+      "size": 13204104
+     },
+     {
+      "name": "mississippi.areas",
+      "sha256": "e7d7f15d3b651de6ca50a6552448d39668f07fd19d30ada7c2d87e62d4f256bd",
+      "size": 19206
+     },
+     {
+      "name": "mississippi.search",
+      "sha256": "415218caa5001e3b585a06e50e718b9878b14aca1a3d4e990fedcd1f4f1349d5",
+      "size": 10090125
+     },
+     {
+      "name": "mississippi.coverage.geojson",
+      "sha256": "f034a8cca65a0b93f30dc27e68c7beeda52db1ba120cef6adf1f2c6b6548776a",
+      "size": 49077
+     }
+    ],
+    "name": "mississippi.tar.zst",
+    "sha256": "8e3448a93008280ddd6d975b72364b40c8cf958424d7b0f8a7fb70ed2a7e0cc9",
+    "size": 33504015
+   },
+   "epoch": "b663f71f5ba2797c",
+   "epoch_started": "2026-12-18T18:08:25Z",
+   "files": {
+    "areas": {
+     "name": "mississippi.areas",
+     "sha256": "e7d7f15d3b651de6ca50a6552448d39668f07fd19d30ada7c2d87e62d4f256bd",
+     "size": 19206
+    },
+    "hxb": {
+     "logical_sha256": "921389707d2151e43a8fa2fe0b4150c414e4cf702bf98c3ccc9084f6189c7ee7",
+     "name": "mississippi.1m.hxb",
+     "sha256": "e8d58a6a7b6ae49d720a949d707b66277c84fc70b0363fc60cef8716974a41fc",
+     "size": 20394833
+    },
+    "route": {
+     "name": "mississippi.route",
+     "sha256": "0676e21f0215b7f4f27f11e560bc57e0d003cf9dafbca764e95cc82edd6f6813",
+     "size": 13204104
+    },
+    "search": {
+     "name": "mississippi.search",
+     "sha256": "415218caa5001e3b585a06e50e718b9878b14aca1a3d4e990fedcd1f4f1349d5",
+     "size": 10090125
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "abc32a88ac26110309251759c6baff4a3544695dc744eabc659f45c11f376d90",
+      "from": "20261228T0800Z",
+      "name": "mississippi.areas.from-abc32a88ac26.patch",
+      "sha256": "a8997eb15e5d6f5a49d0bfcf8c309b2c45135fe774d3df9246c5646a136dc243",
+      "size": 156
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "5fb7dc334e6d3894afb2f4a4cb59e34278632ed0e8722f2f4a27e2dab3b566d1",
+      "from": "20261228T0800Z",
+      "name": "mississippi.1m.from-5fb7dc334e6d.patch",
+      "sha256": "5e04db5c0e977cf51b99491cac9efd867cf6c47b68aaaa87292f26c4557c59f0",
+      "size": 358258
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "8ee1edd574514155c217ca2c209c5c9cfd98d0853195e2e087b511e0dd5fdc5f",
+      "from": "20261228T0800Z",
+      "name": "mississippi.route.from-8ee1edd57451.patch",
+      "sha256": "fa49d272e955b1ce4ffc48775169c9da2adef5f69f9b435621474abbbed2ebf9",
+      "size": 21373
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "7bcea79337db8b10ea6f25558cec99a8760583cda105734ac4d62163003e63b0",
+      "from": "20261228T0800Z",
+      "name": "mississippi.search.from-7bcea79337db.patch",
+      "sha256": "118be45e8ce89488bd6b7d4176fde4291aed5d6cef775deb01feac44deeb6404",
+      "size": 1240
+     }
+    ]
+   },
+   "region": "mississippi",
+   "release": "data-2026-12-29-r52432789494",
+   "sequenceNumber": 125299,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T02:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "b663f71f5ba2797c",
+ "region": "mississippi",
+ "schema": 1
+}
