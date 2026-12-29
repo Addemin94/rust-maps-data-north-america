@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T0200Z",
+   "built": "2026-12-29T02:50:10Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "curacao.1m.hxb",
+      "sha256": "83814ba06f3a0d3c5cbeca1054e0cefcad6cdd36afdceb7606d25b842e2967f8",
+      "size": 1628974
+     },
+     {
+      "name": "curacao.route",
+      "sha256": "87040e19d18953aea7c6126e75c9de050835267237eb27286567ef3934e30f7e",
+      "size": 423192
+     },
+     {
+      "name": "curacao.areas",
+      "sha256": "65934f73a3efad4f056844c852fb9d0af741cf99bb2fe57692ea94d84c1a96bd",
+      "size": 198
+     },
+     {
+      "name": "curacao.search",
+      "sha256": "cbb955fcf8479cb70cd2eda9bbd5ac7c656038af608b3f6ea9d4095d04942e95",
+      "size": 644843
+     },
+     {
+      "name": "curacao.coverage.geojson",
+      "sha256": "d88351469dfed6c408bc257a23efc3b71740ace57c48a41826a9f1fb248dfe13",
+      "size": 1176
+     }
+    ],
+    "name": "curacao.tar.zst",
+    "sha256": "d46a9f702b2c55e3d7d9fd4c3661cda5d73138da14a3f59545a0aa8058f8d49b",
+    "size": 2306147
+   },
+   "epoch": "9b27af2bdd0957a4",
+   "epoch_started": "2026-12-18T18:10:53Z",
+   "files": {
+    "areas": {
+     "name": "curacao.areas",
+     "sha256": "65934f73a3efad4f056844c852fb9d0af741cf99bb2fe57692ea94d84c1a96bd",
+     "size": 198
+    },
+    "hxb": {
+     "logical_sha256": "d68a9fc79b04de71831a7941fff0b261a53db45170e87bb29e087e295b6f7bf8",
+     "name": "curacao.1m.hxb",
+     "sha256": "83814ba06f3a0d3c5cbeca1054e0cefcad6cdd36afdceb7606d25b842e2967f8",
+     "size": 1628974
+    },
+    "route": {
+     "name": "curacao.route",
+     "sha256": "87040e19d18953aea7c6126e75c9de050835267237eb27286567ef3934e30f7e",
+     "size": 423192
+    },
+    "search": {
+     "name": "curacao.search",
+     "sha256": "cbb955fcf8479cb70cd2eda9bbd5ac7c656038af608b3f6ea9d4095d04942e95",
+     "size": 644843
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "61919c3f8fc42fa400a518018610c9e3f722af7ca3b8a71acb33163ac3968944",
+      "from": "20261228T0800Z",
+      "name": "curacao.areas.from-61919c3f8fc4.patch",
+      "sha256": "b94e370dbb616399679a2154b7a8e8ea75660dd77a47aff5e700d8ad72c53f0c",
+      "size": 120
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "4f8c1b0fd446db3b9d8af2482a0da9440c1087c4cb87fb4bfe55389c34ff9b97",
+      "from": "20261228T0800Z",
+      "name": "curacao.1m.from-4f8c1b0fd446.patch",
+      "sha256": "3430963d5e70df5158e4c2e08008e935a983b64918103f1783888f0842936d8c",
+      "size": 59388
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "69152a52bd85088e34876904eddfdb8659ce6bb19d57b24f07ecfb10da95ad8a",
+      "from": "20261228T0800Z",
+      "name": "curacao.route.from-69152a52bd85.patch",
+      "sha256": "15aaedbff84d90af70a77c0dbfea804acc5e00231683f56b93be6cdab9dd3701",
+      "size": 1684
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e26a0726b708523c083dd74934a28ef0491b2db292763f071a468f2007079394",
+      "from": "20261228T0800Z",
+      "name": "curacao.search.from-e26a0726b708.patch",
+      "sha256": "ddee1dc0b368de66b2b216e56a888bf5677da61675e18366fb660cf8285126a1",
+      "size": 825
+     }
+    ]
+   },
+   "region": "curacao",
+   "release": "data-2026-12-29-r52432789494",
+   "sequenceNumber": 125299,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T02:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "9b27af2bdd0957a4",
+ "region": "curacao",
+ "schema": 1
+}
