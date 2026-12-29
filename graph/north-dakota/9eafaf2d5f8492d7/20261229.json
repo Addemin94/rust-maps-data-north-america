@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T0200Z",
+   "built": "2026-12-29T02:44:17Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "north-dakota.1m.hxb",
+      "sha256": "3641341c4f5c8c20c4c2be2dd81b5433357d1dc9ca5f254b3950d712a94333b8",
+      "size": 20309781
+     },
+     {
+      "name": "north-dakota.route",
+      "sha256": "9c42400dd3ba3aaf42df316488059c240a31a38c5944ee907b60e0f7c47be76b",
+      "size": 12766824
+     },
+     {
+      "name": "north-dakota.areas",
+      "sha256": "4aedc23ba91e3c210d7fb9e084b0875178aacb2e28bb8df411a33f5ab7545c29",
+      "size": 39818
+     },
+     {
+      "name": "north-dakota.search",
+      "sha256": "21a35aaccd1f57f887f0b749a71f8565e852a91c7d660e6a070f836d5a9c37e3",
+      "size": 3138871
+     },
+     {
+      "name": "north-dakota.coverage.geojson",
+      "sha256": "fb241004f3e9844b898ff8c970d4ea0ae3823d2bf73e109d6e2391940900b03d",
+      "size": 49815
+     }
+    ],
+    "name": "north-dakota.tar.zst",
+    "sha256": "b0809fe114f4c9debb4f831fde3447b56eaa0b0234e3ca44b882d5196fb7d74e",
+    "size": 30511154
+   },
+   "epoch": "9eafaf2d5f8492d7",
+   "epoch_started": "2026-12-18T18:07:18Z",
+   "files": {
+    "areas": {
+     "name": "north-dakota.areas",
+     "sha256": "4aedc23ba91e3c210d7fb9e084b0875178aacb2e28bb8df411a33f5ab7545c29",
+     "size": 39818
+    },
+    "hxb": {
+     "logical_sha256": "fb0669858466b9f29de769013e8fcfe53eda1768d53ffbba662c72ca1444cfc6",
+     "name": "north-dakota.1m.hxb",
+     "sha256": "3641341c4f5c8c20c4c2be2dd81b5433357d1dc9ca5f254b3950d712a94333b8",
+     "size": 20309781
+    },
+    "route": {
+     "name": "north-dakota.route",
+     "sha256": "9c42400dd3ba3aaf42df316488059c240a31a38c5944ee907b60e0f7c47be76b",
+     "size": 12766824
+    },
+    "search": {
+     "name": "north-dakota.search",
+     "sha256": "21a35aaccd1f57f887f0b749a71f8565e852a91c7d660e6a070f836d5a9c37e3",
+     "size": 3138871
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "efc830252f79031868818263c214d43dfdafc157bc8779d547d7b13122ae3bda",
+      "from": "20261228T0800Z",
+      "name": "north-dakota.areas.from-efc830252f79.patch",
+      "sha256": "4d3440014e9578c5151c608a58f273522da643639e73b9cba2af24aca12b47f6",
+      "size": 349
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "144188b7674694e7163113e1d13c0731fa69adcd2d6ceba308c9e0da66b77f5a",
+      "from": "20261228T0800Z",
+      "name": "north-dakota.1m.from-144188b76746.patch",
+      "sha256": "bb2f9e722db14f26e2d2d1ba19c9a2e4f97b4179ce730b2d240f84cf739e6f79",
+      "size": 714202
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "48f1d7c2a88622cb76af981017e08684f49ab169075ad47a3e0988ec8ba96e81",
+      "from": "20261228T0800Z",
+      "name": "north-dakota.route.from-48f1d7c2a886.patch",
+      "sha256": "6d4a5d0f07ebf7c1f1d9bbd0350df1417f9ce7e1fcf807f0f4cec91e7411050d",
+      "size": 58595
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "f5ed46cb641db004f529472b5ba2a6e84124f3253285331e636d83f8ef472357",
+      "from": "20261228T0800Z",
+      "name": "north-dakota.search.from-f5ed46cb641d.patch",
+      "sha256": "658703fbfff122b5f08553fee74a94a963e00a032f4e5243d7566dae062ba406",
+      "size": 1616
+     }
+    ]
+   },
+   "region": "north-dakota",
+   "release": "data-2026-12-29-r52432789494",
+   "sequenceNumber": 125299,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T02:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "9eafaf2d5f8492d7",
+ "region": "north-dakota",
+ "schema": 1
+}
