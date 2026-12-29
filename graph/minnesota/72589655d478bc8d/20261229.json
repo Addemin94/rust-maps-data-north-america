@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T0200Z",
+   "built": "2026-12-29T02:38:24Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "minnesota.1m.hxb",
+      "sha256": "0877416044b14a7cf297d1326345e98961ae0a6088ff399d3fa6146dd68decbf",
+      "size": 66676055
+     },
+     {
+      "name": "minnesota.route",
+      "sha256": "3931b4344ae996d73dc1a74556395e123487e043ce06cd8c2232b40ddc238921",
+      "size": 44749232
+     },
+     {
+      "name": "minnesota.areas",
+      "sha256": "b4d384b236122822f0e9df6d5f633de9639a52b16d0070e090ee2c7266610380",
+      "size": 124930
+     },
+     {
+      "name": "minnesota.search",
+      "sha256": "67f593d811e2aa6c2c7505bc4a9b006841846e0922e66d60ef1b98ed584dbdd5",
+      "size": 19228845
+     },
+     {
+      "name": "minnesota.coverage.geojson",
+      "sha256": "1bab447f8f96c4135aca9c6ee92e7b38a35360eb463530f46a44e47bc760475a",
+      "size": 49370
+     }
+    ],
+    "name": "minnesota.tar.zst",
+    "sha256": "bef18354e84a38426f59e92fdaa15830cf4d95714daaff28596bb02dccfea02d",
+    "size": 108585176
+   },
+   "epoch": "72589655d478bc8d",
+   "epoch_started": "2026-12-18T18:03:03Z",
+   "files": {
+    "areas": {
+     "name": "minnesota.areas",
+     "sha256": "b4d384b236122822f0e9df6d5f633de9639a52b16d0070e090ee2c7266610380",
+     "size": 124930
+    },
+    "hxb": {
+     "logical_sha256": "843ebcdcbdbdd7e9b1d4a3d1f75c5e8576ebd3a82e2ca57af01bce34d4505537",
+     "name": "minnesota.1m.hxb",
+     "sha256": "0877416044b14a7cf297d1326345e98961ae0a6088ff399d3fa6146dd68decbf",
+     "size": 66676055
+    },
+    "route": {
+     "name": "minnesota.route",
+     "sha256": "3931b4344ae996d73dc1a74556395e123487e043ce06cd8c2232b40ddc238921",
+     "size": 44749232
+    },
+    "search": {
+     "name": "minnesota.search",
+     "sha256": "67f593d811e2aa6c2c7505bc4a9b006841846e0922e66d60ef1b98ed584dbdd5",
+     "size": 19228845
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "35debdadbbbd7942f66ef7777599454a99ffdc21e159a73256ab56b564d738cf",
+      "from": "20261228T0800Z",
+      "name": "minnesota.areas.from-35debdadbbbd.patch",
+      "sha256": "f573ed24ff55fb7f195063cac1ad0397d9fa17f3f885e1199149f5752969bdf8",
+      "size": 4481
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "7022e11a5c413ad00dda8d5410e6ec2ccab5dcd4933f807de7c9e9f8092ad5cf",
+      "from": "20261228T0800Z",
+      "name": "minnesota.1m.from-7022e11a5c41.patch",
+      "sha256": "cdc2ff153c7ed308cfa59ac9d836d5a1753b3d39d692a73849f50a8c98113a1e",
+      "size": 5717353
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "7dfc4a7cb24344ee98fb388a49617d470dafe93f53d09a28b796983319229279",
+      "from": "20261228T0800Z",
+      "name": "minnesota.route.from-7dfc4a7cb243.patch",
+      "sha256": "6a18df4f4f70f738ea64bff5656ecc2faef4365d476519e324a3a84a055c1e64",
+      "size": 201736
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "70b4ee06ec75a609d1ca42d17ff4b083dc9f78bfd0c10d12e3e71237d0f0f6e8",
+      "from": "20261228T0800Z",
+      "name": "minnesota.search.from-70b4ee06ec75.patch",
+      "sha256": "15c5975bba2c936b97a6bd4fa8b22809c012ed1e4795d36584f1c24178119052",
+      "size": 18217
+     }
+    ]
+   },
+   "region": "minnesota",
+   "release": "data-2026-12-29-r52432789494",
+   "sequenceNumber": 125299,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T02:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "72589655d478bc8d",
+ "region": "minnesota",
+ "schema": 1
+}
