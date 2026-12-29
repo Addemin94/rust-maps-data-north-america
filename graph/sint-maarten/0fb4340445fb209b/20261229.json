@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T0200Z",
+   "built": "2026-12-29T02:51:57Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "sint-maarten.1m.hxb",
+      "sha256": "8474365d79692c943813cf1053e5378d6cda266d514d7c0a9cd42da419b9f071",
+      "size": 451006
+     },
+     {
+      "name": "sint-maarten.route",
+      "sha256": "55bf3a94f371453a99b9c1295a659e019d7a2b08fb5678be38bed3c2735e6c8f",
+      "size": 71000
+     },
+     {
+      "name": "sint-maarten.areas",
+      "sha256": "571ae15cbb5fb8b49caa508592b6c40a025c089653d008e567ee5729ad6a1cd0",
+      "size": 347
+     },
+     {
+      "name": "sint-maarten.search",
+      "sha256": "e7a4a96acda4259dc4d0babc046e8ba6ae9b2eabfcaa1b568cad0c259352122f",
+      "size": 182527
+     },
+     {
+      "name": "sint-maarten.coverage.geojson",
+      "sha256": "028409dc3c9e233a247cf3025560143666732549acb81e2bac12a3a6bb207e31",
+      "size": 1232
+     }
+    ],
+    "name": "sint-maarten.tar.zst",
+    "sha256": "b93499db807da4f995adfb1818bb6d8c0516c6d110beb57a458a898bcf4ecba7",
+    "size": 589454
+   },
+   "epoch": "0fb4340445fb209b",
+   "epoch_started": "2026-12-18T18:11:47Z",
+   "files": {
+    "areas": {
+     "name": "sint-maarten.areas",
+     "sha256": "571ae15cbb5fb8b49caa508592b6c40a025c089653d008e567ee5729ad6a1cd0",
+     "size": 347
+    },
+    "hxb": {
+     "logical_sha256": "87c099e0bf20a9e54f95c4dd763284997bd45494c135ee2cabe19e4c997dd7aa",
+     "name": "sint-maarten.1m.hxb",
+     "sha256": "8474365d79692c943813cf1053e5378d6cda266d514d7c0a9cd42da419b9f071",
+     "size": 451006
+    },
+    "route": {
+     "name": "sint-maarten.route",
+     "sha256": "55bf3a94f371453a99b9c1295a659e019d7a2b08fb5678be38bed3c2735e6c8f",
+     "size": 71000
+    },
+    "search": {
+     "name": "sint-maarten.search",
+     "sha256": "e7a4a96acda4259dc4d0babc046e8ba6ae9b2eabfcaa1b568cad0c259352122f",
+     "size": 182527
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "571ae15cbb5fb8b49caa508592b6c40a025c089653d008e567ee5729ad6a1cd0",
+      "from": "20261228T0800Z",
+      "name": "sint-maarten.areas.from-571ae15cbb5f.patch",
+      "sha256": "f6e3f7936f45cf1373a259548574421a4a930add0969cf35978b9a8bffe4c198",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "8474365d79692c943813cf1053e5378d6cda266d514d7c0a9cd42da419b9f071",
+      "from": "20261228T0800Z",
+      "name": "sint-maarten.1m.from-8474365d7969.patch",
+      "sha256": "5af841eb7bd03cdbcddf505239aa4f7ef224e7dcae14353d6fa4a67442c60722",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "4ed0127335b5489e307cdf2dbb8e9ffead640f4ae489c6fb68b933b45189e9a0",
+      "from": "20261228T0800Z",
+      "name": "sint-maarten.route.from-4ed0127335b5.patch",
+      "sha256": "107d597e305c62d69bfc5045f7a40a6bf822560a7baf01616ad1e9c66ed344ff",
+      "size": 1478
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e7a4a96acda4259dc4d0babc046e8ba6ae9b2eabfcaa1b568cad0c259352122f",
+      "from": "20261228T0800Z",
+      "name": "sint-maarten.search.from-e7a4a96acda4.patch",
+      "sha256": "60b979712af27b156652ddb0bccb066c0910abaf4586d838a46bd845ad7ac9c5",
+      "size": 592
+     }
+    ]
+   },
+   "region": "sint-maarten",
+   "release": "data-2026-12-29-r52432789494",
+   "sequenceNumber": 125299,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T02:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "0fb4340445fb209b",
+ "region": "sint-maarten",
+ "schema": 1
+}
