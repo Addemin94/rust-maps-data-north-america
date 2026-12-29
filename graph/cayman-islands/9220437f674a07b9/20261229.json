@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T0200Z",
+   "built": "2026-12-29T02:51:24Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "cayman-islands.1m.hxb",
+      "sha256": "6f66b76ea66bffbc7f56ee3ae78e80e52e4854635cb17d3a265661c9fd86bbea",
+      "size": 471773
+     },
+     {
+      "name": "cayman-islands.route",
+      "sha256": "8efa2fd1f7f2778837e3639f392482f0de72298311b119f8daff4310ba845eb4",
+      "size": 134224
+     },
+     {
+      "name": "cayman-islands.areas",
+      "sha256": "d35ea6331a4e7e1e86fc219978366a66acdbe87d773744c1be5baba4dfd7729d",
+      "size": 597
+     },
+     {
+      "name": "cayman-islands.search",
+      "sha256": "7652f18ab4004f25e00cb4c019fd50cb0a0acc082628277bc6d61d2ffa9ddc21",
+      "size": 245688
+     },
+     {
+      "name": "cayman-islands.coverage.geojson",
+      "sha256": "f383e137dd42eb6c548c6226e3596bf09a43feb453c427202a13161379f9075e",
+      "size": 1421
+     }
+    ],
+    "name": "cayman-islands.tar.zst",
+    "sha256": "25ee88d3fbbd5ea68862741b0e50e12172d5688945732310ebb439eaf0ef01c3",
+    "size": 696719
+   },
+   "epoch": "9220437f674a07b9",
+   "epoch_started": "2026-12-18T18:11:22Z",
+   "files": {
+    "areas": {
+     "name": "cayman-islands.areas",
+     "sha256": "d35ea6331a4e7e1e86fc219978366a66acdbe87d773744c1be5baba4dfd7729d",
+     "size": 597
+    },
+    "hxb": {
+     "logical_sha256": "772e1901b6c6ed027ef7276f69e741953c763b00ca16963d49a81b0750766f02",
+     "name": "cayman-islands.1m.hxb",
+     "sha256": "6f66b76ea66bffbc7f56ee3ae78e80e52e4854635cb17d3a265661c9fd86bbea",
+     "size": 471773
+    },
+    "route": {
+     "name": "cayman-islands.route",
+     "sha256": "8efa2fd1f7f2778837e3639f392482f0de72298311b119f8daff4310ba845eb4",
+     "size": 134224
+    },
+    "search": {
+     "name": "cayman-islands.search",
+     "sha256": "7652f18ab4004f25e00cb4c019fd50cb0a0acc082628277bc6d61d2ffa9ddc21",
+     "size": 245688
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d35ea6331a4e7e1e86fc219978366a66acdbe87d773744c1be5baba4dfd7729d",
+      "from": "20261228T0800Z",
+      "name": "cayman-islands.areas.from-d35ea6331a4e.patch",
+      "sha256": "69cf6d3a336f1f5fb1d8efdb369d00f4020698812fb169a1cd0f478f07804851",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "7c7fe068307d4de1e73b68bf73eba9c7dccf20643de37dd8d1f1c69a44ce561c",
+      "from": "20261228T0800Z",
+      "name": "cayman-islands.1m.from-7c7fe068307d.patch",
+      "sha256": "03d086168a144b5ab6d1f810a009ab6e89c9ac5f099198d54a016056bae11046",
+      "size": 4415
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "362e25c56958069dbe4f17104d176077c237da8b334f4312bcd017e5691ef30e",
+      "from": "20261228T0800Z",
+      "name": "cayman-islands.route.from-362e25c56958.patch",
+      "sha256": "9dcc82cf300956f50974189543976e917d48042bf32ddd994d02f30355628159",
+      "size": 1623
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "7652f18ab4004f25e00cb4c019fd50cb0a0acc082628277bc6d61d2ffa9ddc21",
+      "from": "20261228T0800Z",
+      "name": "cayman-islands.search.from-7652f18ab400.patch",
+      "sha256": "38f5e26e707f10eb2495f8c5221f0782e4ea5ae0e3f6046547ceec1c25d06a35",
+      "size": 600
+     }
+    ]
+   },
+   "region": "cayman-islands",
+   "release": "data-2026-12-29-r52432789494",
+   "sequenceNumber": 125299,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T02:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "9220437f674a07b9",
+ "region": "cayman-islands",
+ "schema": 1
+}
