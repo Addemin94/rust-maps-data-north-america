@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T0200Z",
+   "built": "2026-12-29T02:39:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "connecticut.1m.hxb",
+      "sha256": "a47ba5ecf2301bf4448a9868149e8598639591d33c2225babce6df3ce0bd2115",
+      "size": 47247988
+     },
+     {
+      "name": "connecticut.route",
+      "sha256": "683762cf3f831316ea5326ff181bf495398931c923c6e3abeb48b155bf1f6dc5",
+      "size": 17130408
+     },
+     {
+      "name": "connecticut.areas",
+      "sha256": "ccec92e3e67d674f375ba6ef12be6bc87433cd62306940d14a47b3cb5d9fb257",
+      "size": 11180
+     },
+     {
+      "name": "connecticut.search",
+      "sha256": "ccc2bb54095b59cc813ba3682e564ab178893a71c81cab77dcd9218a5fd196e5",
+      "size": 19203284
+     },
+     {
+      "name": "connecticut.coverage.geojson",
+      "sha256": "c63494833244a39e0903f86bb8ce5954faf6eae0562bbebc6a1d491f95f3b23c",
+      "size": 38077
+     }
+    ],
+    "name": "connecticut.tar.zst",
+    "sha256": "8e388eb7086e17445148e133376f247294237ca3f27ab8b7f65b7dc5931f9f2d",
+    "size": 70512825
+   },
+   "epoch": "fa9b90a141881477",
+   "epoch_started": "2026-12-18T18:04:04Z",
+   "files": {
+    "areas": {
+     "name": "connecticut.areas",
+     "sha256": "ccec92e3e67d674f375ba6ef12be6bc87433cd62306940d14a47b3cb5d9fb257",
+     "size": 11180
+    },
+    "hxb": {
+     "logical_sha256": "f63ced62bf69bd39f0105f76bbb02172f29b81a5e899d947ed2c6fd1a13baaca",
+     "name": "connecticut.1m.hxb",
+     "sha256": "a47ba5ecf2301bf4448a9868149e8598639591d33c2225babce6df3ce0bd2115",
+     "size": 47247988
+    },
+    "route": {
+     "name": "connecticut.route",
+     "sha256": "683762cf3f831316ea5326ff181bf495398931c923c6e3abeb48b155bf1f6dc5",
+     "size": 17130408
+    },
+    "search": {
+     "name": "connecticut.search",
+     "sha256": "ccc2bb54095b59cc813ba3682e564ab178893a71c81cab77dcd9218a5fd196e5",
+     "size": 19203284
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "229b9eba3f962eee2d0d1b2347aa194975ad334e8a0d6bcc435c3c753a3a6aa7",
+      "from": "20261228T0800Z",
+      "name": "connecticut.areas.from-229b9eba3f96.patch",
+      "sha256": "010e8119380211e3510a7e7e352876e32b10f9cd6e7fb08d522709e08f5fcdfb",
+      "size": 126
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "93de9c9462a7b60cef87aa634acb9b5a2d74e63885247534986523bdea0e6153",
+      "from": "20261228T0800Z",
+      "name": "connecticut.1m.from-93de9c9462a7.patch",
+      "sha256": "e502ebe59e10533dfe75899c376b77d2299cbe9c40b2416c0da7db192df978b3",
+      "size": 1023801
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "756633a62561028ce1cc3c180af297f284d546835076691eb29d1a175c81537c",
+      "from": "20261228T0800Z",
+      "name": "connecticut.route.from-756633a62561.patch",
+      "sha256": "b9b67150ebbd726f682076e86baf45414bac03bba4761627e70f054af3533fa3",
+      "size": 40627
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "551fc494ea5caf73fdd564030f0bd7557403c98752c445163231e604704a71b0",
+      "from": "20261228T0800Z",
+      "name": "connecticut.search.from-551fc494ea5c.patch",
+      "sha256": "9e9bd18e0a5e3055f2d6b3e7c56c5f4e0ffe0e0f2f1281f8d69c56b262f5e5b2",
+      "size": 1827
+     }
+    ]
+   },
+   "region": "connecticut",
+   "release": "data-2026-12-29-r52432789494",
+   "sequenceNumber": 125299,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T02:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "fa9b90a141881477",
+ "region": "connecticut",
+ "schema": 1
+}
