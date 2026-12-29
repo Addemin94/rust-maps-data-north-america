@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T0200Z",
+   "built": "2026-12-29T02:50:59Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "dominica.1m.hxb",
+      "sha256": "15bed3d70243e050190ebd9d69cd98a4c28ae0ea876d8f02ccea1571ecc5d100",
+      "size": 718232
+     },
+     {
+      "name": "dominica.route",
+      "sha256": "6d35b3112d7962e1832cbba3fa06dde96e663543e78248203e0e3b2d6968bcb0",
+      "size": 102184
+     },
+     {
+      "name": "dominica.areas",
+      "sha256": "ea08cf132810687c83673a84dca16b94d9c91e7ad8fbe348ebece88ab733002b",
+      "size": 951
+     },
+     {
+      "name": "dominica.search",
+      "sha256": "b25c867378ad7e3dc87c9042dd02d557e4b24f063f8345a60f4cf47cbffec8c8",
+      "size": 170653
+     },
+     {
+      "name": "dominica.coverage.geojson",
+      "sha256": "df7d66cffe826be57233dca7e173409982f22177193e70ac83001b80a8018eb9",
+      "size": 1363
+     }
+    ],
+    "name": "dominica.tar.zst",
+    "sha256": "d7e2ee79841aca0a2d72230dfc94f060fbd86c588fd1058bb2974ba4510c02e6",
+    "size": 880285
+   },
+   "epoch": "675db3a2650e0834",
+   "epoch_started": "2026-12-18T18:11:16Z",
+   "files": {
+    "areas": {
+     "name": "dominica.areas",
+     "sha256": "ea08cf132810687c83673a84dca16b94d9c91e7ad8fbe348ebece88ab733002b",
+     "size": 951
+    },
+    "hxb": {
+     "logical_sha256": "d1854350f459419b8f11df3f0b05360ac0b8a92d689a98140b3bd8320f5214fc",
+     "name": "dominica.1m.hxb",
+     "sha256": "15bed3d70243e050190ebd9d69cd98a4c28ae0ea876d8f02ccea1571ecc5d100",
+     "size": 718232
+    },
+    "route": {
+     "name": "dominica.route",
+     "sha256": "6d35b3112d7962e1832cbba3fa06dde96e663543e78248203e0e3b2d6968bcb0",
+     "size": 102184
+    },
+    "search": {
+     "name": "dominica.search",
+     "sha256": "b25c867378ad7e3dc87c9042dd02d557e4b24f063f8345a60f4cf47cbffec8c8",
+     "size": 170653
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "897a694d1ba9c351f37a40a94afbdf985292ceb402cfcd05a7e700fc1b50e5c6",
+      "from": "20261228T0800Z",
+      "name": "dominica.areas.from-897a694d1ba9.patch",
+      "sha256": "ad5167c9f72fa87049c30dc7fd78358eef19b6fce00035b9a943192f0e4605fe",
+      "size": 142
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "126252cea20e864d42581191f6aa34199bb2a66e2b80498662db2cc420360c8b",
+      "from": "20261228T0800Z",
+      "name": "dominica.1m.from-126252cea20e.patch",
+      "sha256": "f5b884c6e986cad17ae5cca02aab49a6a6e04e30262dba75d91e6567bb725eec",
+      "size": 78978
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "460cd2e3617601d40c0bfe4c225f5a3c0237b89bc38393f23f31258448c6cd88",
+      "from": "20261228T0800Z",
+      "name": "dominica.route.from-460cd2e36176.patch",
+      "sha256": "be921bdbdcde2eed81bfff0a250c6af826bab0b11218d70fceb3bcf938d90efe",
+      "size": 3336
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "12d0d7ae780db7d7f33e22408faf019f5a659b9b5836b4ca3068637f9afcb2bf",
+      "from": "20261228T0800Z",
+      "name": "dominica.search.from-12d0d7ae780d.patch",
+      "sha256": "754b6d2067e242bc390fd59363a2db324bde71a4d50cba5a01e372515b359352",
+      "size": 593
+     }
+    ]
+   },
+   "region": "dominica",
+   "release": "data-2026-12-29-r52432789494",
+   "sequenceNumber": 125299,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T02:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "675db3a2650e0834",
+ "region": "dominica",
+ "schema": 1
+}
