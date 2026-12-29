@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T0200Z",
+   "built": "2026-12-29T02:48:14Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "jamaica.1m.hxb",
+      "sha256": "917cd0371ae683513bd9723ea32c75ef5b9239d04a436e9ea57dc2ea43241ac1",
+      "size": 9216320
+     },
+     {
+      "name": "jamaica.route",
+      "sha256": "b3d4db634337712ef2d9a31b334bea72621b2895cf92823ee82970286a802e0a",
+      "size": 1599416
+     },
+     {
+      "name": "jamaica.areas",
+      "sha256": "cd70ed2468b5c1f9d913ef2e3e0e2df217d8904d5669067afaa6492b8bba9508",
+      "size": 3382
+     },
+     {
+      "name": "jamaica.search",
+      "sha256": "047e193b77d8c27a39bc0755732a80d59565ae5f8cc0b2bda5686e8d40f8e3d7",
+      "size": 1672652
+     },
+     {
+      "name": "jamaica.coverage.geojson",
+      "sha256": "416123edc056279683137b9da0adaae434818e4964c17f0a54622fb4a1972cd0",
+      "size": 900
+     }
+    ],
+    "name": "jamaica.tar.zst",
+    "sha256": "94437b7fbeb00a2cd58f3c94e259e340dda1a3d18ba406f43ef2af15eceadc22",
+    "size": 11174440
+   },
+   "epoch": "8b97811d84d85fde",
+   "epoch_started": "2026-12-18T18:09:31Z",
+   "files": {
+    "areas": {
+     "name": "jamaica.areas",
+     "sha256": "cd70ed2468b5c1f9d913ef2e3e0e2df217d8904d5669067afaa6492b8bba9508",
+     "size": 3382
+    },
+    "hxb": {
+     "logical_sha256": "8994a4af9d639040089f246e1e6ff3f4f9e951b857ebddbeaf4e1a1b56041a1c",
+     "name": "jamaica.1m.hxb",
+     "sha256": "917cd0371ae683513bd9723ea32c75ef5b9239d04a436e9ea57dc2ea43241ac1",
+     "size": 9216320
+    },
+    "route": {
+     "name": "jamaica.route",
+     "sha256": "b3d4db634337712ef2d9a31b334bea72621b2895cf92823ee82970286a802e0a",
+     "size": 1599416
+    },
+    "search": {
+     "name": "jamaica.search",
+     "sha256": "047e193b77d8c27a39bc0755732a80d59565ae5f8cc0b2bda5686e8d40f8e3d7",
+     "size": 1672652
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "a73b59f2a5fe9815790878121c7ca43160a7f819ed5b38b48132df2b5cad81a5",
+      "from": "20261228T0800Z",
+      "name": "jamaica.areas.from-a73b59f2a5fe.patch",
+      "sha256": "ef3ad16bbe00c307bc17a9a90ea01495a68cf352425d342ea008ab2dbc5bd64b",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "11379702903e7efefbf75322756dc5bfc2fdf5e64ec53909c61c91b8bec04899",
+      "from": "20261228T0800Z",
+      "name": "jamaica.1m.from-11379702903e.patch",
+      "sha256": "28a24158b0fc07cfa8d5e8afc5e44d4f3461aa757b86a88987b02fe89d5662d3",
+      "size": 30192
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "34a2efd9e7fdf296ab7e3dd6799e6ea58954e87422e26ff113c28881c0fca443",
+      "from": "20261228T0800Z",
+      "name": "jamaica.route.from-34a2efd9e7fd.patch",
+      "sha256": "8235b2c42a9da82c7706c9a558b88868105b6830e55b135ee8687daac53ebfee",
+      "size": 2011
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d3c6b17cb7f9ba396643e3b39805f654e4caa3d92ca759c5b623ebdf239ed21e",
+      "from": "20261228T0800Z",
+      "name": "jamaica.search.from-d3c6b17cb7f9.patch",
+      "sha256": "409f4a61c9c79262ab14084c1f56f473ff2413c82879745249c74558ec567566",
+      "size": 635
+     }
+    ]
+   },
+   "region": "jamaica",
+   "release": "data-2026-12-29-r52432789494",
+   "sequenceNumber": 125299,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T02:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "8b97811d84d85fde",
+ "region": "jamaica",
+ "schema": 1
+}
