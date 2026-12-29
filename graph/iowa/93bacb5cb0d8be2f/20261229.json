@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T0200Z",
+   "built": "2026-12-29T02:43:29Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "iowa.1m.hxb",
+      "sha256": "65b8687cfd7dcd62ce31a1727fb48480a7a88ce92496a7a820df20a46c7a75e5",
+      "size": 32531124
+     },
+     {
+      "name": "iowa.route",
+      "sha256": "d93081cea804d5b0261a7f7ff2d9cdf08c51628dcc797584f1039ab70dffe23f",
+      "size": 28647248
+     },
+     {
+      "name": "iowa.areas",
+      "sha256": "dc4bc52f05ae773f28ddc1e41bcbcb0f114a97112d5e6d4e131bda666ae866a1",
+      "size": 124230
+     },
+     {
+      "name": "iowa.search",
+      "sha256": "8ef199b7d1d306dd4ee46d29df0ea6ee457ac15c62f2ea9259834e5b72a7e60a",
+      "size": 11733760
+     },
+     {
+      "name": "iowa.coverage.geojson",
+      "sha256": "631c6531670f803b05cb92f0295c1020bea15f59750136c9ba7cbafadeafc511",
+      "size": 48377
+     }
+    ],
+    "name": "iowa.tar.zst",
+    "sha256": "5d17fa332b286fb579ccfcc912ce8ee0491ae00d2bac19798c366615e49f99e8",
+    "size": 59818751
+   },
+   "epoch": "93bacb5cb0d8be2f",
+   "epoch_started": "2026-12-18T18:06:46Z",
+   "files": {
+    "areas": {
+     "name": "iowa.areas",
+     "sha256": "dc4bc52f05ae773f28ddc1e41bcbcb0f114a97112d5e6d4e131bda666ae866a1",
+     "size": 124230
+    },
+    "hxb": {
+     "logical_sha256": "fdb6a300dbd5155c9a880da7affe5d521accfe83faf991fc6eaef303a77e9923",
+     "name": "iowa.1m.hxb",
+     "sha256": "65b8687cfd7dcd62ce31a1727fb48480a7a88ce92496a7a820df20a46c7a75e5",
+     "size": 32531124
+    },
+    "route": {
+     "name": "iowa.route",
+     "sha256": "d93081cea804d5b0261a7f7ff2d9cdf08c51628dcc797584f1039ab70dffe23f",
+     "size": 28647248
+    },
+    "search": {
+     "name": "iowa.search",
+     "sha256": "8ef199b7d1d306dd4ee46d29df0ea6ee457ac15c62f2ea9259834e5b72a7e60a",
+     "size": 11733760
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f4dd3425fa8c3cacf5d173810b73fea66528ea37c9120ecb40e472fcf18ae56c",
+      "from": "20261228T0800Z",
+      "name": "iowa.areas.from-f4dd3425fa8c.patch",
+      "sha256": "f06d07ed4852f3d6ed67cf2942324295164245dd58c0b724a75e998b4e9bbfe9",
+      "size": 195
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "ceca5995f7b6a57db7c24cb918e97ba236c8d0fa0871466b97e14795e31b6a63",
+      "from": "20261228T0800Z",
+      "name": "iowa.1m.from-ceca5995f7b6.patch",
+      "sha256": "92c2c0648c76b4cb4a0a31af126543d533cd2b04c7e3eea1961ecbc4205ffd22",
+      "size": 676808
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "501c7dcd19a7e05a6770ed13133f93d60ce910b249c013788c9aedbdaea9d391",
+      "from": "20261228T0800Z",
+      "name": "iowa.route.from-501c7dcd19a7.patch",
+      "sha256": "79693853afe745c1fd415f1dd224ce55eb9eaaaa773012aec56d2f4be3c6f170",
+      "size": 13501
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "4cf47350d88dc9df3ccef36e2c2a17e80c19a722d34b06988cc959dd1d2ca1f3",
+      "from": "20261228T0800Z",
+      "name": "iowa.search.from-4cf47350d88d.patch",
+      "sha256": "d7803f6b380c771aa3e517ff0e0c2482b79bf997aeeac0394b2d9d3ca443dcde",
+      "size": 1840
+     }
+    ]
+   },
+   "region": "iowa",
+   "release": "data-2026-12-29-r52432789494",
+   "sequenceNumber": 125299,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T02:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "93bacb5cb0d8be2f",
+ "region": "iowa",
+ "schema": 1
+}
