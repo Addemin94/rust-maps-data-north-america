@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T0300Z",
+   "built": "2026-12-30T03:54:44Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "virginia.1m.hxb",
+      "sha256": "08f50fb38643b73912d064ff7b0badfb4b437e4207673b97d0387f1666d5e051",
+      "size": 91801457
+     },
+     {
+      "name": "virginia.route",
+      "sha256": "bc1c041811d00e30b48a9c0cb9fecd434104ebb1bd7c2b6f77fcacd9b1317027",
+      "size": 49302784
+     },
+     {
+      "name": "virginia.areas",
+      "sha256": "76697f8c8b59d6a25c7ce0998db183732e36a167d404efc4e928c6df663a8b04",
+      "size": 22887
+     },
+     {
+      "name": "virginia.search",
+      "sha256": "73ed0de47a418fcf6c6374eeab6cc478a7d5b17ab81981e28673ca5aa939c4a9",
+      "size": 46292388
+     },
+     {
+      "name": "virginia.coverage.geojson",
+      "sha256": "c49ab9f55c25d85e9923e786d480f199c90355b9ea35df1bf66cd0cbfc85707d",
+      "size": 8529
+     }
+    ],
+    "name": "virginia.tar.zst",
+    "sha256": "1f9f75bed442ade049e332c5b64dfd4b005db4e960f5901e61f0b7b653dc61c6",
+    "size": 148028853
+   },
+   "epoch": "76b627ee51b7e643",
+   "epoch_started": "2026-12-18T17:58:21Z",
+   "files": {
+    "areas": {
+     "name": "virginia.areas",
+     "sha256": "76697f8c8b59d6a25c7ce0998db183732e36a167d404efc4e928c6df663a8b04",
+     "size": 22887
+    },
+    "hxb": {
+     "logical_sha256": "a0a97eb296a42b90006983a27656c7792b5f39945ba25d3087000bb9773f2ad4",
+     "name": "virginia.1m.hxb",
+     "sha256": "08f50fb38643b73912d064ff7b0badfb4b437e4207673b97d0387f1666d5e051",
+     "size": 91801457
+    },
+    "route": {
+     "name": "virginia.route",
+     "sha256": "bc1c041811d00e30b48a9c0cb9fecd434104ebb1bd7c2b6f77fcacd9b1317027",
+     "size": 49302784
+    },
+    "search": {
+     "name": "virginia.search",
+     "sha256": "73ed0de47a418fcf6c6374eeab6cc478a7d5b17ab81981e28673ca5aa939c4a9",
+     "size": 46292388
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d5dd4822baaf6becb5f65d4d89ebdf53eb6faae3fe98ef5d2f39733d380c2015",
+      "from": "20261229T0200Z",
+      "name": "virginia.areas.from-d5dd4822baaf.patch",
+      "sha256": "0f64c490b1bbe5393a04570156be7227f5d11771270ad78c8146a4307b448c33",
+      "size": 169
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "2b407d02aa69f46e323770a16a17d632e96be5d51622543f566566862277e653",
+      "from": "20261229T0200Z",
+      "name": "virginia.1m.from-2b407d02aa69.patch",
+      "sha256": "a204aa52cffdd5e4b0dc3368a85a3128116a109715b95ee8e4def5ff5e4be4d5",
+      "size": 2609934
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "d8d2d4ba364e9b1e857680246a807ab32fc0c509d9f08ae697dbe0fc51fa9582",
+      "from": "20261229T0200Z",
+      "name": "virginia.route.from-d8d2d4ba364e.patch",
+      "sha256": "8d882a1182ab8d1094eb168329f7700f3115e6c54cb9502c9291e097a396d30c",
+      "size": 215861
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "f97b4f170da3ac38c0bfcb892792bf6e760cccd7afb5c7af37d0a1bda41b9da7",
+      "from": "20261229T0200Z",
+      "name": "virginia.search.from-f97b4f170da3.patch",
+      "sha256": "20550a0d70d05ee0133898246cf202d1a884fbf9dd7ce1ed84da953bfdec3f1a",
+      "size": 5562
+     }
+    ]
+   },
+   "region": "virginia",
+   "release": "data-2026-12-30-r52673389344",
+   "sequenceNumber": 125324,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T03:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "76b627ee51b7e643",
+ "region": "virginia",
+ "schema": 1
+}
