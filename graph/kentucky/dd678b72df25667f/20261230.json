@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T0300Z",
+   "built": "2026-12-30T04:03:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "kentucky.1m.hxb",
+      "sha256": "bd66b482029cdd747b2bb9b624237108b3616e6e283cdac4c36f338f66d3c15a",
+      "size": 34309519
+     },
+     {
+      "name": "kentucky.route",
+      "sha256": "f2054243bdffefba6e8c1cbacabecf10b76d3e9bc6c2e78af476eafabf223112",
+      "size": 19863768
+     },
+     {
+      "name": "kentucky.areas",
+      "sha256": "6911139bbf5887df2e6a64559287ffa3f4e4c9ea7c2334b20884a3c5767a88da",
+      "size": 37827
+     },
+     {
+      "name": "kentucky.search",
+      "sha256": "159b1d492475a81c8fd4e9a847da8e1e90bbf947ad55ab93267e1f27a7723b00",
+      "size": 20204246
+     },
+     {
+      "name": "kentucky.coverage.geojson",
+      "sha256": "7f5ba3979e742273a827eb6c03ba27636b979c4daaadcd8e822d38d6fa87b36d",
+      "size": 48578
+     }
+    ],
+    "name": "kentucky.tar.zst",
+    "sha256": "2f0dc73c979f6c1ecb633aa364cc96aec28f6bd3fdd6bfe85e2c9f9f13b8ab5c",
+    "size": 56385849
+   },
+   "epoch": "dd678b72df25667f",
+   "epoch_started": "2026-12-18T18:06:05Z",
+   "files": {
+    "areas": {
+     "name": "kentucky.areas",
+     "sha256": "6911139bbf5887df2e6a64559287ffa3f4e4c9ea7c2334b20884a3c5767a88da",
+     "size": 37827
+    },
+    "hxb": {
+     "logical_sha256": "a8ac3888b866316ea8b87e5288312c2324ddb3170d5b7c3cafc1d31a8a7e83dc",
+     "name": "kentucky.1m.hxb",
+     "sha256": "bd66b482029cdd747b2bb9b624237108b3616e6e283cdac4c36f338f66d3c15a",
+     "size": 34309519
+    },
+    "route": {
+     "name": "kentucky.route",
+     "sha256": "f2054243bdffefba6e8c1cbacabecf10b76d3e9bc6c2e78af476eafabf223112",
+     "size": 19863768
+    },
+    "search": {
+     "name": "kentucky.search",
+     "sha256": "159b1d492475a81c8fd4e9a847da8e1e90bbf947ad55ab93267e1f27a7723b00",
+     "size": 20204246
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "122024ac96e9ba60547cf5e319cf677fcc98852db6b3699ed2c9014d1fc401bd",
+      "from": "20261229T0200Z",
+      "name": "kentucky.areas.from-122024ac96e9.patch",
+      "sha256": "6faa3681692bfde29a838b67fe187e38c74e534aa43fe4e37b401a4014be8fc1",
+      "size": 142
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "421ed1e77a3f066178887e2e4ce16d585631bd715b7a930fd59968f54da93eb0",
+      "from": "20261229T0200Z",
+      "name": "kentucky.1m.from-421ed1e77a3f.patch",
+      "sha256": "b9bdd36a90cd1e2ec9fc24a595243f6bdeae85dd065f5f48f2684de5fd4c3b57",
+      "size": 897046
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "848630768213b2716838fabdf42052eb34df167947c9e6c51592169e9f6da552",
+      "from": "20261229T0200Z",
+      "name": "kentucky.route.from-848630768213.patch",
+      "sha256": "d65604bf89aa5b3f73750e52af3dd1bfc1c45bb9a9233411a1ca3ceaef6a8b8b",
+      "size": 28410
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "8ec77541ff0fef2c71db3bbbe1815b120555244732f2f22e4d40c149d30e147b",
+      "from": "20261229T0200Z",
+      "name": "kentucky.search.from-8ec77541ff0f.patch",
+      "sha256": "6637378ee186ee888e7c970223b77823d79450e41697b69e65027dbe8f0ca5e4",
+      "size": 2208
+     }
+    ]
+   },
+   "region": "kentucky",
+   "release": "data-2026-12-30-r52673389344",
+   "sequenceNumber": 125324,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T03:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "dd678b72df25667f",
+ "region": "kentucky",
+ "schema": 1
+}
