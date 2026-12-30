@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T0300Z",
+   "built": "2026-12-30T04:05:30Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "guatemala.1m.hxb",
+      "sha256": "9f8c28d5f321ac22e220a0a05722520bba40cdfd605650db4115651b00343db5",
+      "size": 32778594
+     },
+     {
+      "name": "guatemala.route",
+      "sha256": "629887590323f2ff4cd5b118b2d36e3e09e11c3687ab2aa8e054e1366ea26076",
+      "size": 9420696
+     },
+     {
+      "name": "guatemala.areas",
+      "sha256": "128c8054b54913f7cdc9584f557f2f4913fe6723cffc55c27ec68f3321d3a046",
+      "size": 28246
+     },
+     {
+      "name": "guatemala.search",
+      "sha256": "2da8ac8f19c30017a9164539990b5c1266ea997bb848f71aecef8949d02eb7a2",
+      "size": 4035687
+     },
+     {
+      "name": "guatemala.coverage.geojson",
+      "sha256": "17af6101786105359af7d2eb86a9bc07a4e54f9e9469df8455c2dba629c3e084",
+      "size": 49994
+     }
+    ],
+    "name": "guatemala.tar.zst",
+    "sha256": "cd569db7e7c6f6f011582d3051dc61f9c377af287b7b0c479d050aea1f13dfeb",
+    "size": 41007221
+   },
+   "epoch": "87cbddaea3c72d35",
+   "epoch_started": "2026-12-18T18:06:48Z",
+   "files": {
+    "areas": {
+     "name": "guatemala.areas",
+     "sha256": "128c8054b54913f7cdc9584f557f2f4913fe6723cffc55c27ec68f3321d3a046",
+     "size": 28246
+    },
+    "hxb": {
+     "logical_sha256": "b46ea46bf60a0dbd9387e0adf47f4041a61abe0e1f1f371e9296282c8847467b",
+     "name": "guatemala.1m.hxb",
+     "sha256": "9f8c28d5f321ac22e220a0a05722520bba40cdfd605650db4115651b00343db5",
+     "size": 32778594
+    },
+    "route": {
+     "name": "guatemala.route",
+     "sha256": "629887590323f2ff4cd5b118b2d36e3e09e11c3687ab2aa8e054e1366ea26076",
+     "size": 9420696
+    },
+    "search": {
+     "name": "guatemala.search",
+     "sha256": "2da8ac8f19c30017a9164539990b5c1266ea997bb848f71aecef8949d02eb7a2",
+     "size": 4035687
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "715cf03dc3599932094638c568a6d6c5413d7189c98bbcda2e5154dddde0e62c",
+      "from": "20261229T0200Z",
+      "name": "guatemala.areas.from-715cf03dc359.patch",
+      "sha256": "6f2ad955baa0253ca4ae83b862053e13ba78ce48e69c068fdeb5d43370a3ab14",
+      "size": 125
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c7ae301daada3819f96b8bd940d6ae5a8a35db843f1fc3b7479404d35edfa842",
+      "from": "20261229T0200Z",
+      "name": "guatemala.1m.from-c7ae301daada.patch",
+      "sha256": "9ab88447bb8053f7fce827b4e302bf5f710556857e92a602a9f8faebb1cbd903",
+      "size": 82092
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "7c9677b5bb0be591d83982a3e3c8b89ed2dcfa7dbb8f1c1b3570a3ffc48af7cf",
+      "from": "20261229T0200Z",
+      "name": "guatemala.route.from-7c9677b5bb0b.patch",
+      "sha256": "c0239992cd562ca698e2ea2cd51ddb5ac6965d83b2ce8bb933ea9054cf92c2c5",
+      "size": 5027
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "121080c3130ab57ad308ce70f7e8707855baff14987d5c7fddfa10de5598a0fe",
+      "from": "20261229T0200Z",
+      "name": "guatemala.search.from-121080c3130a.patch",
+      "sha256": "84b1b88ef17299818ef2923f21290880c3e458c347248e5cf241aa81fc0f8716",
+      "size": 759
+     }
+    ]
+   },
+   "region": "guatemala",
+   "release": "data-2026-12-30-r52673389344",
+   "sequenceNumber": 125324,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T03:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "87cbddaea3c72d35",
+ "region": "guatemala",
+ "schema": 1
+}
