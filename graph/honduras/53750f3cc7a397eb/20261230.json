@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T0300Z",
+   "built": "2026-12-30T04:08:47Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "honduras.1m.hxb",
+      "sha256": "a82c9bff811c07bb89db1a40180e28ac7b134035c6f8753d251baa7fb2a9b038",
+      "size": 19559488
+     },
+     {
+      "name": "honduras.route",
+      "sha256": "f30f6c54396d48323d90f4ed804ec6855a281786fd6b746cbd948f76687102c9",
+      "size": 5465336
+     },
+     {
+      "name": "honduras.areas",
+      "sha256": "cf56700d9d6fc556807aac2b07f9f50fe04398ac9ad896ec7d8cd354d7aa771f",
+      "size": 57335
+     },
+     {
+      "name": "honduras.search",
+      "sha256": "73f3ca11b2acd4726a2c24d794e242f4adc2ff4ded4cf0dce71b6de5b037ea64",
+      "size": 2615392
+     },
+     {
+      "name": "honduras.coverage.geojson",
+      "sha256": "cb50f3f3de8630277456f2bd7a24bf8aafafe26b5faf08980c71c6fe6988b63e",
+      "size": 11288
+     }
+    ],
+    "name": "honduras.tar.zst",
+    "sha256": "c671fc6d607bdf864735815667bf5a6696ce985b37d82029b9247342febd72b6",
+    "size": 24614935
+   },
+   "epoch": "53750f3cc7a397eb",
+   "epoch_started": "2026-12-18T18:08:41Z",
+   "files": {
+    "areas": {
+     "name": "honduras.areas",
+     "sha256": "cf56700d9d6fc556807aac2b07f9f50fe04398ac9ad896ec7d8cd354d7aa771f",
+     "size": 57335
+    },
+    "hxb": {
+     "logical_sha256": "ca7140c8764c003fc25f207b6103801807108258d1c56990c4fca0d1feaa6fd6",
+     "name": "honduras.1m.hxb",
+     "sha256": "a82c9bff811c07bb89db1a40180e28ac7b134035c6f8753d251baa7fb2a9b038",
+     "size": 19559488
+    },
+    "route": {
+     "name": "honduras.route",
+     "sha256": "f30f6c54396d48323d90f4ed804ec6855a281786fd6b746cbd948f76687102c9",
+     "size": 5465336
+    },
+    "search": {
+     "name": "honduras.search",
+     "sha256": "73f3ca11b2acd4726a2c24d794e242f4adc2ff4ded4cf0dce71b6de5b037ea64",
+     "size": 2615392
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "649917f0a5aeca92b9eec48ac70f674f822e5f69e8365908c588ecc7dcab901a",
+      "from": "20261229T0200Z",
+      "name": "honduras.areas.from-649917f0a5ae.patch",
+      "sha256": "6d5c8820311e8d6cbced1f302db25803f74c1a7f54496180d0bd2c5fc5a8eccb",
+      "size": 267
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "7366270cbf20cb90b40438825b03b65d440269bac40bb3ee441bc0a90c66d3ec",
+      "from": "20261229T0200Z",
+      "name": "honduras.1m.from-7366270cbf20.patch",
+      "sha256": "8d156305bdef40ef1f3f85a45e9e54d50bed642bc963a1d02c1d5926db33fb02",
+      "size": 322878
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "afb6049c93864bb573b000825e357a4c45f4ed2b4943b96d76594ea592c51ea5",
+      "from": "20261229T0200Z",
+      "name": "honduras.route.from-afb6049c9386.patch",
+      "sha256": "d4b211ffc2e0ac563c38a1c49e53fbb9e86a27e4277c59163398abe90e4fc3e1",
+      "size": 7360
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "fe792fb5170f0450bfd4ec197e20d752c21a4769bba897d01a90a1b1850358d3",
+      "from": "20261229T0200Z",
+      "name": "honduras.search.from-fe792fb5170f.patch",
+      "sha256": "15e90f0cf8e3b1ba7569ee2ed2376b1d65b3c7418fd0a1e98b7afb37b8f96062",
+      "size": 920
+     }
+    ]
+   },
+   "region": "honduras",
+   "release": "data-2026-12-30-r52673389344",
+   "sequenceNumber": 125324,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T03:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "53750f3cc7a397eb",
+ "region": "honduras",
+ "schema": 1
+}
