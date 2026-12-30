@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T0300Z",
+   "built": "2026-12-30T03:49:52Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "florida.1m.hxb",
+      "sha256": "3ffcc09645c1acd63bf1684efad31aa3514162801d40b5c528f520d283d393e9",
+      "size": 192546034
+     },
+     {
+      "name": "florida.route",
+      "sha256": "6bc46c4d0e1b57afe1425e79234294f146a05b59f2005f9e742195819f113d14",
+      "size": 99000728
+     },
+     {
+      "name": "florida.areas",
+      "sha256": "2747c53846882a9a7cadac65d448463fd781bf8459c094433a3c49cf4dea7fb6",
+      "size": 44382
+     },
+     {
+      "name": "florida.search",
+      "sha256": "a668a566820bd8a2304f2903008a02a5cf17692d8c22a18d906e62b24974ae63",
+      "size": 63550187
+     },
+     {
+      "name": "florida.coverage.geojson",
+      "sha256": "29eee1965432bad651ff5579a62829f16cd31ba49faa4eab4ff7e913eae09266",
+      "size": 1418
+     }
+    ],
+    "name": "florida.tar.zst",
+    "sha256": "5f6b90bc2806c4143b314be5a08594ed06638c456a75d9d46f233f469e026e5e",
+    "size": 286270391
+   },
+   "epoch": "f1e46f0d5426915b",
+   "epoch_started": "2026-12-18T17:54:50Z",
+   "files": {
+    "areas": {
+     "name": "florida.areas",
+     "sha256": "2747c53846882a9a7cadac65d448463fd781bf8459c094433a3c49cf4dea7fb6",
+     "size": 44382
+    },
+    "hxb": {
+     "logical_sha256": "9fcca4059d3845e1fa513e5703a906d3ee5ec05107951e8f15245c2005cc86ef",
+     "name": "florida.1m.hxb",
+     "sha256": "3ffcc09645c1acd63bf1684efad31aa3514162801d40b5c528f520d283d393e9",
+     "size": 192546034
+    },
+    "route": {
+     "name": "florida.route",
+     "sha256": "6bc46c4d0e1b57afe1425e79234294f146a05b59f2005f9e742195819f113d14",
+     "size": 99000728
+    },
+    "search": {
+     "name": "florida.search",
+     "sha256": "a668a566820bd8a2304f2903008a02a5cf17692d8c22a18d906e62b24974ae63",
+     "size": 63550187
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "8fded86458a9a29ede12e3fd15cf648fbe51bf841c9123f0e17a9c5ab5e6194a",
+      "from": "20261229T0200Z",
+      "name": "florida.areas.from-8fded86458a9.patch",
+      "sha256": "a47234ce55b2f1e231533eea5101cc79613a4bf8668704a916d6268fe9cc9ee9",
+      "size": 223
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "b76f00d9107b66c97fd47c3297e0a7534d7337bdc15fb3c76492cef552f2430b",
+      "from": "20261229T0200Z",
+      "name": "florida.1m.from-b76f00d9107b.patch",
+      "sha256": "6fe03d14f0de21aff743e271f6d7a4b746ce590d6bfa1dfbc078ab8f9df7de7d",
+      "size": 8002951
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "02eea230ef0e7296767428d081404e7b01cc7a5b5924fc9187694faef249fee3",
+      "from": "20261229T0200Z",
+      "name": "florida.route.from-02eea230ef0e.patch",
+      "sha256": "0ae459c6d47c840df2e7d2335f07d8ed746bbafa80918aaca5f14e00ec92a415",
+      "size": 1403322
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "67287cb2782de24f22b979c4cde021e830786d4bcf8f68515e72f2acc900df3d",
+      "from": "20261229T0200Z",
+      "name": "florida.search.from-67287cb2782d.patch",
+      "sha256": "dd0df088d2206410d6458f8a337b1ab6a73653b91012c74ae77363e416620619",
+      "size": 8159
+     }
+    ]
+   },
+   "region": "florida",
+   "release": "data-2026-12-30-r52673389344",
+   "sequenceNumber": 125324,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T03:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "f1e46f0d5426915b",
+ "region": "florida",
+ "schema": 1
+}
