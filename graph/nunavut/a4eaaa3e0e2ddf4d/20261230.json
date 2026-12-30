@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T0300Z",
+   "built": "2026-12-30T03:50:58Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "nunavut.1m.hxb",
+      "sha256": "45acb386ff0797cdee0005359389613abb27be7c1af9cc31dc68aeaeee510aff",
+      "size": 295177416
+     },
+     {
+      "name": "nunavut.route",
+      "sha256": "2529c8502602fcd84bec48eb357c2bdcb09dd843ad4924826ba8898f9495ca09",
+      "size": 335752
+     },
+     {
+      "name": "nunavut.areas",
+      "sha256": "448de93eb8122196eba34453f1344d9e5cfc77af00378efa9ffcf645f5f8cd54",
+      "size": 4882
+     },
+     {
+      "name": "nunavut.search",
+      "sha256": "5f217285f022367cf73288eeeba9ce86fd6ce5a13ac477993bcf2fa3dd821c8a",
+      "size": 961198
+     },
+     {
+      "name": "nunavut.coverage.geojson",
+      "sha256": "d99356efab3100c236ddcacb6dd4a1256de25215c44878044be6b7c3e3b5d7a5",
+      "size": 2521
+     }
+    ],
+    "name": "nunavut.tar.zst",
+    "sha256": "560fb91d9f010b239211c7f43d0ac9e25916b6b589786ebcb3747df8b6741296",
+    "size": 295046511
+   },
+   "epoch": "a4eaaa3e0e2ddf4d",
+   "epoch_started": "2026-12-18T17:54:27Z",
+   "files": {
+    "areas": {
+     "name": "nunavut.areas",
+     "sha256": "448de93eb8122196eba34453f1344d9e5cfc77af00378efa9ffcf645f5f8cd54",
+     "size": 4882
+    },
+    "hxb": {
+     "logical_sha256": "0fc28172df8f65ca6ebc9c7e6e5525ff3be180c19496755adf281b836c57456b",
+     "name": "nunavut.1m.hxb",
+     "sha256": "45acb386ff0797cdee0005359389613abb27be7c1af9cc31dc68aeaeee510aff",
+     "size": 295177416
+    },
+    "route": {
+     "name": "nunavut.route",
+     "sha256": "2529c8502602fcd84bec48eb357c2bdcb09dd843ad4924826ba8898f9495ca09",
+     "size": 335752
+    },
+    "search": {
+     "name": "nunavut.search",
+     "sha256": "5f217285f022367cf73288eeeba9ce86fd6ce5a13ac477993bcf2fa3dd821c8a",
+     "size": 961198
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "4bc2a2fb3b4584b021cca7760cafd1be0dded286f0ef63a2a290e812b864b9b6",
+      "from": "20261229T0200Z",
+      "name": "nunavut.areas.from-4bc2a2fb3b45.patch",
+      "sha256": "d94c9f5494e428fa68a9aa7d5eaea4bbe24f1a6a4f00fd8ec82053168f03af8d",
+      "size": 269
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "4b4449e7bdaf5d1f329a9b507d6a278f1b5b3020a38907d39142b9126d9c273e",
+      "from": "20261229T0200Z",
+      "name": "nunavut.1m.from-4b4449e7bdaf.patch",
+      "sha256": "39ef274df8cc3478116c8e65c5edd28b90e5d262c9de99fe742d187d0bfcc12f",
+      "size": 1045904
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "3c2c60f642a8e62f9cec598b725678d0c6f3661d855103593e62c040255f605f",
+      "from": "20261229T0200Z",
+      "name": "nunavut.route.from-3c2c60f642a8.patch",
+      "sha256": "7c50fe4fd5cd4e5ead3331923f937f68b87ed8c19620e907bdca7a8e5e2c0b67",
+      "size": 1788
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "31883c2eacfe3af7cd3ea9cfe92b73a4242265b9d873bebb843c54da9c04e0b4",
+      "from": "20261229T0200Z",
+      "name": "nunavut.search.from-31883c2eacfe.patch",
+      "sha256": "0d9038f82549c77314cf1efefc2b7c8e2a53a3d8f33703d199ac855bf9657d8c",
+      "size": 1606
+     }
+    ]
+   },
+   "region": "nunavut",
+   "release": "data-2026-12-30-r52673389344",
+   "sequenceNumber": 125324,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T03:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "a4eaaa3e0e2ddf4d",
+ "region": "nunavut",
+ "schema": 1
+}
