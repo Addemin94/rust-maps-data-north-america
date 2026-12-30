@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T0300Z",
+   "built": "2026-12-30T03:57:52Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "pennsylvania.1m.hxb",
+      "sha256": "3311fd5692947515a1a424a40469acdce7d8e825af90f8942896540950567375",
+      "size": 88487863
+     },
+     {
+      "name": "pennsylvania.route",
+      "sha256": "d3b2909736e63c3f6c0d60fce46d2268454aa343a2275c8f163ede75a80eb94c",
+      "size": 62535168
+     },
+     {
+      "name": "pennsylvania.areas",
+      "sha256": "86afd49146231d8aa69eb34d94db08a05d8edc65abf5a6b22da4b6e9be4c1ca7",
+      "size": 182212
+     },
+     {
+      "name": "pennsylvania.search",
+      "sha256": "c056fc712195875bc08d6b3200dc96b7b65b23e05c92df40125784f8b763dcd1",
+      "size": 42430899
+     },
+     {
+      "name": "pennsylvania.coverage.geojson",
+      "sha256": "87f35771ef03321344f4464dd8c1082ee61741aaf6daf4471141096fcb3acb2c",
+      "size": 49294
+     }
+    ],
+    "name": "pennsylvania.tar.zst",
+    "sha256": "9f0c838f0472e8f71942dc5f199eadac551d91aae89c0abdedcaba9da1a0f75c",
+    "size": 151301846
+   },
+   "epoch": "72ae4e49e7ab8d1e",
+   "epoch_started": "2026-12-18T18:01:16Z",
+   "files": {
+    "areas": {
+     "name": "pennsylvania.areas",
+     "sha256": "86afd49146231d8aa69eb34d94db08a05d8edc65abf5a6b22da4b6e9be4c1ca7",
+     "size": 182212
+    },
+    "hxb": {
+     "logical_sha256": "d6bd958bc7ea2f2948587f0c121237d78c2f0c9a06f8c5278999b081325a60e0",
+     "name": "pennsylvania.1m.hxb",
+     "sha256": "3311fd5692947515a1a424a40469acdce7d8e825af90f8942896540950567375",
+     "size": 88487863
+    },
+    "route": {
+     "name": "pennsylvania.route",
+     "sha256": "d3b2909736e63c3f6c0d60fce46d2268454aa343a2275c8f163ede75a80eb94c",
+     "size": 62535168
+    },
+    "search": {
+     "name": "pennsylvania.search",
+     "sha256": "c056fc712195875bc08d6b3200dc96b7b65b23e05c92df40125784f8b763dcd1",
+     "size": 42430899
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "c078aea53fa619cfc331384ab002a1f4721c9d70e98ae668734f6bf151b105f6",
+      "from": "20261229T0200Z",
+      "name": "pennsylvania.areas.from-c078aea53fa6.patch",
+      "sha256": "4569ac66b0501b356067452915bae7caa9c776c9841706a67ad0017586da2364",
+      "size": 576
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "1fecfedad04ce2889b91b8d76ed219d1edf7fae56aa7af80a40f03a3443d4032",
+      "from": "20261229T0200Z",
+      "name": "pennsylvania.1m.from-1fecfedad04c.patch",
+      "sha256": "cad75d787f75a15f23db57aae21e7981d710f32bb2c11d552d68f3fa551a8e95",
+      "size": 3801242
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "e89e199c95b715d599ba392641ed91fa3bf1862773129897c9fc837897313c9a",
+      "from": "20261229T0200Z",
+      "name": "pennsylvania.route.from-e89e199c95b7.patch",
+      "sha256": "39114042329e86df1bc7f70311586cf08abc916bd8b71559289d7ecd98961900",
+      "size": 363303
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "16de27107cf8ecf35d18e4ecee2a8c0d5dfef0b5e5a38c58aaab558c838b3bee",
+      "from": "20261229T0200Z",
+      "name": "pennsylvania.search.from-16de27107cf8.patch",
+      "sha256": "2d9bb800e57fdd40b0d4d3ee42b6e40b487e369f7bd0c2dc0da51b95fabb3436",
+      "size": 10506
+     }
+    ]
+   },
+   "region": "pennsylvania",
+   "release": "data-2026-12-30-r52673389344",
+   "sequenceNumber": 125324,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T03:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "72ae4e49e7ab8d1e",
+ "region": "pennsylvania",
+ "schema": 1
+}
