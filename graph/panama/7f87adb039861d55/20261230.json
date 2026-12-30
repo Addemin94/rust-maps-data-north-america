@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T0300Z",
+   "built": "2026-12-30T04:11:18Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "panama.1m.hxb",
+      "sha256": "3e073eed0da23ec2506bd66d8d676d271d25e206c8efc854b6e1616c382afed7",
+      "size": 10567994
+     },
+     {
+      "name": "panama.route",
+      "sha256": "7a1ba6f5be7cf9a94b58e0bcb5a2bc12528481dd3daaf6a5fcab502d9562d03a",
+      "size": 3114312
+     },
+     {
+      "name": "panama.areas",
+      "sha256": "8bd8e8178df7d37c8f56c3f2ab59adb6f3741b63d66e81e36620d586f8f49302",
+      "size": 75355
+     },
+     {
+      "name": "panama.search",
+      "sha256": "2e7d514ed965df61050eac0da97fbc52bee86237a08f367118d818804b263add",
+      "size": 2922725
+     },
+     {
+      "name": "panama.coverage.geojson",
+      "sha256": "580bd9efc5dbd663bee4ee6ca500565e9ee11461085a09717bc3c4711f53f086",
+      "size": 3771
+     }
+    ],
+    "name": "panama.tar.zst",
+    "sha256": "cd7620fdc7adb9fd1621443b71c886fbde3b57b50f15089319ff31cedad2f2c6",
+    "size": 14040813
+   },
+   "epoch": "7f87adb039861d55",
+   "epoch_started": "2026-12-18T18:09:58Z",
+   "files": {
+    "areas": {
+     "name": "panama.areas",
+     "sha256": "8bd8e8178df7d37c8f56c3f2ab59adb6f3741b63d66e81e36620d586f8f49302",
+     "size": 75355
+    },
+    "hxb": {
+     "logical_sha256": "a20696dc47ccc3148c796e35c206c658a53401f06e179b58e5da49f3b04d5148",
+     "name": "panama.1m.hxb",
+     "sha256": "3e073eed0da23ec2506bd66d8d676d271d25e206c8efc854b6e1616c382afed7",
+     "size": 10567994
+    },
+    "route": {
+     "name": "panama.route",
+     "sha256": "7a1ba6f5be7cf9a94b58e0bcb5a2bc12528481dd3daaf6a5fcab502d9562d03a",
+     "size": 3114312
+    },
+    "search": {
+     "name": "panama.search",
+     "sha256": "2e7d514ed965df61050eac0da97fbc52bee86237a08f367118d818804b263add",
+     "size": 2922725
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "bbccf4d7dbfd1bee011786f5aa89c9e46d06e86b7aeaef0dcdf5af9625005ac8",
+      "from": "20261229T0200Z",
+      "name": "panama.areas.from-bbccf4d7dbfd.patch",
+      "sha256": "590d109867b1653c3eb76c6da51792780f7fd73baf584dc07dd36e492d2458e3",
+      "size": 3098
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "bc8a925661a5366d64500052ca516f85ba1ebc5a10b8d11d237b41201263d14f",
+      "from": "20261229T0200Z",
+      "name": "panama.1m.from-bc8a925661a5.patch",
+      "sha256": "21fbdea79060e5ad87644029634e8a0ea93b431c7f2abebf6a2d7eaba9af7daa",
+      "size": 523257
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "cb4f78ff7e951c5a8d0608f6510f85c86c636d0af9dd4ec57c41be09044f4217",
+      "from": "20261229T0200Z",
+      "name": "panama.route.from-cb4f78ff7e95.patch",
+      "sha256": "125d705842697f731898204feaccf714200a53048e5198c91d93ebaf63117395",
+      "size": 6792
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "65821d2710ab19430e00803cdd7a019e183e1a1b4b1720d332dd3c92f27b68da",
+      "from": "20261229T0200Z",
+      "name": "panama.search.from-65821d2710ab.patch",
+      "sha256": "e9685c07ee83679f5018cd00423f076c4ab8e6f88f223907079cafc61f7caf12",
+      "size": 1703
+     }
+    ]
+   },
+   "region": "panama",
+   "release": "data-2026-12-30-r52673389344",
+   "sequenceNumber": 125324,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T03:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "7f87adb039861d55",
+ "region": "panama",
+ "schema": 1
+}
