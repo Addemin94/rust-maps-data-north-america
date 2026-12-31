@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261231T0600Z",
+   "built": "2026-12-31T06:33:45Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "alberta.1m.hxb",
+      "sha256": "7eecc7786c8fbb5f7bfc63d4b69222475488796422493698a2a7259741da7660",
+      "size": 83980328
+     },
+     {
+      "name": "alberta.route",
+      "sha256": "4ba7883501a2c94e64cd41389d475ff37602b53afc89b7c0c1d2716e72d601e3",
+      "size": 26861840
+     },
+     {
+      "name": "alberta.areas",
+      "sha256": "3ecc11f57931019a0dada7c264796b9b966e22fd7b3c368e79e0107df132c170",
+      "size": 80776
+     },
+     {
+      "name": "alberta.search",
+      "sha256": "625b77a245ff184bd624b13e143f4f9100e011dcaeea85916cec7a9eedd91c52",
+      "size": 18739552
+     },
+     {
+      "name": "alberta.coverage.geojson",
+      "sha256": "b90a9c9d8a8c3c7d816354cb8c86a8085d8cbc5ed4b21c7f85f1dc5784f67e10",
+      "size": 3414
+     }
+    ],
+    "name": "alberta.tar.zst",
+    "sha256": "33191e967476860a34ad927a775364e79da5faed68944aa57bf32e05d08f688c",
+    "size": 112347623
+   },
+   "epoch": "659c7e0b9815e6e5",
+   "epoch_started": "2026-12-18T18:00:49Z",
+   "files": {
+    "areas": {
+     "name": "alberta.areas",
+     "sha256": "3ecc11f57931019a0dada7c264796b9b966e22fd7b3c368e79e0107df132c170",
+     "size": 80776
+    },
+    "hxb": {
+     "logical_sha256": "55f4c98ae9eba6a390efe0395f097e32fd9a020625946aaa57ddfffffb1c4da2",
+     "name": "alberta.1m.hxb",
+     "sha256": "7eecc7786c8fbb5f7bfc63d4b69222475488796422493698a2a7259741da7660",
+     "size": 83980328
+    },
+    "route": {
+     "name": "alberta.route",
+     "sha256": "4ba7883501a2c94e64cd41389d475ff37602b53afc89b7c0c1d2716e72d601e3",
+     "size": 26861840
+    },
+    "search": {
+     "name": "alberta.search",
+     "sha256": "625b77a245ff184bd624b13e143f4f9100e011dcaeea85916cec7a9eedd91c52",
+     "size": 18739552
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "56bfbed8950cff3ff559c07ae7932fafea38afce65eda8eba22b60ed2ddd68c6",
+      "from": "20261230T0300Z",
+      "name": "alberta.areas.from-56bfbed8950c.patch",
+      "sha256": "5729ece7cff4805498101344d1257aed82fe2a67f763d3b967b40fc3c6c8a7bc",
+      "size": 1769
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "2259f619e560abf3f22066be82b1c6eb2e3cb749cc784bf5414015d19b8b0777",
+      "from": "20261230T0300Z",
+      "name": "alberta.1m.from-2259f619e560.patch",
+      "sha256": "3940fc1ba80702cfc5116e840498c81039cf8b92742e0211eb0401c1c531babe",
+      "size": 1341079
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "04b53b73a6d7815e289ac0850b2981993252480e210e5e26fb9bc12baffebd22",
+      "from": "20261230T0300Z",
+      "name": "alberta.route.from-04b53b73a6d7.patch",
+      "sha256": "b9db2e14580377433e56aad454b43f8660aa30880f15b46337cd6f80107f16d6",
+      "size": 113325
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "47b9167c6f114ed134c4993753c7fd919f15e2c73d0bf0d7f3bc4043bd2287e0",
+      "from": "20261230T0300Z",
+      "name": "alberta.search.from-47b9167c6f11.patch",
+      "sha256": "a1a4ef573e2c3b39cbc832308cbed34f4e42495136fe6faee5d6f1c71378e59f",
+      "size": 4071
+     }
+    ]
+   },
+   "region": "alberta",
+   "release": "data-2026-12-31-r52915141054",
+   "sequenceNumber": 125351,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-31T06:00:00Z"
+  }
+ ],
+ "day": "20261231",
+ "epoch": "659c7e0b9815e6e5",
+ "region": "alberta",
+ "schema": 1
+}
