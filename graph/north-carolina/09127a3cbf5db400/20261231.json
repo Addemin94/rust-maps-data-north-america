@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261231T0600Z",
+   "built": "2026-12-31T06:30:39Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "north-carolina.1m.hxb",
+      "sha256": "758d647a82bfad528598d34a02c884bab5ae10958eb636eac9d7da8721368a96",
+      "size": 102792895
+     },
+     {
+      "name": "north-carolina.route",
+      "sha256": "2a2a9a7e8064a94f5ec2e360f17a1e626a4899b17b89943df799d02fed390265",
+      "size": 60910552
+     },
+     {
+      "name": "north-carolina.areas",
+      "sha256": "dd3d41abdb18bfc9a99449343338a0627afcda853fc5c28dd7061ba348c15f95",
+      "size": 54691
+     },
+     {
+      "name": "north-carolina.search",
+      "sha256": "52fa7be583ed870459cb51f43b6b14e701abaf92dae5297d6ad6fba519b1d6e3",
+      "size": 41251648
+     },
+     {
+      "name": "north-carolina.coverage.geojson",
+      "sha256": "6500300ba7f74fdef6e26e19f081b5dd690c976cae4350058c8af56739bf258f",
+      "size": 5977
+     }
+    ],
+    "name": "north-carolina.tar.zst",
+    "sha256": "d1424a1ce04996ffd3cc3068031e37a3207d3be32c0a7e380d913d16782051bd",
+    "size": 163706537
+   },
+   "epoch": "09127a3cbf5db400",
+   "epoch_started": "2026-12-18T17:58:39Z",
+   "files": {
+    "areas": {
+     "name": "north-carolina.areas",
+     "sha256": "dd3d41abdb18bfc9a99449343338a0627afcda853fc5c28dd7061ba348c15f95",
+     "size": 54691
+    },
+    "hxb": {
+     "logical_sha256": "8920b426e075f4fcbe2fc4087a23348ab135d1cda50fea46a57ae93aed4b8945",
+     "name": "north-carolina.1m.hxb",
+     "sha256": "758d647a82bfad528598d34a02c884bab5ae10958eb636eac9d7da8721368a96",
+     "size": 102792895
+    },
+    "route": {
+     "name": "north-carolina.route",
+     "sha256": "2a2a9a7e8064a94f5ec2e360f17a1e626a4899b17b89943df799d02fed390265",
+     "size": 60910552
+    },
+    "search": {
+     "name": "north-carolina.search",
+     "sha256": "52fa7be583ed870459cb51f43b6b14e701abaf92dae5297d6ad6fba519b1d6e3",
+     "size": 41251648
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "92bdb8342ef38c57310923ebbbd677b2322a5de53ddc8895598c2f02297c83d6",
+      "from": "20261230T0300Z",
+      "name": "north-carolina.areas.from-92bdb8342ef3.patch",
+      "sha256": "7bed090e07e549b894800fca457513a8d875035ed1588e367bf92477dc5f0803",
+      "size": 290
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "8da96f5a95cd07d6724bcf84fa2115c15c0bb7e73d532e932adda54ed192faca",
+      "from": "20261230T0300Z",
+      "name": "north-carolina.1m.from-8da96f5a95cd.patch",
+      "sha256": "25ec5d3b7b9353a41447cad9a4f81205880eb1a02aaa230d3140a739b885e29f",
+      "size": 3450842
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "4874818f95ac879c5a51e3ee9c930e8d4cb22a31613abbe89b6a9ebb55f8dad9",
+      "from": "20261230T0300Z",
+      "name": "north-carolina.route.from-4874818f95ac.patch",
+      "sha256": "00b7d8d1e459a5bce90fad88cf10b64c861799da24de20b705034e1036642e29",
+      "size": 311202
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "6422d99ccbf1f1f1f220d7a4e2b178af3fc136b93972f413dd8d2de4e9df1c52",
+      "from": "20261230T0300Z",
+      "name": "north-carolina.search.from-6422d99ccbf1.patch",
+      "sha256": "78b0e3e8db9c2185c7c6d4a6844b638c5a3576042d141d9d493b245ef3455e9c",
+      "size": 6844
+     }
+    ]
+   },
+   "region": "north-carolina",
+   "release": "data-2026-12-31-r52915141054",
+   "sequenceNumber": 125351,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-31T06:00:00Z"
+  }
+ ],
+ "day": "20261231",
+ "epoch": "09127a3cbf5db400",
+ "region": "north-carolina",
+ "schema": 1
+}
