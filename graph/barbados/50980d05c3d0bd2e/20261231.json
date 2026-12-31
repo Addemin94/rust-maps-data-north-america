@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261231T0600Z",
+   "built": "2026-12-31T06:49:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "barbados.1m.hxb",
+      "sha256": "a2bdaeaea98c3cd09ca49edc8078470e65aff5f62534a703fb9666f81c69c52d",
+      "size": 1896788
+     },
+     {
+      "name": "barbados.route",
+      "sha256": "510973642049b0554309670d9c19e086cf9b674e3e99e7980396c2af498be655",
+      "size": 530704
+     },
+     {
+      "name": "barbados.areas",
+      "sha256": "4953faa6c2102d20f2dbc9c194824f6aa77465f3bb00e9fdbfece33527f7eca8",
+      "size": 24913
+     },
+     {
+      "name": "barbados.search",
+      "sha256": "4365a312f28a59102c7a28357fbea7a9b68172700025d77eb250c7de95ebd32a",
+      "size": 596533
+     },
+     {
+      "name": "barbados.coverage.geojson",
+      "sha256": "581fd427bb80c50aae34eabce035ce4552872fb6569b1d708e316c0d8e10c56b",
+      "size": 1538
+     }
+    ],
+    "name": "barbados.tar.zst",
+    "sha256": "4545bb61908cfeb5bbf24fc55cd4b0d90ed11922598e2fae702970df27492182",
+    "size": 2622408
+   },
+   "epoch": "50980d05c3d0bd2e",
+   "epoch_started": "2026-12-18T18:10:43Z",
+   "files": {
+    "areas": {
+     "name": "barbados.areas",
+     "sha256": "4953faa6c2102d20f2dbc9c194824f6aa77465f3bb00e9fdbfece33527f7eca8",
+     "size": 24913
+    },
+    "hxb": {
+     "logical_sha256": "478663c8160efeead99138959d6612731b05f50628a2c1f46ea6e5a88da92740",
+     "name": "barbados.1m.hxb",
+     "sha256": "a2bdaeaea98c3cd09ca49edc8078470e65aff5f62534a703fb9666f81c69c52d",
+     "size": 1896788
+    },
+    "route": {
+     "name": "barbados.route",
+     "sha256": "510973642049b0554309670d9c19e086cf9b674e3e99e7980396c2af498be655",
+     "size": 530704
+    },
+    "search": {
+     "name": "barbados.search",
+     "sha256": "4365a312f28a59102c7a28357fbea7a9b68172700025d77eb250c7de95ebd32a",
+     "size": 596533
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "06086dab6a0e66a38accc4a6c7103d834775655cadb83cd11b91014c8aa7c60e",
+      "from": "20261230T0300Z",
+      "name": "barbados.areas.from-06086dab6a0e.patch",
+      "sha256": "12d9d60f6d064c1e79852c8fa83e206eac9362cd516d9fcc02c5aaeca58a494c",
+      "size": 125
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "56c473f495af99d2c936881f49e5c92e98d9ca66615895ef80f739befd493066",
+      "from": "20261230T0300Z",
+      "name": "barbados.1m.from-56c473f495af.patch",
+      "sha256": "8fd3c0ecfbad890d54468b6bee58fb184fbff1a76d65bee60532d5bff1f65f99",
+      "size": 42457
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "0b5bde08fee5527668bd8bc9c5c8d7f940723861827208ab582dfbeb016ccf40",
+      "from": "20261230T0300Z",
+      "name": "barbados.route.from-0b5bde08fee5.patch",
+      "sha256": "face8f4e422d64f941d6d39a5f863983154d3587f4347a7cc12ec7faa92ecd36",
+      "size": 1774
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "bc06938b05b72b6e3c8662e59603272c0069b3928814ad8eaf9279246a3522b9",
+      "from": "20261230T0300Z",
+      "name": "barbados.search.from-bc06938b05b7.patch",
+      "sha256": "d6275c958b985898a32ed1badbdfb64a0d9825c985bec9a8e2e975d88e7f9516",
+      "size": 601
+     }
+    ]
+   },
+   "region": "barbados",
+   "release": "data-2026-12-31-r52915141054",
+   "sequenceNumber": 125351,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-31T06:00:00Z"
+  }
+ ],
+ "day": "20261231",
+ "epoch": "50980d05c3d0bd2e",
+ "region": "barbados",
+ "schema": 1
+}
