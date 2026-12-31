@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261231T0600Z",
+   "built": "2026-12-31T06:48:49Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "belize.1m.hxb",
+      "sha256": "e4cfc4558a20c1dd86f704e2a9c4646cf77f1eb2346b36913066270fd4fb34ca",
+      "size": 5705771
+     },
+     {
+      "name": "belize.route",
+      "sha256": "7d76e01f363bfa238a85851c046e9350c77f04a5e8f6f7dad2d495315f8d25a1",
+      "size": 893056
+     },
+     {
+      "name": "belize.areas",
+      "sha256": "6d50cf00a555e4276bed8f1e14253a13701792767c509b424ad91b06c8123ad2",
+      "size": 10906
+     },
+     {
+      "name": "belize.search",
+      "sha256": "5834805e60990464c59a3877a048841877dd6b0a2bdc2483666063d51e16727a",
+      "size": 1081748
+     },
+     {
+      "name": "belize.coverage.geojson",
+      "sha256": "4996c6844acbe6842d51a49e3bfca805b358cc13db22c3fbd2e9ff5a049f0caf",
+      "size": 49989
+     }
+    ],
+    "name": "belize.tar.zst",
+    "sha256": "ecb369a5995dae597e466faa2cbc4c14eee737cbe6b3abd435a9e451e29f6f19",
+    "size": 6933233
+   },
+   "epoch": "0f00920c7edcb9c6",
+   "epoch_started": "2026-12-18T18:10:43Z",
+   "files": {
+    "areas": {
+     "name": "belize.areas",
+     "sha256": "6d50cf00a555e4276bed8f1e14253a13701792767c509b424ad91b06c8123ad2",
+     "size": 10906
+    },
+    "hxb": {
+     "logical_sha256": "6d90100fa8eb4937833da6c139099dcf7d6159b411f73b84f96e314c3bb2701f",
+     "name": "belize.1m.hxb",
+     "sha256": "e4cfc4558a20c1dd86f704e2a9c4646cf77f1eb2346b36913066270fd4fb34ca",
+     "size": 5705771
+    },
+    "route": {
+     "name": "belize.route",
+     "sha256": "7d76e01f363bfa238a85851c046e9350c77f04a5e8f6f7dad2d495315f8d25a1",
+     "size": 893056
+    },
+    "search": {
+     "name": "belize.search",
+     "sha256": "5834805e60990464c59a3877a048841877dd6b0a2bdc2483666063d51e16727a",
+     "size": 1081748
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "7753970ec7627a923ee2e2ab5b54888c35b1fface1e536c287a1a939763396d2",
+      "from": "20261230T0300Z",
+      "name": "belize.areas.from-7753970ec762.patch",
+      "sha256": "27d4e8d2e208b4a5266e5012373e1ea08f3b060ccb00fbe0174d87c76d842925",
+      "size": 122
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "ef5b77fd68021757f68fb423cec482570c1fc994d2b43e015238ba05a0e2435e",
+      "from": "20261230T0300Z",
+      "name": "belize.1m.from-ef5b77fd6802.patch",
+      "sha256": "977203f8ebad66b6bef89723850e61ab8ffb879f517c72fe90834e9694d81ed5",
+      "size": 154881
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "e3174dd4f2e2a8bc601bd0045e48f130ec587e44c078417966cc1a4787415e43",
+      "from": "20261230T0300Z",
+      "name": "belize.route.from-e3174dd4f2e2.patch",
+      "sha256": "9d046d84d7fc3b0b1efdb5b0cb99737c3d5922813415eb8078f3ea29ab2b650f",
+      "size": 1736
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "ce2fd2aa6fb9ddb4e86da80101a61a67ed96cfb4c48499f83b85b3dd529fa9a1",
+      "from": "20261230T0300Z",
+      "name": "belize.search.from-ce2fd2aa6fb9.patch",
+      "sha256": "76f5da955883151b1a63ef895f84cf796f8e58e56337a1de6f03b1492cda7299",
+      "size": 874
+     }
+    ]
+   },
+   "region": "belize",
+   "release": "data-2026-12-31-r52915141054",
+   "sequenceNumber": 125351,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-31T06:00:00Z"
+  }
+ ],
+ "day": "20261231",
+ "epoch": "0f00920c7edcb9c6",
+ "region": "belize",
+ "schema": 1
+}
