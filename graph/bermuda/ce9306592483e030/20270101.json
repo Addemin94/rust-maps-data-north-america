@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0200Z",
+   "built": "2027-01-01T02:38:00Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "bermuda.1m.hxb",
+      "sha256": "a41294ed28f031d6643c883e5cd0611278c387c6394046f5c4585d460bebb1a2",
+      "size": 592263
+     },
+     {
+      "name": "bermuda.route",
+      "sha256": "459fbb04f990a54a8e2fbc0a0931b000ccdcfd14b16d5e0fe657b5e3103bb13c",
+      "size": 140480
+     },
+     {
+      "name": "bermuda.areas",
+      "sha256": "3e799e2dcbc0988f2ceaeef8bb10ff3b34933338383352cbe822931b7f7bfa6d",
+      "size": 1327
+     },
+     {
+      "name": "bermuda.search",
+      "sha256": "4a68c41dadb26e007d0a3618b2a5360c6b3ac8b0419f8ca6c4a14b676c83a59a",
+      "size": 317337
+     },
+     {
+      "name": "bermuda.coverage.geojson",
+      "sha256": "a6e850a3b74fb0f60046b1ee92cddfd2844ea935e256e48835a48cc26f0c6203",
+      "size": 1408
+     }
+    ],
+    "name": "bermuda.tar.zst",
+    "sha256": "30be2e1be1dc6feb3793029cf6a07942211612ee335d7cdcda27fabc1ea64204",
+    "size": 869911
+   },
+   "epoch": "ce9306592483e030",
+   "epoch_started": "2026-12-18T18:11:24Z",
+   "files": {
+    "areas": {
+     "name": "bermuda.areas",
+     "sha256": "3e799e2dcbc0988f2ceaeef8bb10ff3b34933338383352cbe822931b7f7bfa6d",
+     "size": 1327
+    },
+    "hxb": {
+     "logical_sha256": "2bdbcafc50985297de57752b292891975f9e4d91d382edb207b49140a180f2db",
+     "name": "bermuda.1m.hxb",
+     "sha256": "a41294ed28f031d6643c883e5cd0611278c387c6394046f5c4585d460bebb1a2",
+     "size": 592263
+    },
+    "route": {
+     "name": "bermuda.route",
+     "sha256": "459fbb04f990a54a8e2fbc0a0931b000ccdcfd14b16d5e0fe657b5e3103bb13c",
+     "size": 140480
+    },
+    "search": {
+     "name": "bermuda.search",
+     "sha256": "4a68c41dadb26e007d0a3618b2a5360c6b3ac8b0419f8ca6c4a14b676c83a59a",
+     "size": 317337
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "e146091f21c6587d7bccff3e580907bd805b886fa9b1703f7925513364f840b1",
+      "from": "20261231T0600Z",
+      "name": "bermuda.areas.from-e146091f21c6.patch",
+      "sha256": "4e66b46c2b4cdd5948b7bb04d7be84bf310e089fe2efddbb3beb0af454112b1d",
+      "size": 119
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "eb7e4bf85e1bf2dc42761ce153f5900260fb974ff0f66d675017d7ab7eee0d97",
+      "from": "20261231T0600Z",
+      "name": "bermuda.1m.from-eb7e4bf85e1b.patch",
+      "sha256": "160bbfe3dd9b2668009ffeda51d1d6bcf04278be63ea163721ea3477150b7da1",
+      "size": 118630
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "c0dd509f650e2497e6045863130bf817599c7ef7df986f9b5cadbee6616beb6d",
+      "from": "20261231T0600Z",
+      "name": "bermuda.route.from-c0dd509f650e.patch",
+      "sha256": "6f1d48f20b57e4e2c6dfdd8f33a4954a8de6509156d9f7216ae354485239a412",
+      "size": 1630
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "c6259ca9212c7296b98f747b43ada8a3b21ed61507d4513bff7386431e3cfddc",
+      "from": "20261231T0600Z",
+      "name": "bermuda.search.from-c6259ca9212c.patch",
+      "sha256": "a716cede2f0af03c33ca6b1ade31a800734c03b02b0ccf5ac47230084992c13f",
+      "size": 669
+     }
+    ]
+   },
+   "region": "bermuda",
+   "release": "data-2027-01-01-r53073989282",
+   "sequenceNumber": 125371,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T02:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "ce9306592483e030",
+ "region": "bermuda",
+ "schema": 1
+}
