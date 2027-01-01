@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0200Z",
+   "built": "2027-01-01T02:33:39Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "new-brunswick.1m.hxb",
+      "sha256": "8e93adccd5816bf6b1d9611d5c250cdebd7bbff74b538843ab2fe26c11fc6705",
+      "size": 16649895
+     },
+     {
+      "name": "new-brunswick.route",
+      "sha256": "6b4a27ddfb485500510cce8b6caedceef6812617578f496dc78ec59013b15d2f",
+      "size": 3389544
+     },
+     {
+      "name": "new-brunswick.areas",
+      "sha256": "37c35217404053ee7469254857767f0dbe94a31ff36589a66f329fe8decb3965",
+      "size": 99504
+     },
+     {
+      "name": "new-brunswick.search",
+      "sha256": "92969a43faf690b813a0550b950d88251ffec8e50a1f8b23a1d1dc3020186757",
+      "size": 4013376
+     },
+     {
+      "name": "new-brunswick.coverage.geojson",
+      "sha256": "1953d8056edfeb56fd57f45679a3111966f0162785be8187548a0b4ee19f9cbc",
+      "size": 4574
+     }
+    ],
+    "name": "new-brunswick.tar.zst",
+    "sha256": "5971f308a2c42091c457e9ed22de41186826de4f03c10044558cf01eb94676c6",
+    "size": 21222887
+   },
+   "epoch": "de04f6a55ff550c3",
+   "epoch_started": "2026-12-18T18:08:45Z",
+   "files": {
+    "areas": {
+     "name": "new-brunswick.areas",
+     "sha256": "37c35217404053ee7469254857767f0dbe94a31ff36589a66f329fe8decb3965",
+     "size": 99504
+    },
+    "hxb": {
+     "logical_sha256": "46bbe1f99584b727e0e6d7d38f8d6f319bb27f8026c3bd877822097f5a0e2a96",
+     "name": "new-brunswick.1m.hxb",
+     "sha256": "8e93adccd5816bf6b1d9611d5c250cdebd7bbff74b538843ab2fe26c11fc6705",
+     "size": 16649895
+    },
+    "route": {
+     "name": "new-brunswick.route",
+     "sha256": "6b4a27ddfb485500510cce8b6caedceef6812617578f496dc78ec59013b15d2f",
+     "size": 3389544
+    },
+    "search": {
+     "name": "new-brunswick.search",
+     "sha256": "92969a43faf690b813a0550b950d88251ffec8e50a1f8b23a1d1dc3020186757",
+     "size": 4013376
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "a6d6807ff9856b45402fb91f13cb82b684f022cf9db07693837bb6fa1439d417",
+      "from": "20261231T0600Z",
+      "name": "new-brunswick.areas.from-a6d6807ff985.patch",
+      "sha256": "01db5d9112e6d72b58eca2e6a1fed709f1df2639f54441bf5ad4805eba581e58",
+      "size": 1127
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "23fafc453a4ecefe48589b75ca53bf788f3589d367e21a85f788b7071f2ab816",
+      "from": "20261231T0600Z",
+      "name": "new-brunswick.1m.from-23fafc453a4e.patch",
+      "sha256": "120f72c8e200ee1ff1699d64fe6cfb2f6a40c4d01bf139910569b4ee8408346a",
+      "size": 208457
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "966405c2f46eff35d84b4832bd9ca597c8691b5d66f233c0d4206696653a370f",
+      "from": "20261231T0600Z",
+      "name": "new-brunswick.route.from-966405c2f46e.patch",
+      "sha256": "72be1d7fffed6c8cac1d3559e526a2a43942b0967d49777e699bb2d0e6cfe8c3",
+      "size": 583708
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "5df1b4b9422a61323fdebcebcdff70dfa9ea9d7d0a2031f8dff637c93406e451",
+      "from": "20261231T0600Z",
+      "name": "new-brunswick.search.from-5df1b4b9422a.patch",
+      "sha256": "b67ae3c47e7aade96c6507df61bd65fbba3d735bfc55556348fc85cc2814fb4d",
+      "size": 1029
+     }
+    ]
+   },
+   "region": "new-brunswick",
+   "release": "data-2027-01-01-r53073989282",
+   "sequenceNumber": 125371,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T02:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "de04f6a55ff550c3",
+ "region": "new-brunswick",
+ "schema": 1
+}
