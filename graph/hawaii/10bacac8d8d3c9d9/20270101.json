@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0200Z",
+   "built": "2027-01-01T02:35:24Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "hawaii.1m.hxb",
+      "sha256": "d315113e9165d44fdf86c301d19f4e44e72060675d101306e7370fcb89c917ce",
+      "size": 7465535
+     },
+     {
+      "name": "hawaii.route",
+      "sha256": "b6735ee527f0a2e296eca9a58689ad84dd0c40094fef64442158679800d00c9a",
+      "size": 3060792
+     },
+     {
+      "name": "hawaii.areas",
+      "sha256": "0c46556e45a54a1afb243b366018c598a093eec0582b1bcfbdf971a6840b27a8",
+      "size": 1804
+     },
+     {
+      "name": "hawaii.search",
+      "sha256": "7ea52bb5266dbe8a40a0a2a6b8eb97821af570b204e4998c24779e7bc43a145b",
+      "size": 2782802
+     },
+     {
+      "name": "hawaii.coverage.geojson",
+      "sha256": "be0b73a9fd450b7bb9ec1a133faca045b7ad5ac10f21db20d913f4531d15ab44",
+      "size": 47448
+     }
+    ],
+    "name": "hawaii.tar.zst",
+    "sha256": "c492685dadb2b8464dd9e7bba0ad6b3cf638030bc56ca1a43da2755822efd4bb",
+    "size": 10835731
+   },
+   "epoch": "10bacac8d8d3c9d9",
+   "epoch_started": "2026-12-18T18:10:10Z",
+   "files": {
+    "areas": {
+     "name": "hawaii.areas",
+     "sha256": "0c46556e45a54a1afb243b366018c598a093eec0582b1bcfbdf971a6840b27a8",
+     "size": 1804
+    },
+    "hxb": {
+     "logical_sha256": "2934820bbfbb4578ba4f3a282dd3cec459363c9bd704974ddf2b5a0c201e30e5",
+     "name": "hawaii.1m.hxb",
+     "sha256": "d315113e9165d44fdf86c301d19f4e44e72060675d101306e7370fcb89c917ce",
+     "size": 7465535
+    },
+    "route": {
+     "name": "hawaii.route",
+     "sha256": "b6735ee527f0a2e296eca9a58689ad84dd0c40094fef64442158679800d00c9a",
+     "size": 3060792
+    },
+    "search": {
+     "name": "hawaii.search",
+     "sha256": "7ea52bb5266dbe8a40a0a2a6b8eb97821af570b204e4998c24779e7bc43a145b",
+     "size": 2782802
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f71c3aff857046140c6d45564910d37e09fb7e6dffa6c26161893e8e7adc0917",
+      "from": "20261231T0600Z",
+      "name": "hawaii.areas.from-f71c3aff8570.patch",
+      "sha256": "b8f6fec0b71d5cb6d9a8437677d0fa9b4ec2e711500322f62bc78d8ef45cc380",
+      "size": 127
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "e8830590281ce3b4b65e1cef0731ee19d1492aa229d85c9cc1389cfe316960c4",
+      "from": "20261231T0600Z",
+      "name": "hawaii.1m.from-e8830590281c.patch",
+      "sha256": "c16cd9f59b26620d59f631bfd07cae1ffb20b7b423e8d31f7041b5164f682243",
+      "size": 316686
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "ac5afbd7fce3f888d8b138cd0d07065611c532393ab2fb770ebadfd4a6f5d794",
+      "from": "20261231T0600Z",
+      "name": "hawaii.route.from-ac5afbd7fce3.patch",
+      "sha256": "d955ae9c0dc8bf19bd4ec21941f9412098986aac43770cb829f19c29a4bf40d4",
+      "size": 11626
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "77b86e037f7c47abef9aedcc6ab4013f0657dad410fbe0d434c7ab7d412e91aa",
+      "from": "20261231T0600Z",
+      "name": "hawaii.search.from-77b86e037f7c.patch",
+      "sha256": "7214bc0989a0497e5a21252eeab47b5d74a4048223d45109ebfb86b58c6f2e42",
+      "size": 790
+     }
+    ]
+   },
+   "region": "hawaii",
+   "release": "data-2027-01-01-r53073989282",
+   "sequenceNumber": 125371,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T02:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "10bacac8d8d3c9d9",
+ "region": "hawaii",
+ "schema": 1
+}
