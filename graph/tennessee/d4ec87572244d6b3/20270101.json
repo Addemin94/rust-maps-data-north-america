@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0200Z",
+   "built": "2027-01-01T02:27:38Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "tennessee.1m.hxb",
+      "sha256": "9d62daf163f9fb7c6455043dbf27545489cd109c22fce99acf8146c17424cb04",
+      "size": 49939564
+     },
+     {
+      "name": "tennessee.route",
+      "sha256": "766ec33cd39a094cf197ac1fe6d2a4ec395737ee77241929f490956dfe3d4fef",
+      "size": 33664880
+     },
+     {
+      "name": "tennessee.areas",
+      "sha256": "e59810a4f1c1d09782b927e8760fcd1210a28358980b138b7d97db4128b9f7e6",
+      "size": 26872
+     },
+     {
+      "name": "tennessee.search",
+      "sha256": "09978f1941991d838146f51dda31299cb96483ad9e7cf34fb537f2deca371ad2",
+      "size": 18871773
+     },
+     {
+      "name": "tennessee.coverage.geojson",
+      "sha256": "88427b957d7febe246c3f3fd0c79e7cfe52870819000a7487959ee95a85e18ba",
+      "size": 48600
+     }
+    ],
+    "name": "tennessee.tar.zst",
+    "sha256": "d608f81428900610790b645f3322be284be453221001359d35020c93b7dd3f8a",
+    "size": 81269514
+   },
+   "epoch": "d4ec87572244d6b3",
+   "epoch_started": "2026-12-18T18:04:54Z",
+   "files": {
+    "areas": {
+     "name": "tennessee.areas",
+     "sha256": "e59810a4f1c1d09782b927e8760fcd1210a28358980b138b7d97db4128b9f7e6",
+     "size": 26872
+    },
+    "hxb": {
+     "logical_sha256": "47acefaffb866d3d4486b5139540391db4fe69ff37db7dfb4abd5b3083440e37",
+     "name": "tennessee.1m.hxb",
+     "sha256": "9d62daf163f9fb7c6455043dbf27545489cd109c22fce99acf8146c17424cb04",
+     "size": 49939564
+    },
+    "route": {
+     "name": "tennessee.route",
+     "sha256": "766ec33cd39a094cf197ac1fe6d2a4ec395737ee77241929f490956dfe3d4fef",
+     "size": 33664880
+    },
+    "search": {
+     "name": "tennessee.search",
+     "sha256": "09978f1941991d838146f51dda31299cb96483ad9e7cf34fb537f2deca371ad2",
+     "size": 18871773
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "b8f484dc3651c552f746319681b04c68aa50f2b77e628761cd8cf6577a47ad93",
+      "from": "20261231T0600Z",
+      "name": "tennessee.areas.from-b8f484dc3651.patch",
+      "sha256": "6e01cfe9bbd3c018e16d2828e6f1dd39d31bf7bb2025141fece6d4aad9571ab7",
+      "size": 144
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "88a63bae3a44198b999fea3c09509adbbf35846bd215944fff2765cba6f8463d",
+      "from": "20261231T0600Z",
+      "name": "tennessee.1m.from-88a63bae3a44.patch",
+      "sha256": "bc33d2b48aa276bdfa525ed148db29e6283e857599ce80b13bd3dad1cd5e504d",
+      "size": 1662492
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "8678c8e7ac408fb05d11c3fc2b0e10708e62391617ba73b35651895b3e0245e3",
+      "from": "20261231T0600Z",
+      "name": "tennessee.route.from-8678c8e7ac40.patch",
+      "sha256": "e4432257bb2b1204432028bdae8394f11006b88473978a5371baea80202683b6",
+      "size": 528034
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "8a00d3a80ae10c7ef24288f33646727fecc250a63aedde3d2e85de7bbfeaa351",
+      "from": "20261231T0600Z",
+      "name": "tennessee.search.from-8a00d3a80ae1.patch",
+      "sha256": "8bc7935d31dd7daa0b974aa10ad1048d902a7416cc1801fb09a08250195d45c9",
+      "size": 2511
+     }
+    ]
+   },
+   "region": "tennessee",
+   "release": "data-2027-01-01-r53073989282",
+   "sequenceNumber": 125371,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T02:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "d4ec87572244d6b3",
+ "region": "tennessee",
+ "schema": 1
+}
