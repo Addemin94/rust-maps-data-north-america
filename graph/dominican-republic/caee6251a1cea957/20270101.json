@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0200Z",
+   "built": "2027-01-01T02:35:39Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "dominican-republic.1m.hxb",
+      "sha256": "a705e091b24e987be726e576866ffc8586374ee81cda537fc57f269946f59063",
+      "size": 8277901
+     },
+     {
+      "name": "dominican-republic.route",
+      "sha256": "3b2e967fc4b5063bb52fbefd98430c11043b3d4c14011f5a92bf14c5acc05641",
+      "size": 6385056
+     },
+     {
+      "name": "dominican-republic.areas",
+      "sha256": "857007e9c15a62abca34bdccd4d0fa285927ab887c1bd059e242b216f041e8bd",
+      "size": 14104
+     },
+     {
+      "name": "dominican-republic.search",
+      "sha256": "f2fe324820da163fc7895fcc87a6fbb70a4a59f178dd28573993f4d1526973da",
+      "size": 4912531
+     },
+     {
+      "name": "dominican-republic.coverage.geojson",
+      "sha256": "622927a18538c4aedf435d64adfe5136163f8a1142665559022527ae6ef176d2",
+      "size": 3299
+     }
+    ],
+    "name": "dominican-republic.tar.zst",
+    "sha256": "2eee4cb227626a43fd66dd929c92b4e2f58e241d65200cfc261c7acd1eb69c51",
+    "size": 15028183
+   },
+   "epoch": "caee6251a1cea957",
+   "epoch_started": "2026-12-18T18:10:08Z",
+   "files": {
+    "areas": {
+     "name": "dominican-republic.areas",
+     "sha256": "857007e9c15a62abca34bdccd4d0fa285927ab887c1bd059e242b216f041e8bd",
+     "size": 14104
+    },
+    "hxb": {
+     "logical_sha256": "95bfb12b267bfa09ad57786910411d6188ee5f704ac22022fb9d671d2a417d58",
+     "name": "dominican-republic.1m.hxb",
+     "sha256": "a705e091b24e987be726e576866ffc8586374ee81cda537fc57f269946f59063",
+     "size": 8277901
+    },
+    "route": {
+     "name": "dominican-republic.route",
+     "sha256": "3b2e967fc4b5063bb52fbefd98430c11043b3d4c14011f5a92bf14c5acc05641",
+     "size": 6385056
+    },
+    "search": {
+     "name": "dominican-republic.search",
+     "sha256": "f2fe324820da163fc7895fcc87a6fbb70a4a59f178dd28573993f4d1526973da",
+     "size": 4912531
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "4296e015641aa002c6fd533700d1153a8a7799a217fd6948bfe5a1a594b9dc53",
+      "from": "20261231T0600Z",
+      "name": "dominican-republic.areas.from-4296e015641a.patch",
+      "sha256": "06eb60df48c692cb850c15e78ea472345ba3ccf3d561fb2b126d461f96235d18",
+      "size": 205
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "6b4e23ee108df68fe295201bd61df2607dadf6c3b86dba340329765944e33560",
+      "from": "20261231T0600Z",
+      "name": "dominican-republic.1m.from-6b4e23ee108d.patch",
+      "sha256": "3415668e53df9857aa754cbf819bf7b1113f55164c91065b95860f270e773ed6",
+      "size": 469039
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "f039cab1417b967fc1b459670bf54c7d98edabc693b71c39186a926273fdfa86",
+      "from": "20261231T0600Z",
+      "name": "dominican-republic.route.from-f039cab1417b.patch",
+      "sha256": "f0b42b0fe58523ef570e1dd6eef56b0954712d6afa004ba912cb5760792320d1",
+      "size": 238862
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d3f2a04d83a86434ac68bfe28e1daa11722435854dc5425dd3bd1bf068d0820f",
+      "from": "20261231T0600Z",
+      "name": "dominican-republic.search.from-d3f2a04d83a8.patch",
+      "sha256": "aed5bcb687883bf5806bff2d9214a29ca51b5dde0d0ed410807486282ab58382",
+      "size": 1393
+     }
+    ]
+   },
+   "region": "dominican-republic",
+   "release": "data-2027-01-01-r53073989282",
+   "sequenceNumber": 125371,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T02:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "caee6251a1cea957",
+ "region": "dominican-republic",
+ "schema": 1
+}
