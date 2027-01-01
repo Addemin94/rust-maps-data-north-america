@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0200Z",
+   "built": "2027-01-01T02:25:15Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "oregon.1m.hxb",
+      "sha256": "c110af0d53147973042cc8ad0f3c00f8d3c3f8124e6786b5585cc83432f34df3",
+      "size": 61569892
+     },
+     {
+      "name": "oregon.route",
+      "sha256": "8135768bfaf103c57995473926c4b4cf325336bee82f315eda2bdac73c385a01",
+      "size": 28193392
+     },
+     {
+      "name": "oregon.areas",
+      "sha256": "2d8074a9b75f0b56cf88d121d58ff09e4ef8de77e715df4352cb1a65f44d3f06",
+      "size": 32091
+     },
+     {
+      "name": "oregon.search",
+      "sha256": "9bdc7e4114b6a81787d891d1d5d622548cbca63869469f1dd2e43f428f97ee00",
+      "size": 24886321
+     },
+     {
+      "name": "oregon.coverage.geojson",
+      "sha256": "1700d6c455e7cf8035fb25a7e793c2b884a31eaf9805915b73df493a6392e366",
+      "size": 49923
+     }
+    ],
+    "name": "oregon.tar.zst",
+    "sha256": "0a466c9bdd0e79db9eee476f573d45340e4cd0cd4cf7d36a0a1a929cb842d0ea",
+    "size": 94017626
+   },
+   "epoch": "f781381b9cf79dfc",
+   "epoch_started": "2026-12-18T18:03:08Z",
+   "files": {
+    "areas": {
+     "name": "oregon.areas",
+     "sha256": "2d8074a9b75f0b56cf88d121d58ff09e4ef8de77e715df4352cb1a65f44d3f06",
+     "size": 32091
+    },
+    "hxb": {
+     "logical_sha256": "f6d9e5821cde68e77cc9e0cfe977356d367b04977c26d4c41cafa253bf7a860e",
+     "name": "oregon.1m.hxb",
+     "sha256": "c110af0d53147973042cc8ad0f3c00f8d3c3f8124e6786b5585cc83432f34df3",
+     "size": 61569892
+    },
+    "route": {
+     "name": "oregon.route",
+     "sha256": "8135768bfaf103c57995473926c4b4cf325336bee82f315eda2bdac73c385a01",
+     "size": 28193392
+    },
+    "search": {
+     "name": "oregon.search",
+     "sha256": "9bdc7e4114b6a81787d891d1d5d622548cbca63869469f1dd2e43f428f97ee00",
+     "size": 24886321
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "25671f611e4d4321f47d65ef3958ec91acb310df96808197a62f1f44e9aef354",
+      "from": "20261231T0600Z",
+      "name": "oregon.areas.from-25671f611e4d.patch",
+      "sha256": "81b7e919e7063d1acf7e673089b27e233ed24f1edc0313a1a1fd064907377003",
+      "size": 181
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "90c97e521e036a204fff0dd6ec84cc9fc6d1604dc51bbee64acb43b7c230b77b",
+      "from": "20261231T0600Z",
+      "name": "oregon.1m.from-90c97e521e03.patch",
+      "sha256": "43ffa3814e28a5a6f6d867898e87900b4f623b608999b909ee5028c95424ee19",
+      "size": 1156546
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "6b469cd5f3c6d7e8a42ddaa49fdcfa83d2a9f2fbbe8f7bb1be8137077edc6e77",
+      "from": "20261231T0600Z",
+      "name": "oregon.route.from-6b469cd5f3c6.patch",
+      "sha256": "770d1c35f1a9a0fffb6009cf94b4f7969a0fcdb43d3dfd62949236be0cdc946d",
+      "size": 79887
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "4a225db1a5a6b8b1bd67e3a5e5dcbdf6fb419926ef38cc0e4e8718c4092ac9fd",
+      "from": "20261231T0600Z",
+      "name": "oregon.search.from-4a225db1a5a6.patch",
+      "sha256": "9234039d30d2901896792d78cf04e9f7b888b8273104bc1c103b3cdc0941e4de",
+      "size": 13645
+     }
+    ]
+   },
+   "region": "oregon",
+   "release": "data-2027-01-01-r53073989282",
+   "sequenceNumber": 125371,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T02:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "f781381b9cf79dfc",
+ "region": "oregon",
+ "schema": 1
+}
