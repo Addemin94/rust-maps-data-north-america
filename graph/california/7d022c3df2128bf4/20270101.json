@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0200Z",
+   "built": "2027-01-01T02:20:55Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "california.1m.hxb",
+      "sha256": "fd88a28fff669ff293d886600e9b1892ecfeb22cbb083d6e1b17fdb72965383a",
+      "size": 323504493
+     },
+     {
+      "name": "california.route",
+      "sha256": "9156fa4cd262301523fe198da7cfda355e8e58bf9cb3aacbfaaa953c70d74bf1",
+      "size": 166297712
+     },
+     {
+      "name": "california.areas",
+      "sha256": "33618313359e67c9aa4e413fbd8d0a629507f898091ba1ed34a2bbdbb39b4042",
+      "size": 68301
+     },
+     {
+      "name": "california.search",
+      "sha256": "6993fdf780e11a845514b99e8aa0608bf408bf4b4968cd8f08e17d99122950e7",
+      "size": 109391435
+     },
+     {
+      "name": "california.coverage.geojson",
+      "sha256": "a9e83c13a976b1b8c37b8b5bfec48ea384675bc0fcb8ea0da529eae1497a60b8",
+      "size": 2129
+     }
+    ],
+    "name": "california.tar.zst",
+    "sha256": "fb8cd8bee9e7dc24e9f11f2decf78d7a528396513f9691e8b7f59d6effb9335e",
+    "size": 485569477
+   },
+   "epoch": "7d022c3df2128bf4",
+   "epoch_started": "2026-12-18T17:57:47Z",
+   "files": {
+    "areas": {
+     "name": "california.areas",
+     "sha256": "33618313359e67c9aa4e413fbd8d0a629507f898091ba1ed34a2bbdbb39b4042",
+     "size": 68301
+    },
+    "hxb": {
+     "logical_sha256": "13b76daed345c482d34f93b2ea84da0327c1121d50975b67d0b36160d7e580eb",
+     "name": "california.1m.hxb",
+     "sha256": "fd88a28fff669ff293d886600e9b1892ecfeb22cbb083d6e1b17fdb72965383a",
+     "size": 323504493
+    },
+    "route": {
+     "name": "california.route",
+     "sha256": "9156fa4cd262301523fe198da7cfda355e8e58bf9cb3aacbfaaa953c70d74bf1",
+     "size": 166297712
+    },
+    "search": {
+     "name": "california.search",
+     "sha256": "6993fdf780e11a845514b99e8aa0608bf408bf4b4968cd8f08e17d99122950e7",
+     "size": 109391435
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d29f79234e55c43c5c82f8f9046996e8fa5ccea7199fd48c72b8befcc8ed833f",
+      "from": "20261231T0600Z",
+      "name": "california.areas.from-d29f79234e55.patch",
+      "sha256": "07ff1c827e8a0885765cc334e61fc1255d5183a60092bbca1d854b976977a400",
+      "size": 1127
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "fdd9e71a36b0764f71c8b29e782681b4de71fa52cee31b0db3b07a77f944c477",
+      "from": "20261231T0600Z",
+      "name": "california.1m.from-fdd9e71a36b0.patch",
+      "sha256": "a4956ee37af3f793e0ef3efd6a9905bdd677b0db3bcca1137c038ba9a5917056",
+      "size": 8309654
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "bed20ac74a5431da572026a1a1412eec4c62262a67f7dbeead564db736ac1acf",
+      "from": "20261231T0600Z",
+      "name": "california.route.from-bed20ac74a54.patch",
+      "sha256": "f9116fb117a983e426136b9e5b2c7ce99c1ebedfb9965daa03a27e12e6b7e977",
+      "size": 948752
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d01dac0faed1ccee898ee2e033f480590fc9a06c4db9d5c05d63f57ed734a0a6",
+      "from": "20261231T0600Z",
+      "name": "california.search.from-d01dac0faed1.patch",
+      "sha256": "28db182891b4305f2465f1f7f594c35d918f7fc7f2ab23e73ea6fc74672b9bca",
+      "size": 78676
+     }
+    ]
+   },
+   "region": "california",
+   "release": "data-2027-01-01-r53073989282",
+   "sequenceNumber": 125371,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T02:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "7d022c3df2128bf4",
+ "region": "california",
+ "schema": 1
+}
