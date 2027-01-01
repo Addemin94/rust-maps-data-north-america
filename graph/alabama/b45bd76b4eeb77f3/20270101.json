@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0200Z",
+   "built": "2027-01-01T02:29:58Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "alabama.1m.hxb",
+      "sha256": "c1bbca3342b5aedd7945a00db5e4ad106fafe031379632a0669699f9c45cb3ab",
+      "size": 40078708
+     },
+     {
+      "name": "alabama.route",
+      "sha256": "5ab7e88cf2e1988905f98d5a5f6e2f7b394bbb2534c2d958400af8c461ea309c",
+      "size": 22535168
+     },
+     {
+      "name": "alabama.areas",
+      "sha256": "a72daed210f8e8cf8b05cf7564478ac349cac526f97b5e1157ff0187a20737ac",
+      "size": 44284
+     },
+     {
+      "name": "alabama.search",
+      "sha256": "e376651b4961cfdeac18e7ee9c2016194548e5605a40a457828cddb214497289",
+      "size": 15298384
+     },
+     {
+      "name": "alabama.coverage.geojson",
+      "sha256": "9abd99dc6c2952089a935dbb1b8efacad54d1bcae0387289b419145417bcd07d",
+      "size": 49062
+     }
+    ],
+    "name": "alabama.tar.zst",
+    "sha256": "4868b0434cf5d30ce777b7b7dd36b0a4f5cefc1bbb5c2130fbe381a581931ff4",
+    "size": 61108092
+   },
+   "epoch": "b45bd76b4eeb77f3",
+   "epoch_started": "2026-12-18T18:06:22Z",
+   "files": {
+    "areas": {
+     "name": "alabama.areas",
+     "sha256": "a72daed210f8e8cf8b05cf7564478ac349cac526f97b5e1157ff0187a20737ac",
+     "size": 44284
+    },
+    "hxb": {
+     "logical_sha256": "66154081b18f810f0cbd17a42ab1cb0dc7a9a95df860518a5b76bff680c2b364",
+     "name": "alabama.1m.hxb",
+     "sha256": "c1bbca3342b5aedd7945a00db5e4ad106fafe031379632a0669699f9c45cb3ab",
+     "size": 40078708
+    },
+    "route": {
+     "name": "alabama.route",
+     "sha256": "5ab7e88cf2e1988905f98d5a5f6e2f7b394bbb2534c2d958400af8c461ea309c",
+     "size": 22535168
+    },
+    "search": {
+     "name": "alabama.search",
+     "sha256": "e376651b4961cfdeac18e7ee9c2016194548e5605a40a457828cddb214497289",
+     "size": 15298384
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "06b96aa541c88963f7df57ad454b15fefd03656672b97129bb17941eeabcf0ea",
+      "from": "20261231T0600Z",
+      "name": "alabama.areas.from-06b96aa541c8.patch",
+      "sha256": "0de2246fffbe03d81f553296dcea5a1ae8135e19c468effa675849d6d74a53bd",
+      "size": 185
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "04686f9c7a0cc71593c92dd86837093948a3ba9df98ee7aa7a84d4ce504d6471",
+      "from": "20261231T0600Z",
+      "name": "alabama.1m.from-04686f9c7a0c.patch",
+      "sha256": "23affa3f20d170b066dbf85fdd919b42fa4bf73f6ef0c4b4951cb1259f13baca",
+      "size": 1019994
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "48b89ce24fc0b0df967ae7ebdc2eadd647a90666e960cc30ef8a44960d1fecf5",
+      "from": "20261231T0600Z",
+      "name": "alabama.route.from-48b89ce24fc0.patch",
+      "sha256": "5d9a71c52fb99d42b5d9cc00d7afa92b8db97ed238188dae04203bf04890802d",
+      "size": 48157
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "0f8a60dc4dfeeb3a3e86ce8952cf52b7f2039d605d04f37c368287b890e05e5c",
+      "from": "20261231T0600Z",
+      "name": "alabama.search.from-0f8a60dc4dfe.patch",
+      "sha256": "693d2a33edd47e433b3cf49b071d4fce05282ff0d1ef9ecafa645a3bb615a887",
+      "size": 2837
+     }
+    ]
+   },
+   "region": "alabama",
+   "release": "data-2027-01-01-r53073989282",
+   "sequenceNumber": 125371,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T02:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "b45bd76b4eeb77f3",
+ "region": "alabama",
+ "schema": 1
+}
