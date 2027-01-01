@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0200Z",
+   "built": "2027-01-01T02:37:36Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "saint-lucia.1m.hxb",
+      "sha256": "ea94bc501d2558be6c297b3ed6e99498cc384f4afcc80608af5196c7b83c1925",
+      "size": 1128410
+     },
+     {
+      "name": "saint-lucia.route",
+      "sha256": "b79759cf00f85e4d2b4ef47730b509a6dbbd6a03874143cf127109354c2df484",
+      "size": 165904
+     },
+     {
+      "name": "saint-lucia.areas",
+      "sha256": "571471aafe2fc1ee5c352065a4694d2eba6c3702035fd75563c2bd0706bd48dc",
+      "size": 821
+     },
+     {
+      "name": "saint-lucia.search",
+      "sha256": "8d7fac11c7069c0146f84c11638a1d835637901b35cb573195617456610a2209",
+      "size": 353409
+     },
+     {
+      "name": "saint-lucia.coverage.geojson",
+      "sha256": "9ff471859e880e002377b10d6924060fd4fbe743a43e83b7118b1d481ee75166",
+      "size": 1498
+     }
+    ],
+    "name": "saint-lucia.tar.zst",
+    "sha256": "8292c1f5acb39a7d529c7d0369b9d40ca3794a8e0b811ffd09a8d734d35a6d13",
+    "size": 1431002
+   },
+   "epoch": "dfc6327a362db9e0",
+   "epoch_started": "2026-12-18T18:10:55Z",
+   "files": {
+    "areas": {
+     "name": "saint-lucia.areas",
+     "sha256": "571471aafe2fc1ee5c352065a4694d2eba6c3702035fd75563c2bd0706bd48dc",
+     "size": 821
+    },
+    "hxb": {
+     "logical_sha256": "4ca88c58b3bcb951eceb9669f8eb83f119de6fc7660e8a281e7f108b9763e60f",
+     "name": "saint-lucia.1m.hxb",
+     "sha256": "ea94bc501d2558be6c297b3ed6e99498cc384f4afcc80608af5196c7b83c1925",
+     "size": 1128410
+    },
+    "route": {
+     "name": "saint-lucia.route",
+     "sha256": "b79759cf00f85e4d2b4ef47730b509a6dbbd6a03874143cf127109354c2df484",
+     "size": 165904
+    },
+    "search": {
+     "name": "saint-lucia.search",
+     "sha256": "8d7fac11c7069c0146f84c11638a1d835637901b35cb573195617456610a2209",
+     "size": 353409
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "24727f944b8f57f299309ef4f7222939e74fe23478ef54e27866e1727a653867",
+      "from": "20261231T0600Z",
+      "name": "saint-lucia.areas.from-24727f944b8f.patch",
+      "sha256": "b7f5d159c37bb85f943acd8c4be92dd7b17b4eb4640881d2fed6cbff5cf1b900",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "41f37c8ab3784d861cd0c534d50ab66f96ceaf24a13547032d560feca788c859",
+      "from": "20261231T0600Z",
+      "name": "saint-lucia.1m.from-41f37c8ab378.patch",
+      "sha256": "cd3725e5f472f171d37db86335f49db4f5efc478d38306f48016ffed3b55d11d",
+      "size": 63948
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "334b2cb143f2bc38c48cba1e0a99d2183de59643b14e5266432414e0ad052fc4",
+      "from": "20261231T0600Z",
+      "name": "saint-lucia.route.from-334b2cb143f2.patch",
+      "sha256": "52aea9ada194e85cc85ccd15cb0fb20b2f03edd654ea2d3aab858fb5fe4a892b",
+      "size": 1663
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "cec040d4273580b7082055c90058ccddcfbc09f32d517725802b9189bae426f4",
+      "from": "20261231T0600Z",
+      "name": "saint-lucia.search.from-cec040d42735.patch",
+      "sha256": "192c65db2b286713b7be4a469ba5723822d73beba9a6b0400e0faf3712726a4a",
+      "size": 595
+     }
+    ]
+   },
+   "region": "saint-lucia",
+   "release": "data-2027-01-01-r53073989282",
+   "sequenceNumber": 125371,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T02:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "dfc6327a362db9e0",
+ "region": "saint-lucia",
+ "schema": 1
+}
