@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0200Z",
+   "built": "2027-01-01T02:31:43Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "montana.1m.hxb",
+      "sha256": "c53ab054e09039b742673ccf6810c619102eb4b83532ad93dfc98233df5bd143",
+      "size": 26071814
+     },
+     {
+      "name": "montana.route",
+      "sha256": "64ed6a11ddf2c90d0195cc3f1b75542bc2542867e0b684aeb073e5c42bc31610",
+      "size": 10922608
+     },
+     {
+      "name": "montana.areas",
+      "sha256": "4697dbb699e211f4f89941616565a0d1729efd2345b9631b05903dfb030fdd65",
+      "size": 13147
+     },
+     {
+      "name": "montana.search",
+      "sha256": "48f49b47c38fd022eb1e77dd04c446f253b0b024c19c9a020c8f79314a1e1521",
+      "size": 5938204
+     },
+     {
+      "name": "montana.coverage.geojson",
+      "sha256": "eebcc15eb32cf80a11233212425578bed2c6c3acd66ff263d49db1be75e65437",
+      "size": 48286
+     }
+    ],
+    "name": "montana.tar.zst",
+    "sha256": "b96aeda16a1767326a4242605374ccf47293897795c508c814fc87598eba3e1c",
+    "size": 35817048
+   },
+   "epoch": "17bd19208b8fc44c",
+   "epoch_started": "2026-12-18T18:07:50Z",
+   "files": {
+    "areas": {
+     "name": "montana.areas",
+     "sha256": "4697dbb699e211f4f89941616565a0d1729efd2345b9631b05903dfb030fdd65",
+     "size": 13147
+    },
+    "hxb": {
+     "logical_sha256": "17b9f759e2be21ffbbf46c8cee8487d6629494ee319c871f54980cdb584209ea",
+     "name": "montana.1m.hxb",
+     "sha256": "c53ab054e09039b742673ccf6810c619102eb4b83532ad93dfc98233df5bd143",
+     "size": 26071814
+    },
+    "route": {
+     "name": "montana.route",
+     "sha256": "64ed6a11ddf2c90d0195cc3f1b75542bc2542867e0b684aeb073e5c42bc31610",
+     "size": 10922608
+    },
+    "search": {
+     "name": "montana.search",
+     "sha256": "48f49b47c38fd022eb1e77dd04c446f253b0b024c19c9a020c8f79314a1e1521",
+     "size": 5938204
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "667c0ca2e2909ad019c67f84bb8d95a5135b2b459379034aa8d1af62905edc9d",
+      "from": "20261231T0600Z",
+      "name": "montana.areas.from-667c0ca2e290.patch",
+      "sha256": "0ee4e111f5f764d5d900f4876d54d5cda0cdc24ef904354ac9777eb4db623fb2",
+      "size": 132
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "35b6a0a2884e06746a5a9c44b990b4f93a13ca870c20aef8679103a3e364441b",
+      "from": "20261231T0600Z",
+      "name": "montana.1m.from-35b6a0a2884e.patch",
+      "sha256": "3f4c9ed7d373f53806b299fa50294b7e5af951298b1e9cf8c6713c527486b55b",
+      "size": 259859
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "c2b58d3ef9523fda5a6bcd94bd469a7c2db2458350adf1f162b2d9027b8e1761",
+      "from": "20261231T0600Z",
+      "name": "montana.route.from-c2b58d3ef952.patch",
+      "sha256": "c3b8739e0f3a88c4ba6acdee658bf3f96732229a2b9c777ac9583d270968bd62",
+      "size": 11533
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "3d84c9abf973c956a1923ac217dea6509ebb41112b187d1a2a46f70317a93477",
+      "from": "20261231T0600Z",
+      "name": "montana.search.from-3d84c9abf973.patch",
+      "sha256": "a3a2fc44cf511f57208cd7a09c4f43e4223b61e2e9748b5cd146152ec9bb3174",
+      "size": 905
+     }
+    ]
+   },
+   "region": "montana",
+   "release": "data-2027-01-01-r53073989282",
+   "sequenceNumber": 125371,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T02:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "17bd19208b8fc44c",
+ "region": "montana",
+ "schema": 1
+}
