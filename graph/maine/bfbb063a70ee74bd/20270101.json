@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0200Z",
+   "built": "2027-01-01T02:33:12Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "maine.1m.hxb",
+      "sha256": "a14a8d8095e83e8ba7898b3f35cfc8ce26e336637647897401b7370cd1edbd5e",
+      "size": 23083962
+     },
+     {
+      "name": "maine.route",
+      "sha256": "f83101cdd2b46d9940199c0c00189013195973b44fc63d7fb035790c436b65aa",
+      "size": 7516992
+     },
+     {
+      "name": "maine.areas",
+      "sha256": "fa2121a3ce08157b49047205f03c4cd3e5b8904300f8469a5bd95a01a8c40347",
+      "size": 52088
+     },
+     {
+      "name": "maine.search",
+      "sha256": "e2cce5efcc7253d39accda6c1f9930893c731bf1eed113f038e0cd3217658819",
+      "size": 14471820
+     },
+     {
+      "name": "maine.coverage.geojson",
+      "sha256": "3f8412f7b6102d579784b078747711e673adee34069bfefff3836038302ad5a0",
+      "size": 50035
+     }
+    ],
+    "name": "maine.tar.zst",
+    "sha256": "44a0d243ad16174e7582d828ad8691ae6ba80401c40397a4e7605fbd6d77d309",
+    "size": 37079478
+   },
+   "epoch": "bfbb063a70ee74bd",
+   "epoch_started": "2026-12-18T18:08:29Z",
+   "files": {
+    "areas": {
+     "name": "maine.areas",
+     "sha256": "fa2121a3ce08157b49047205f03c4cd3e5b8904300f8469a5bd95a01a8c40347",
+     "size": 52088
+    },
+    "hxb": {
+     "logical_sha256": "af69ffd9b409e80926b5405133155fb97443c53d7b725b05cf97abeabc72ca04",
+     "name": "maine.1m.hxb",
+     "sha256": "a14a8d8095e83e8ba7898b3f35cfc8ce26e336637647897401b7370cd1edbd5e",
+     "size": 23083962
+    },
+    "route": {
+     "name": "maine.route",
+     "sha256": "f83101cdd2b46d9940199c0c00189013195973b44fc63d7fb035790c436b65aa",
+     "size": 7516992
+    },
+    "search": {
+     "name": "maine.search",
+     "sha256": "e2cce5efcc7253d39accda6c1f9930893c731bf1eed113f038e0cd3217658819",
+     "size": 14471820
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "0b46180c1301166a42e1ff336d1c8c8b42e5bf1d84d41461a64fed057ee49603",
+      "from": "20261231T0600Z",
+      "name": "maine.areas.from-0b46180c1301.patch",
+      "sha256": "abe14bc51adfa84aa5faf04610626c1eb6d4a461a4ffa5a65adc021bbf6d4199",
+      "size": 152
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "84c66fba7dd4c543948e2e088fadd0f7f7416dbce8add0efdbfec58a2bbb4eed",
+      "from": "20261231T0600Z",
+      "name": "maine.1m.from-84c66fba7dd4.patch",
+      "sha256": "3ec4c411ddb2bce9c69c1e0e7d2d515e898834b8ffe1a12714649850c6c457a6",
+      "size": 589865
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "d2ee0d6b531ce4b439767ba675987b026771046a72ed0d9c502b43cc89a30035",
+      "from": "20261231T0600Z",
+      "name": "maine.route.from-d2ee0d6b531c.patch",
+      "sha256": "db8f7b4a2912c10531925a6a476dc6f77e9cf085b3582f1ddb5816c9ee57ec39",
+      "size": 15018
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "31d98229c358ebe26e57bb87aad487fa7879690f0d81be2b1be68a677612ce6f",
+      "from": "20261231T0600Z",
+      "name": "maine.search.from-31d98229c358.patch",
+      "sha256": "060a711a1c97fd911c4548265a57bd2a639a8403313f70005233261511f52165",
+      "size": 2701
+     }
+    ]
+   },
+   "region": "maine",
+   "release": "data-2027-01-01-r53073989282",
+   "sequenceNumber": 125371,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T02:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "bfbb063a70ee74bd",
+ "region": "maine",
+ "schema": 1
+}
