@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0200Z",
+   "built": "2027-01-01T02:32:08Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "nova-scotia.1m.hxb",
+      "sha256": "1720bb1c7397efc7feff54ba2abf4c6a95c475557a1f24c338c32ccff54467b5",
+      "size": 23758495
+     },
+     {
+      "name": "nova-scotia.route",
+      "sha256": "b07cacde66d22929fdca5fa711d2dcb3570a084f1111c1167497da385d736df5",
+      "size": 3774824
+     },
+     {
+      "name": "nova-scotia.areas",
+      "sha256": "2621ec985deba5efab654e1da4d70c578b543ec20360344fbcf35323e5cc6a8e",
+      "size": 158561
+     },
+     {
+      "name": "nova-scotia.search",
+      "sha256": "c2712947523f1cb56b79517fa73c871ad7638f316409f0a8fc8018a4be288313",
+      "size": 10277738
+     },
+     {
+      "name": "nova-scotia.coverage.geojson",
+      "sha256": "455ee41192cf301c11cdac61cd48d389b8b443e6a2d9f411c406b431903f7127",
+      "size": 1319
+     }
+    ],
+    "name": "nova-scotia.tar.zst",
+    "sha256": "92d1963aaf1931f23167aa91de14cdf6d64911725443f88040c5d2ae2a0b935a",
+    "size": 32556395
+   },
+   "epoch": "bd8d4636260ffb5c",
+   "epoch_started": "2026-12-18T18:07:46Z",
+   "files": {
+    "areas": {
+     "name": "nova-scotia.areas",
+     "sha256": "2621ec985deba5efab654e1da4d70c578b543ec20360344fbcf35323e5cc6a8e",
+     "size": 158561
+    },
+    "hxb": {
+     "logical_sha256": "534b7f819084fd42ba2c3eaa3bfd89f3d2037085cb2e92c74f523444fa9d4641",
+     "name": "nova-scotia.1m.hxb",
+     "sha256": "1720bb1c7397efc7feff54ba2abf4c6a95c475557a1f24c338c32ccff54467b5",
+     "size": 23758495
+    },
+    "route": {
+     "name": "nova-scotia.route",
+     "sha256": "b07cacde66d22929fdca5fa711d2dcb3570a084f1111c1167497da385d736df5",
+     "size": 3774824
+    },
+    "search": {
+     "name": "nova-scotia.search",
+     "sha256": "c2712947523f1cb56b79517fa73c871ad7638f316409f0a8fc8018a4be288313",
+     "size": 10277738
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f93a5871078fda5f1053163612d664b8faf70d01c78a62fb8a8f51bd83e225ec",
+      "from": "20261231T0600Z",
+      "name": "nova-scotia.areas.from-f93a5871078f.patch",
+      "sha256": "52373cd21e1717bf6e091fb4c33a0109fbed85b97a997e4bdef0ec1f737d3963",
+      "size": 8371
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "0b6267438068cc8d7c751255e2bfd6a19728c26504ada33b0f2b7a432e84fb52",
+      "from": "20261231T0600Z",
+      "name": "nova-scotia.1m.from-0b6267438068.patch",
+      "sha256": "b07a2cdbfaa3baf051c54e483bb7e0c7a1762ce3f69bb515c8cfc9c71f5c2c65",
+      "size": 1378677
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "3f4855e649d34702c13d74757686cd455a98bc88b0bb3f4b1c386185b796081e",
+      "from": "20261231T0600Z",
+      "name": "nova-scotia.route.from-3f4855e649d3.patch",
+      "sha256": "63911464696e4c012b78c00cb4be71776331a0dde4a38ed0e006539b8e981aac",
+      "size": 21946
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "6e36ab03604d3d2d40c657453b7fc3247aed2965516a61f83ad7d4e740078e85",
+      "from": "20261231T0600Z",
+      "name": "nova-scotia.search.from-6e36ab03604d.patch",
+      "sha256": "e5ee5ffd0d702d410e47a81aea13c320483b9493fb8caf569671894d3786dcb9",
+      "size": 3465
+     }
+    ]
+   },
+   "region": "nova-scotia",
+   "release": "data-2027-01-01-r53073989282",
+   "sequenceNumber": 125371,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T02:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "bd8d4636260ffb5c",
+ "region": "nova-scotia",
+ "schema": 1
+}
