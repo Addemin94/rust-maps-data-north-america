@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T0300Z",
+   "built": "2027-01-02T03:50:47Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "arkansas.1m.hxb",
+      "sha256": "0379c20b20f24610004cd438be529e3cc32ba89e2dfe8aad311e4c7e54966717",
+      "size": 27265912
+     },
+     {
+      "name": "arkansas.route",
+      "sha256": "8ec57c4622e131c6786bbfb89774991503bcd27893df3b43ef20110147f92786",
+      "size": 16619944
+     },
+     {
+      "name": "arkansas.areas",
+      "sha256": "bacb0f924205b649830801af5b099b3627fc9cfc1575cd7402c0addc37e8bd16",
+      "size": 27696
+     },
+     {
+      "name": "arkansas.search",
+      "sha256": "6cd284dd1ff12cab2b9f8bf745fd154eebd996f423bad639add32b70d5b528de",
+      "size": 14473259
+     },
+     {
+      "name": "arkansas.coverage.geojson",
+      "sha256": "5a0e95ae03ef5e92e93918303ae52907680c6d3dd4f83be278289237d9bb4d86",
+      "size": 48556
+     }
+    ],
+    "name": "arkansas.tar.zst",
+    "sha256": "545e3fc96c6b28e05c99935c1f881508447a5e2b6cc0d7c03021977f30f8c62d",
+    "size": 44925084
+   },
+   "epoch": "2bcdaa7bb8dbefd0",
+   "epoch_started": "2026-12-18T18:07:35Z",
+   "files": {
+    "areas": {
+     "name": "arkansas.areas",
+     "sha256": "bacb0f924205b649830801af5b099b3627fc9cfc1575cd7402c0addc37e8bd16",
+     "size": 27696
+    },
+    "hxb": {
+     "logical_sha256": "5e00a1e260853468f560dc17f93d851aa34c5b594013501c73b1473ec619ca45",
+     "name": "arkansas.1m.hxb",
+     "sha256": "0379c20b20f24610004cd438be529e3cc32ba89e2dfe8aad311e4c7e54966717",
+     "size": 27265912
+    },
+    "route": {
+     "name": "arkansas.route",
+     "sha256": "8ec57c4622e131c6786bbfb89774991503bcd27893df3b43ef20110147f92786",
+     "size": 16619944
+    },
+    "search": {
+     "name": "arkansas.search",
+     "sha256": "6cd284dd1ff12cab2b9f8bf745fd154eebd996f423bad639add32b70d5b528de",
+     "size": 14473259
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "8749a53326710824b01b122243c4b6004d4138dc2604d1b179e4870ecaed9a48",
+      "from": "20270101T0200Z",
+      "name": "arkansas.areas.from-8749a5332671.patch",
+      "sha256": "64e25efa4a6ba0b07c77463c5413111cea67af88aa0927a707612fed66aa5fa9",
+      "size": 127
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "2dcc88b0f21c13c04e13c3292cfb70c8f0419b9df36ca03d7503144936eff46a",
+      "from": "20270101T0200Z",
+      "name": "arkansas.1m.from-2dcc88b0f21c.patch",
+      "sha256": "b18bfa205b0b9d6adacc20d5da6896a250d4984c06115c877090fe7ba9ca1e5e",
+      "size": 692316
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "3e38b2661c1371e410fa56e538f6accfbe6a4aca60e792577197abfd0d496e18",
+      "from": "20270101T0200Z",
+      "name": "arkansas.route.from-3e38b2661c13.patch",
+      "sha256": "4691d4f6627d8dea5f27b2e2938bd5132f921f307d4c65fbc06c05a3cb6c9704",
+      "size": 15684
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "5201706e387e9d4c8b8976ab905a0c97971faea0590af32479754254fe84da77",
+      "from": "20270101T0200Z",
+      "name": "arkansas.search.from-5201706e387e.patch",
+      "sha256": "3d18dbfc88d1eb7c1e3cfdcdb4c0195060d5f67786089a21f31b625a9ac6a2cd",
+      "size": 2398
+     }
+    ]
+   },
+   "region": "arkansas",
+   "release": "data-2027-01-02-r53242267924",
+   "sequenceNumber": 125396,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T03:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "2bcdaa7bb8dbefd0",
+ "region": "arkansas",
+ "schema": 1
+}
