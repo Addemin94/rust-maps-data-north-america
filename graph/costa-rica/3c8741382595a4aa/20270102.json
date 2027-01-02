@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T0300Z",
+   "built": "2027-01-02T03:54:06Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "costa-rica.1m.hxb",
+      "sha256": "5f7f05bc481082c63b9915e74eafccec434bcfcce3dc4e55f1612f4d790eddb3",
+      "size": 11516918
+     },
+     {
+      "name": "costa-rica.route",
+      "sha256": "dc27bf231feefdee3a70a11681b187d5f0fd7cc0db1275b762eebecb268fdb69",
+      "size": 4101976
+     },
+     {
+      "name": "costa-rica.areas",
+      "sha256": "3cac7f7cc48d45c00b33e1d12fd282ff09c0685ce4953023ace552ab7d19f907",
+      "size": 78988
+     },
+     {
+      "name": "costa-rica.search",
+      "sha256": "7e1111bc797f0c0ea5182592eb31db03a9ddac7e7c170ce6d9cfe9395fb8d864",
+      "size": 7493738
+     },
+     {
+      "name": "costa-rica.coverage.geojson",
+      "sha256": "c7c0f57b7c26ec3eec13e3365e8efd8732e9e0f61c4cd38dc4fe81311ef4a316",
+      "size": 4453
+     }
+    ],
+    "name": "costa-rica.tar.zst",
+    "sha256": "f0299809670b1c99c967cb32407fd605ac3df0be59904b5621fd0e6712e7cd7c",
+    "size": 18153506
+   },
+   "epoch": "3c8741382595a4aa",
+   "epoch_started": "2026-12-18T18:09:36Z",
+   "files": {
+    "areas": {
+     "name": "costa-rica.areas",
+     "sha256": "3cac7f7cc48d45c00b33e1d12fd282ff09c0685ce4953023ace552ab7d19f907",
+     "size": 78988
+    },
+    "hxb": {
+     "logical_sha256": "2e3b079339252058a802b017edc791eee024af2f651829c588503d71ee50e178",
+     "name": "costa-rica.1m.hxb",
+     "sha256": "5f7f05bc481082c63b9915e74eafccec434bcfcce3dc4e55f1612f4d790eddb3",
+     "size": 11516918
+    },
+    "route": {
+     "name": "costa-rica.route",
+     "sha256": "dc27bf231feefdee3a70a11681b187d5f0fd7cc0db1275b762eebecb268fdb69",
+     "size": 4101976
+    },
+    "search": {
+     "name": "costa-rica.search",
+     "sha256": "7e1111bc797f0c0ea5182592eb31db03a9ddac7e7c170ce6d9cfe9395fb8d864",
+     "size": 7493738
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "300b474e44ef75f10bcc31eb072e97cf5dfc91e342c7c4da066ee0ae27e5d2f0",
+      "from": "20270101T0200Z",
+      "name": "costa-rica.areas.from-300b474e44ef.patch",
+      "sha256": "df892d36e3fe421bb664907f907a26b85ab26fa447c1ac25935bf78c8fb2b56a",
+      "size": 242
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f071807aee3e976b40c2f6acb2ae68c1ab879bcab27833c258498d0265da3d81",
+      "from": "20270101T0200Z",
+      "name": "costa-rica.1m.from-f071807aee3e.patch",
+      "sha256": "c2970a608f5f38517bc7de07edcce73189c0142f18fb78f9e575b2298556e3af",
+      "size": 493823
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "6f4787921abe35c01e928f34008a8f13bb8ac547740de26ecf7e3f7d05193ff1",
+      "from": "20270101T0200Z",
+      "name": "costa-rica.route.from-6f4787921abe.patch",
+      "sha256": "6b66e27ce01e54916bbb722c2d6dc41ecd96cd295fe97cffb89c6dfa81d67b72",
+      "size": 15020
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "65cb893a01871c29a3b9e7be94a19314f869b4f40266d314feb30eaf0b7455f5",
+      "from": "20270101T0200Z",
+      "name": "costa-rica.search.from-65cb893a0187.patch",
+      "sha256": "df089d3d007bbf67e596f93756580c673b18dba228c7f5ac3749b4a6116e9fd0",
+      "size": 2570
+     }
+    ]
+   },
+   "region": "costa-rica",
+   "release": "data-2027-01-02-r53242267924",
+   "sequenceNumber": 125396,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T03:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "3c8741382595a4aa",
+ "region": "costa-rica",
+ "schema": 1
+}
