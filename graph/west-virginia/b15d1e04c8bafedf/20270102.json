@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T0300Z",
+   "built": "2027-01-02T03:51:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "west-virginia.1m.hxb",
+      "sha256": "9bf523e91785caaa7680eb5d6383215016ed0ff2d6051274ade0d0637d16d7f7",
+      "size": 28915182
+     },
+     {
+      "name": "west-virginia.route",
+      "sha256": "90f05aa5f6504e7dc540262f210b24202052d12aab308bb8686f56019e051d32",
+      "size": 7845920
+     },
+     {
+      "name": "west-virginia.areas",
+      "sha256": "bd82b1ba2d7bdab8a6348ca91142893ee144544fb0ae1478bf5f5d0eeea50d20",
+      "size": 17604
+     },
+     {
+      "name": "west-virginia.search",
+      "sha256": "4de5a5e585b17b9a8b15353f4b5d1fee345bc9129b6b01c9dbbe7338e8a1d086",
+      "size": 7290222
+     },
+     {
+      "name": "west-virginia.coverage.geojson",
+      "sha256": "643d1d60a715e09b7bc3e1de9abd980dd543fcd97ff6e10cfa0715dede4fcf46",
+      "size": 49170
+     }
+    ],
+    "name": "west-virginia.tar.zst",
+    "sha256": "564f37ee3034343749cffcd8861960ef467e8cc55eace32e0cb761967541b71d",
+    "size": 37993308
+   },
+   "epoch": "b15d1e04c8bafedf",
+   "epoch_started": "2026-12-18T18:07:50Z",
+   "files": {
+    "areas": {
+     "name": "west-virginia.areas",
+     "sha256": "bd82b1ba2d7bdab8a6348ca91142893ee144544fb0ae1478bf5f5d0eeea50d20",
+     "size": 17604
+    },
+    "hxb": {
+     "logical_sha256": "b415bdb941a2a28c27a14e323678f8b00bb19a63a55c207a82c91dafba7802e8",
+     "name": "west-virginia.1m.hxb",
+     "sha256": "9bf523e91785caaa7680eb5d6383215016ed0ff2d6051274ade0d0637d16d7f7",
+     "size": 28915182
+    },
+    "route": {
+     "name": "west-virginia.route",
+     "sha256": "90f05aa5f6504e7dc540262f210b24202052d12aab308bb8686f56019e051d32",
+     "size": 7845920
+    },
+    "search": {
+     "name": "west-virginia.search",
+     "sha256": "4de5a5e585b17b9a8b15353f4b5d1fee345bc9129b6b01c9dbbe7338e8a1d086",
+     "size": 7290222
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "49c96704a3f4669aaa43f259161cf9eb5462971dce39ff47cb5825be8a821601",
+      "from": "20270101T0200Z",
+      "name": "west-virginia.areas.from-49c96704a3f4.patch",
+      "sha256": "cfe8fae5075f5b92947da2a467df3700542204600a7b505c544ba1340ffea038",
+      "size": 126
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "d57922d78a0c8ebc48e6cd1c807323ce07607248a9a6c9359d7f9c033e8076b8",
+      "from": "20270101T0200Z",
+      "name": "west-virginia.1m.from-d57922d78a0c.patch",
+      "sha256": "416fb84730610822a0a8681bdc9fbc054540237e8914dcc90cea6eae1176bcd4",
+      "size": 1451311
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "e1be2de8869ebbc8f7c4a684f48b3a17dd8294826eb46ff94e9d153ceab58189",
+      "from": "20270101T0200Z",
+      "name": "west-virginia.route.from-e1be2de8869e.patch",
+      "sha256": "87b3c7d2cb6925213f8bea647e5444a286077196365893ee014824796fafe482",
+      "size": 24186
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e71a6071e32c82a9c97a8fda0b9a3fea5a3f3722ee7bcd12076ff5b8d01d2f75",
+      "from": "20270101T0200Z",
+      "name": "west-virginia.search.from-e71a6071e32c.patch",
+      "sha256": "a3bad825d4583238dc0772dfe5acf95366b76d65d77d40ed79e09350c3a9664c",
+      "size": 901
+     }
+    ]
+   },
+   "region": "west-virginia",
+   "release": "data-2027-01-02-r53242267924",
+   "sequenceNumber": 125396,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T03:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "b15d1e04c8bafedf",
+ "region": "west-virginia",
+ "schema": 1
+}
