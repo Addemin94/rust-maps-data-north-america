@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T0300Z",
+   "built": "2027-01-02T03:57:05Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "aruba.1m.hxb",
+      "sha256": "c1485e4c839da6e2db3cba98000302f721b897942a922cc2663c2508522f00b9",
+      "size": 1223138
+     },
+     {
+      "name": "aruba.route",
+      "sha256": "f71a2d7009af0f6932a5debae59c1e21a1deda154c8ad3bd9bf9740a9057146b",
+      "size": 229368
+     },
+     {
+      "name": "aruba.areas",
+      "sha256": "aa508fbbd2e3245c8c2c7c265fbe156fc40b601995bc7c4dd6fe30514074f7ee",
+      "size": 403
+     },
+     {
+      "name": "aruba.search",
+      "sha256": "0bf11ee0128e019348f67511be2dc2a25a2ce8196b2b8fc43692595ac1512d81",
+      "size": 714283
+     },
+     {
+      "name": "aruba.coverage.geojson",
+      "sha256": "1fb1be0eaed1c226f0490daaa0049293e6bd30a3ab69f9a9ae7feeeedc9d1114",
+      "size": 1476
+     }
+    ],
+    "name": "aruba.tar.zst",
+    "sha256": "ca14f9245791c312baf76991fc0c7fea89b162fd5c95ca1d4d775d7e04c7775d",
+    "size": 1793382
+   },
+   "epoch": "b50d3c13b8763c4d",
+   "epoch_started": "2026-12-18T18:10:51Z",
+   "files": {
+    "areas": {
+     "name": "aruba.areas",
+     "sha256": "aa508fbbd2e3245c8c2c7c265fbe156fc40b601995bc7c4dd6fe30514074f7ee",
+     "size": 403
+    },
+    "hxb": {
+     "logical_sha256": "b33f838ed57d8944218751e6ef92022057a74fb4e21144a1a5bafaa0d256a330",
+     "name": "aruba.1m.hxb",
+     "sha256": "c1485e4c839da6e2db3cba98000302f721b897942a922cc2663c2508522f00b9",
+     "size": 1223138
+    },
+    "route": {
+     "name": "aruba.route",
+     "sha256": "f71a2d7009af0f6932a5debae59c1e21a1deda154c8ad3bd9bf9740a9057146b",
+     "size": 229368
+    },
+    "search": {
+     "name": "aruba.search",
+     "sha256": "0bf11ee0128e019348f67511be2dc2a25a2ce8196b2b8fc43692595ac1512d81",
+     "size": 714283
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "1a9d4f9af8f4033abeb761bdc0e6b61e0853c2afbcd2457d0cb8c8aebcdf329d",
+      "from": "20270101T0200Z",
+      "name": "aruba.areas.from-1a9d4f9af8f4.patch",
+      "sha256": "e69ebb072c823530f48784992a4b4d46c39d6e7174c842824b1496207b12be2f",
+      "size": 117
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "838c4a9fed9e7898b0b71f1e58bd2633ebcb858e439f7b81aded86f794ab37f2",
+      "from": "20270101T0200Z",
+      "name": "aruba.1m.from-838c4a9fed9e.patch",
+      "sha256": "dbb9cd61f337a01229ffc026d006581648839d7935b9b4e7c1aa01e8763a88d8",
+      "size": 4740
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "6ed33815fd1a307b226e12be06a1c1eb03544f4ca1c206d0b7844bb05e7df649",
+      "from": "20270101T0200Z",
+      "name": "aruba.route.from-6ed33815fd1a.patch",
+      "sha256": "ce3948b3a9a7c2b71f724abec6c76dfca5b40b86236ca4d21e1f0bba6a5c6dc2",
+      "size": 1663
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "7494988219c2e4c3a781cbc1568d9abb6ab04a5013ac35ebb93ae614397eca16",
+      "from": "20270101T0200Z",
+      "name": "aruba.search.from-7494988219c2.patch",
+      "sha256": "a2feec97de37fec5052892130df27858860554ae2a5694805b17836a04695d90",
+      "size": 602
+     }
+    ]
+   },
+   "region": "aruba",
+   "release": "data-2027-01-02-r53242267924",
+   "sequenceNumber": 125396,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T03:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "b50d3c13b8763c4d",
+ "region": "aruba",
+ "schema": 1
+}
