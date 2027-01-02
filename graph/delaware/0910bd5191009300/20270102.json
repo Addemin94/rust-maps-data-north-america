@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T0300Z",
+   "built": "2027-01-02T03:55:22Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "delaware.1m.hxb",
+      "sha256": "572f98ca61a0e74f813c2475e147dd25149bde7f02a205387afa40fffb6484be",
+      "size": 6390425
+     },
+     {
+      "name": "delaware.route",
+      "sha256": "2da9c4b690542fd4de76532b15cd2cd694f0ad87053cdacb05e1af1f4d8605df",
+      "size": 3594352
+     },
+     {
+      "name": "delaware.areas",
+      "sha256": "6914317cf523a0b187f0b34fdf2fc82f05530f6c7cd195457ce5ccf5d1866aca",
+      "size": 3144
+     },
+     {
+      "name": "delaware.search",
+      "sha256": "47deec36eb5c1afe615d9e0ffb531c384e880f1861bb5046bf30687c4bb1ac0c",
+      "size": 3160057
+     },
+     {
+      "name": "delaware.coverage.geojson",
+      "sha256": "51abf53a55edf0a727d58ef93a078b6ca9e50dd77121344bde9b28eb829d3cb0",
+      "size": 23919
+     }
+    ],
+    "name": "delaware.tar.zst",
+    "sha256": "cb12e234c94f2244651f4c83f0f3ec9bcc73cdc717c385c697141af921cbdd2c",
+    "size": 10402347
+   },
+   "epoch": "0910bd5191009300",
+   "epoch_started": "2026-12-18T18:10:12Z",
+   "files": {
+    "areas": {
+     "name": "delaware.areas",
+     "sha256": "6914317cf523a0b187f0b34fdf2fc82f05530f6c7cd195457ce5ccf5d1866aca",
+     "size": 3144
+    },
+    "hxb": {
+     "logical_sha256": "8fae0148ed99b1704b9e9a7896049cc728eda89305bbf990935141fa296ddcca",
+     "name": "delaware.1m.hxb",
+     "sha256": "572f98ca61a0e74f813c2475e147dd25149bde7f02a205387afa40fffb6484be",
+     "size": 6390425
+    },
+    "route": {
+     "name": "delaware.route",
+     "sha256": "2da9c4b690542fd4de76532b15cd2cd694f0ad87053cdacb05e1af1f4d8605df",
+     "size": 3594352
+    },
+    "search": {
+     "name": "delaware.search",
+     "sha256": "47deec36eb5c1afe615d9e0ffb531c384e880f1861bb5046bf30687c4bb1ac0c",
+     "size": 3160057
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "53a4df10dfec578a1292e1a045998a7aff2ea8f129a30e60c3bbefd3f72ffa66",
+      "from": "20270101T0200Z",
+      "name": "delaware.areas.from-53a4df10dfec.patch",
+      "sha256": "94c064cff5c4867cf902e848fad9a9474e649ff914216e844acd446470e9cf24",
+      "size": 120
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "9a884716acfc7faf31a382b5f4f66f31cae2470e025ece1f04c1e81e535f5ccc",
+      "from": "20270101T0200Z",
+      "name": "delaware.1m.from-9a884716acfc.patch",
+      "sha256": "7af6a0f77a4d5656cb23a4ff9192c083083c425b146bc83f3e6c51f90ce2570a",
+      "size": 44909
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "f1dacc8746a2cc8299ce48b7e07338e3b77cf1fa8db23e9dfd6e6c7cde2107b7",
+      "from": "20270101T0200Z",
+      "name": "delaware.route.from-f1dacc8746a2.patch",
+      "sha256": "960698e6c9dffa4702d10312f9d940b5a50451512026c01f4245f7359ccd7314",
+      "size": 2372
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "218674de2f7ee94c6ce86edcb7dc3084635e9c7ca425dcd9c05a2e1f8d1c0637",
+      "from": "20270101T0200Z",
+      "name": "delaware.search.from-218674de2f7e.patch",
+      "sha256": "60f341879f75c97bd5c03f40934ee8aa551b60a083a0a17745ad878ef3b3bd38",
+      "size": 615
+     }
+    ]
+   },
+   "region": "delaware",
+   "release": "data-2027-01-02-r53242267924",
+   "sequenceNumber": 125396,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T03:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "0910bd5191009300",
+ "region": "delaware",
+ "schema": 1
+}
