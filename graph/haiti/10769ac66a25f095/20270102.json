@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T0300Z",
+   "built": "2027-01-02T03:53:55Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "haiti.1m.hxb",
+      "sha256": "cae177d90e5149a874228a76fc4b5eeafee1e26774092303d8182fa085ad62ff",
+      "size": 14722027
+     },
+     {
+      "name": "haiti.route",
+      "sha256": "914427ce417bcb64be2fa11034e8dfaec0e55ee4c9c92139f508e089adf63985",
+      "size": 3357904
+     },
+     {
+      "name": "haiti.areas",
+      "sha256": "c8797ed1710efeb2c15ff13e9e2f0d19d622d2eb17f36ad4264328fede172f52",
+      "size": 53795
+     },
+     {
+      "name": "haiti.search",
+      "sha256": "13a61892243306909b9308ff48327fde15faf63ccc61e76b40f3cd325466b427",
+      "size": 3109101
+     },
+     {
+      "name": "haiti.coverage.geojson",
+      "sha256": "9f513edaf79489beaf505efc73a74bd572444b8b54facdc911c4f821118a57f6",
+      "size": 1801
+     }
+    ],
+    "name": "haiti.tar.zst",
+    "sha256": "8c3e6aa08325c9c1fa71ea5c2e7f55b49b05d0d440cc96dd5efb256575b39273",
+    "size": 18421342
+   },
+   "epoch": "10769ac66a25f095",
+   "epoch_started": "2026-12-18T18:09:18Z",
+   "files": {
+    "areas": {
+     "name": "haiti.areas",
+     "sha256": "c8797ed1710efeb2c15ff13e9e2f0d19d622d2eb17f36ad4264328fede172f52",
+     "size": 53795
+    },
+    "hxb": {
+     "logical_sha256": "4671d84dbb1fb3e7a06a665f682fb0dbb040ea3e301e6fafcea642fbbe9c1a91",
+     "name": "haiti.1m.hxb",
+     "sha256": "cae177d90e5149a874228a76fc4b5eeafee1e26774092303d8182fa085ad62ff",
+     "size": 14722027
+    },
+    "route": {
+     "name": "haiti.route",
+     "sha256": "914427ce417bcb64be2fa11034e8dfaec0e55ee4c9c92139f508e089adf63985",
+     "size": 3357904
+    },
+    "search": {
+     "name": "haiti.search",
+     "sha256": "13a61892243306909b9308ff48327fde15faf63ccc61e76b40f3cd325466b427",
+     "size": 3109101
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "560905ffd57ab2b92a5dece6119698a0eebcc729de4ee8ad0284c71966cecd1c",
+      "from": "20270101T0200Z",
+      "name": "haiti.areas.from-560905ffd57a.patch",
+      "sha256": "953f65cb4737c19f0e2d39467d94fc735914e3dd15e64b353f9c0a87318558a7",
+      "size": 118
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "6c692abef90ec625a8687df1c068102ac3a1c5c229a325d5170e54104f007823",
+      "from": "20270101T0200Z",
+      "name": "haiti.1m.from-6c692abef90e.patch",
+      "sha256": "248e23d1d14a6b09900a46dd3a50f1acb715e1322f3daf92c2a2632248e8e25f",
+      "size": 4853
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "72abeece96a26a93623b9f18cbf4b2709d6f44cb8ba901a47560462b1954d882",
+      "from": "20270101T0200Z",
+      "name": "haiti.route.from-72abeece96a2.patch",
+      "sha256": "66ea0e4e273d63e9816111838b1b646c8e76083355caa48649fcddf286f3f63c",
+      "size": 2376
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "34f7a50774aebc67fe2f8b3c02634abb4e32375cb7f69033a97ee6d56dbf0730",
+      "from": "20270101T0200Z",
+      "name": "haiti.search.from-34f7a50774ae.patch",
+      "sha256": "8daf10cc7e22677e4cfb178ac8ca26a1348e858f9cd8e21dae18cd4afc008234",
+      "size": 608
+     }
+    ]
+   },
+   "region": "haiti",
+   "release": "data-2027-01-02-r53242267924",
+   "sequenceNumber": 125396,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T03:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "10769ac66a25f095",
+ "region": "haiti",
+ "schema": 1
+}
